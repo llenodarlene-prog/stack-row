@@ -7,7 +7,7 @@ const context = {};
 vm.runInNewContext((await readFile('src/scripts/tool-formulas.js', 'utf8')) + (await readFile('src/scripts/llm-prices.js', 'utf8')) + (await readFile('src/scripts/apigw-prices.js', 'utf8')), context);
 const { Markup, Base, Raid, Transfer, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable } = context.StackRowFormulas;
 const Prices = context.StackRowLlmPrices;
-const { ApiGateway, AiRoi, Automation } = context.StackRowFormulas;
+const { ApiGateway, AiRoi, Automation, Tco } = context.StackRowFormulas;
 const Gw = context.StackRowApiGatewayPrices;
 const close = (actual, expected, digits = 2) => assert.equal(Number(actual.toFixed(digits)), expected);
 
@@ -257,4 +257,13 @@ test('workflow automation roi: worked example and break-even volume', () => {
   const r = Automation.roi({ volume: 2000, minutes: 6, rate: 45, automatablePct: 80, exceptionPct: 10, exceptionMinutes: 10, errorPct: 3, errorCost: 40, errorReductionPct: 70, software: 12000, implementation: 15000, maintenance: 3000, rampMonths: 3, years: 3 });
   assert.equal(r.hoursReturned, 1600); assert.equal(r.errorSavings, 20160); assert.equal(r.net, 204960); close(r.payback, 3.83); close(r.breakEvenVolume, 325.52);
   assert.equal(Automation.roi({ volume: 10, minutes: 1, rate: 20, automatablePct: 100, software: 5000 }).payback, null);
+});
+
+test('software tco: worked example, seat growth, minimum seats and crossover', () => {
+  const r = Tco.compare([{ name: 'A', price: 15, upliftPct: 7, implementation: 5000, migration: 3000, training: 2000, adminHours: 10, exit: 2000 }, { name: 'B', price: 22, upliftPct: 3, implementation: 1000, migration: 1000, training: 500, adminHours: 4, support: 1200, exit: 500 }], { users: 40, seatGrowthPct: 10, years: 3, adminRate: 50 });
+  close(r.results[0].total, 55772.42); close(r.results[1].total, 50048.28);
+  assert.equal(r.cheapest.name, 'B'); assert.equal(r.results[0].rows.map(x => x.seats).join(','), '40,44,49');
+  assert.equal(Tco.vendor({ name: 'M', price: 10, minSeats: 25 }, { users: 5, years: 1 }).rows[0].seats, 25);
+  const late = Tco.compare([{ name: 'Setup', price: 10, implementation: 6000 }, { name: 'Plain', price: 30 }], { users: 20, years: 3 });
+  assert.equal(late.cheapest.name, 'Setup'); assert.equal(late.crossover, 2);
 });
