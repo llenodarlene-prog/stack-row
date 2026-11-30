@@ -2,8 +2,13 @@ name: Scheduled publish
 
 on:
   schedule:
-    # Hourly, so posts with a publish time (YYYY-MM-DDTHH:MMZ) go live within the hour.
-    - cron: '7 * * * *'
+    # GitHub drops or delays many scheduled runs on low-traffic repositories
+    # (gaps of 4 to 9 hours were seen in November 2026), so the workflow is
+    # scheduled several times an hour, with extra runs just after 14:00 UTC,
+    # the usual publish time. Each run checks the live site and deploys only
+    # when a post is due or missing, so extra runs cost little.
+    - cron: '7,27,47 * * * *'
+    - cron: '3,13,23,33 14 * * *'
   workflow_dispatch:
 
 permissions:
