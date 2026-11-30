@@ -572,5 +572,39 @@
     }
   };
 
-  root.StackRowFormulas = { ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
+  // Multi-year software total cost of ownership for one vendor.
+  const Tco = {
+    vendor(v, { users, seatGrowthPct = 0, years = 3, adminRate = 0, discountPct = 0 }) {
+      const rows = [];
+      let cumulative = 0, discounted = 0, seatMonths = 0;
+      for (let y = 1; y <= years; y++) {
+        const seats = Math.max(v.minSeats || 0, Math.ceil(users * (1 + seatGrowthPct / 100) ** (y - 1) - 1e-9));
+        const price = v.price * (1 + (v.upliftPct || 0) / 100) ** (y - 1);
+        const subscription = seats * price * 12;
+        const admin = (v.adminHours || 0) * 12 * adminRate;
+        const support = v.support || 0;
+        const oneTime = y === 1 ? (v.implementation || 0) + (v.migration || 0) + (v.training || 0) : 0;
+        const exit = y === years ? (v.exit || 0) : 0;
+        const total = subscription + admin + support + oneTime + exit;
+        cumulative += total; discounted += total / (1 + discountPct / 100) ** (y - 1); seatMonths += seats * 12;
+        rows.push({ year: y, seats, price, subscription, admin, support, oneTime, exit, total, cumulative });
+      }
+      const subscriptionTotal = rows.reduce((a, r) => a + r.subscription, 0);
+      const quoted = rows[0].seats * v.price * 12 * years;
+      return { name: v.name, rows, total: cumulative, discounted, subscriptionTotal, subscriptionShare: cumulative ? subscriptionTotal / cumulative * 100 : null, perSeatMonth: seatMonths ? cumulative / seatMonths : null, quoted, hiddenGap: cumulative - quoted };
+    },
+    compare(vendors, shared) {
+      const results = vendors.map(v => Tco.vendor(v, shared));
+      const ranked = [...results].sort((a, b) => a.total - b.total);
+      // First year from which the overall cheapest option stays cheaper on a cumulative basis than the runner-up.
+      let crossover = null;
+      if (ranked.length > 1) {
+        const [a, b] = ranked;
+        for (let i = a.rows.length - 1; i >= 0; i--) { if (a.rows[i].cumulative <= b.rows[i].cumulative) crossover = i + 1; else break; }
+      }
+      return { results, cheapest: ranked[0], runnerUp: ranked[1] || null, savings: ranked[1] ? ranked[1].total - ranked[0].total : null, crossover };
+    }
+  };
+
+  root.StackRowFormulas = { Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
 })(typeof window !== 'undefined' ? window : globalThis);
