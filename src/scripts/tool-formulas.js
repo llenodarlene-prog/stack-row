@@ -606,5 +606,54 @@
     }
   };
 
-  root.StackRowFormulas = { Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
+  // Software RFP document and weighted vendor scorecard.
+  const Rfp = {
+    CATEGORIES: {
+      'help-desk': ['Help desk software', ['Shared inbox and ticket creation from email, chat, web forms and phone', 'Ticket assignment, priorities, SLAs and escalation rules', 'Knowledge base with internal and public articles', 'Self-service portal for end users', 'Reporting on volume, first response, resolution time and satisfaction', 'Automation for routing, tagging and canned replies', 'AI features for drafting, summarizing or deflecting tickets, with controls']],
+      'document-management': ['Document management software', ['Folder and metadata structure, search and full-text indexing', 'Version control, check-in and check-out, and audit history', 'Permissions by user, group, folder and document', 'Retention schedules, legal hold and records management', 'External sharing with expiry and access controls', 'Approval and review workflows', 'Scanning, OCR and email capture']],
+      'inventory': ['Inventory management software', ['Stock levels across locations, bins and warehouses', 'Purchase orders, receiving and supplier records', 'Barcode scanning and mobile app use', 'Reorder points, low-stock alerts and forecasting', 'Lot, batch and serial number tracking', 'Sync with sales channels, point of sale and accounting', 'Inventory valuation and stock movement reports']],
+      'workflow-automation': ['Workflow automation software', ['Visual builder with branching, loops and data transformation', 'Connectors for the applications in scope, including premium connectors', 'Error handling, retries, alerts and run history', 'Approvals, forms and human-in-the-loop steps', 'Environments, versioning and change control', 'Credential management and service accounts', 'Usage limits and the billing unit (tasks, runs, credits or bots)']],
+      'business-intelligence': ['Business intelligence software', ['Connections to the data sources in scope', 'Semantic layer or shared metric definitions', 'Dashboard building for analysts and business users', 'Row-level security and governed sharing', 'Scheduled reports, alerts and embedding', 'Performance on the expected data volumes', 'AI or natural-language query features, with controls']],
+      'data-integration': ['Data integration software', ['Connectors for the sources and destinations in scope', 'Batch, incremental and change data capture options', 'Transformation support (in-tool or with dbt or SQL)', 'Schema change handling and data quality checks', 'Monitoring, alerting and lineage', 'Deployment model: cloud, hybrid or self-hosted', 'Pricing unit (rows, credits, compute) at expected volume']],
+      'password-manager': ['Company password manager', ['Shared vaults, collections and granular permissions', 'SSO, SCIM provisioning and directory sync', 'Admin policies for password strength, MFA and sharing', 'Account recovery that does not expose vault contents', 'Activity logs and reporting', 'Browser, desktop and mobile apps for all supported platforms', 'Secrets, passkeys and developer credential support']],
+      'other': ['Software', ['Core functions the product must perform', 'User roles and permissions', 'Reporting and exports', 'Mobile and offline use, if needed', 'Administration and configuration', 'Integrations with current systems', 'Roadmap items that affect the decision']]
+    },
+    CRITERIA: [['fit', 'Functional fit'], ['security', 'Security and privacy'], ['integration', 'Integration and migration'], ['implementation', 'Implementation and support'], ['cost', 'Total cost'], ['vendor', 'Vendor viability and contract terms']],
+    score(weights, vendors) {
+      const total = Object.values(weights).reduce((a, b) => a + b, 0);
+      const results = vendors.map(v => {
+        let sum = 0; const parts = {};
+        for (const [key] of Rfp.CRITERIA) { const w = total ? weights[key] / total : 0; parts[key] = (v.scores[key] || 0) * w; sum += parts[key]; }
+        sum = Math.round(sum * 1000) / 1000;
+        return { name: v.name, weighted: sum, percent: sum / 5 * 100, parts };
+      }).sort((a, b) => b.weighted - a.weighted);
+      return { totalWeight: total, results, margin: results.length > 1 ? Math.round((results[0].weighted - results[1].weighted) * 1000) / 1000 : null };
+    },
+    markdown({ org, category, project, users, deadline, decision, contact, budget, weights }) {
+      const [label, functions] = Rfp.CATEGORIES[category] || Rfp.CATEGORIES.other;
+      const total = Object.values(weights).reduce((a, b) => a + b, 0) || 1;
+      const L = [];
+      const who = org || 'Our organization';
+      L.push(`# Request for Proposal: ${project || label}`, '', `**Issued by:** ${who}`);
+      if (deadline) L.push(`**Response deadline:** ${deadline}`);
+      if (decision) L.push(`**Target decision date:** ${decision}`);
+      if (contact) L.push(`**Contact for questions:** ${contact}`);
+      L.push('', '## 1. Purpose and Outcomes', '', `${who} is seeking proposals for ${label.toLowerCase()}${users ? ` for about ${users} users` : ''}. Describe how your product will help us achieve these outcomes:`, '', '- [Outcome 1, for example faster response times]', '- [Outcome 2]', '- [Outcome 3]');
+      L.push('', '## 2. Users and Scope', '', `- Number of users: ${users || '[number]'}`, '- User groups and roles: [list]', '- Locations, languages and time zones: [list]', '- Systems this product will replace: [list]');
+      L.push('', '## 3. Functional Requirements', '', 'For each item, state whether it is standard, configurable, available at extra cost, on the roadmap, or not supported. Name the plan or edition that includes it.', '', '| Requirement | Must have or nice to have | Vendor response |', '|---|---|---|');
+      for (const f of functions) L.push(`| ${f} | [Must / Nice] | |`);
+      L.push('', '## 4. Security and Privacy', '', '- Current SOC 2 Type II, ISO 27001 or equivalent reports, and how to obtain them', '- Encryption in transit and at rest, and key management options', '- SSO (SAML or OIDC), MFA enforcement and SCIM provisioning', '- Data residency options and the regions where customer data is stored', '- Subprocessors, and how customers are told about changes', '- Incident notification commitments and the last three years of material security incidents', '- How customer data is used to train or improve AI features, and how to opt out');
+      L.push('', '## 5. Integration and Migration', '', '- Native integrations and API coverage for: [list current systems]', '- API rate limits, webhooks and authentication methods', '- Migration approach, tools and services for existing data', '- Data that cannot be migrated, and known limits');
+      L.push('', '## 6. Implementation and Support', '', '- Proposed implementation plan, timeline and customer responsibilities', '- Training options for administrators and end users', '- Support channels, hours, response-time commitments and escalation', '- Customer success or account management included in the price');
+      L.push('', '## 7. Pricing', '', `Provide a three-year cost breakdown${budget ? ` (our planning budget is ${budget})` : ''}:`, '', '- Price per user or unit, minimum commitments and billing terms', '- Implementation, migration, training and premium support fees', '- Add-ons and usage-based charges at our expected volumes', '- Price increase caps at renewal', '- Discounts for term length or volume');
+      L.push('', '## 8. Contract Terms', '', '- Standard agreement, data processing agreement and service level agreement', '- Uptime commitment, service credits and how they are claimed', '- Termination rights, notice periods and auto-renewal terms', '- Data export format and timing at the end of the contract, and deletion confirmation', '- Liability caps and insurance');
+      L.push('', '## 9. Evaluation Criteria', '', 'Proposals will be scored from 1 to 5 on each criterion, weighted as follows:', '', '| Criterion | Weight |', '|---|---|');
+      for (const [key, name] of Rfp.CRITERIA) L.push(`| ${name} | ${Math.round(weights[key] / total * 100)}% |`);
+      L.push('', 'Shortlisted vendors may be asked for a demonstration using our scenarios, reference customers and a trial.');
+      L.push('', '## 10. Response Instructions', '', `- Submit your response${deadline ? ` by ${deadline}` : ''}${contact ? ` to ${contact}` : ''}`, '- Answer each section in order and keep the requirement table format', '- Send questions in writing; answers will be shared with all respondents', '- This RFP does not commit us to purchase');
+      return L.join('\n') + '\n';
+    }
+  };
+
+  root.StackRowFormulas = { Rfp, Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
 })(typeof window !== 'undefined' ? window : globalThis);
