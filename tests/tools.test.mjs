@@ -7,7 +7,7 @@ const context = {};
 vm.runInNewContext((await readFile('src/scripts/tool-formulas.js', 'utf8')) + (await readFile('src/scripts/llm-prices.js', 'utf8')) + (await readFile('src/scripts/apigw-prices.js', 'utf8')), context);
 const { Markup, Base, Raid, Transfer, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable } = context.StackRowFormulas;
 const Prices = context.StackRowLlmPrices;
-const { ApiGateway, AiRoi, Automation, Tco } = context.StackRowFormulas;
+const { ApiGateway, AiRoi, Automation, Tco, Rfp } = context.StackRowFormulas;
 const Gw = context.StackRowApiGatewayPrices;
 const close = (actual, expected, digits = 2) => assert.equal(Number(actual.toFixed(digits)), expected);
 
@@ -266,4 +266,15 @@ test('software tco: worked example, seat growth, minimum seats and crossover', (
   assert.equal(Tco.vendor({ name: 'M', price: 10, minSeats: 25 }, { users: 5, years: 1 }).rows[0].seats, 25);
   const late = Tco.compare([{ name: 'Setup', price: 10, implementation: 6000 }, { name: 'Plain', price: 30 }], { users: 20, years: 3 });
   assert.equal(late.cheapest.name, 'Setup'); assert.equal(late.crossover, 2);
+});
+
+test('rfp builder: weighted scores, scaling and document sections', () => {
+  const w = { fit: 30, security: 20, integration: 15, implementation: 10, cost: 15, vendor: 10 };
+  const s = Rfp.score(w, [{ name: 'A', scores: { fit: 4, security: 5, integration: 3, implementation: 4, cost: 4, vendor: 4 } }, { name: 'B', scores: { fit: 5, security: 3, integration: 4, implementation: 3, cost: 4, vendor: 3 } }]);
+  assert.equal(s.results[0].name, 'A'); assert.equal(s.results[0].weighted, 4.05); assert.equal(s.results[1].weighted, 3.9); assert.equal(s.margin, 0.15);
+  const half = Object.fromEntries(Object.entries(w).map(([k, v]) => [k, v / 2]));
+  assert.equal(Rfp.score(half, [{ name: 'A', scores: { fit: 4, security: 5, integration: 3, implementation: 4, cost: 4, vendor: 4 } }]).results[0].weighted, 4.05);
+  const md = Rfp.markdown({ org: 'Acme', category: 'password-manager', users: 80, deadline: 'January 15, 2027', weights: w });
+  for (const h of ['## 3. Functional Requirements', '## 4. Security and Privacy', '## 7. Pricing', '## 9. Evaluation Criteria', '| Functional fit | 30% |', 'SCIM provisioning']) assert.ok(md.includes(h), h);
+  assert.ok(Rfp.markdown({ category: 'unknown', weights: w }).includes('Request for Proposal: Software'));
 });
