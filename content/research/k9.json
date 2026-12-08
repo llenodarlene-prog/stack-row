@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "content_id": "K9",
+  "slug": "/saas/saas-management-platforms/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-08",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-08",
+      "keyword": "SaaS management platforms",
+      "search_volume": 720,
+      "seo_difficulty": 31,
+      "cpc_usd": 107.08,
+      "source": "Ubersuggest keyword overview, retrieved by Claude 2026-12-08"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Latest 10 Articles Corrected, 2026-12-08). Documentation-based comparison; no pricing or statistics claimed; no hands-on testing claimed.",
+  "sources": [
+    {
+      "url": "https://productiv.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.bettercloud.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.cledara.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.josys.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.lumos.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.spendflo.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.toriihq.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.zluri.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://zylo.com/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-08"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-08"
+  },
+  "corrections": [
+    "Removed two filler sentences repeated in every product section (78 occurrences across the set).",
+    "Removed the Common Buying Mistakes and Editorial Note sections, which were identical across nine articles.",
+    "Removed 'Verify current capabilities and terms before publication or purchase' from the final recommendation.",
+    "Fixed lowercase brand names (Microsoft, SaaS, FinOps, IBM, Google, AWS, Kubernetes, Falcon, CI, IT)."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}

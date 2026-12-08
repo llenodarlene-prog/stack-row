@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "content_id": "K2",
+  "slug": "/cybersecurity/vulnerability-management-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-08",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-08",
+      "keyword": "vulnerability management tools",
+      "search_volume": 1600,
+      "seo_difficulty": 36,
+      "cpc_usd": 95.48,
+      "source": "Ubersuggest keyword overview, retrieved by Claude 2026-12-08"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Latest 10 Articles Corrected, 2026-12-08). Documentation-based comparison; no pricing or statistics claimed; no hands-on testing claimed.",
+  "sources": [
+    {
+      "url": "https://www.cisco.com/site/us/en/products/security/vulnerability-management/index.html",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.crowdstrike.com/platform/exposure-management/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.greenbone.net/en/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/business/threat-protection/microsoft-defender-vulnerability-management",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.qualys.com/apps/vulnerability-management-detection-response/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.rapid7.com/products/insightvm/",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.tenable.com/products/tenable-vulnerability-management",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    },
+    {
+      "url": "https://www.wiz.io/platform/exposure-management",
+      "checked_utc": "2026-12-08",
+      "method": "Official vendor product page cited by the owner draft; screenshots from official vendor pages or owner captures (2026-11-30 to 2026-12-08)."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-08"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-08"
+  },
+  "corrections": [
+    "Removed two filler sentences repeated in every product section (78 occurrences across the set).",
+    "Removed the Common Buying Mistakes and Editorial Note sections, which were identical across nine articles.",
+    "Removed 'Verify current capabilities and terms before publication or purchase' from the final recommendation.",
+    "Fixed lowercase brand names (Microsoft, SaaS, FinOps, IBM, Google, AWS, Kubernetes, Falcon, CI, IT)."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}
