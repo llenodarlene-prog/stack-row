@@ -41,15 +41,18 @@
       if (c.mode === 'budget') {
         const sla = c.number('b_sla', { required: true, label: 'an availability target', max: 100, decimals: 6 });
         const used = c.number('b_used', { label: 'downtime used' });
-        if ([sla, used].some(Number.isNaN)) return null;
+        const elapsed = c.number('b_elapsed', { label: 'days elapsed', max: 366 });
+        if ([sla, used, elapsed].some(Number.isNaN)) return null;
         const period = c.value('b_period');
-        const b = U.errorBudget(sla, U.PERIODS[period], used * 60);
+        if (elapsed * 86400 > U.PERIODS[period]) { c.fail('b_elapsed', 'Days elapsed cannot be longer than the period.'); return null; }
+        const b = U.budgetBurn(sla, U.PERIODS[period], used * 60, elapsed * 86400);
+        const burnMetrics = b.burn === null || b.burn === undefined ? [] : [['Burn rate', `${T.formatNumber(b.burn, 2)}×`, `${T.formatNumber(b.consumedPct, 1)}% of budget used in ${T.formatNumber(b.elapsedPct, 1)}% of the ${period}`], ['Projected downtime this ' + period, d(b.projectedUsed), 'If the current pace continues'], ...(b.perDayLeft === null ? [] : [['Downtime you can afford per day', d(b.perDayLeft), 'Remaining budget ÷ days left']])];
         return {
-          metrics: [['Error budget left', b.remaining >= 0 ? d(b.remaining) : `Over by ${d(-b.remaining)}`, `${d(b.allowed)} allowed − ${d(b.used)} used`, true], ['Budget used', Number.isFinite(b.consumedPct) ? `${T.formatNumber(b.consumedPct, 1)}%` : 'All of it'], ['Allowed this ' + period, d(b.allowed)]],
+          metrics: [['Error budget left', b.remaining >= 0 ? d(b.remaining) : `Over by ${d(-b.remaining)}`, `${d(b.allowed)} allowed − ${d(b.used)} used`, true], ['Budget used', Number.isFinite(b.consumedPct) ? `${T.formatNumber(b.consumedPct, 1)}%` : 'All of it'], ['Allowed this ' + period, d(b.allowed)], ...burnMetrics],
           nodes: [viz.gauge('Error budget used', { value: Math.min(b.consumedPct, 150), max: 150, display: Number.isFinite(b.consumedPct) ? `${T.formatNumber(b.consumedPct, 0)}%` : 'Over', marker: 100, markerLabel: 'Budget', good: b.consumedPct <= 100 })],
-          warning: b.remaining < 0 ? 'Downtime has exceeded the budget for this period, so the availability target is already missed.' : '',
-          inputs: [['Target', pct(sla)], ['Period', period], ['Downtime used', d(used * 60)]],
-          outputs: [['Allowed', d(b.allowed)], ['Remaining', d(b.remaining)], ['Used', `${T.formatNumber(b.consumedPct, 1)}%`]]
+          warning: b.remaining < 0 ? 'Downtime has exceeded the budget for this period, so the availability target is already missed.' : b.burn > 1 ? `At this pace the budget runs out before the ${period} ends. Consider slowing risky releases.` : '',
+          inputs: [['Target', pct(sla)], ['Period', period], ['Downtime used', d(used * 60)], ['Days elapsed', elapsed ? T.formatNumber(elapsed, 1) : 'Not entered']],
+          outputs: [['Allowed', d(b.allowed)], ['Remaining', d(b.remaining)], ['Used', `${T.formatNumber(b.consumedPct, 1)}%`], ...(b.burn ? [['Burn rate', T.formatNumber(b.burn, 2)], ['Projected downtime', d(b.projectedUsed)]] : [])]
         };
       }
       if (c.mode === 'incidents') {

@@ -122,3 +122,10 @@ test('clv page: allowlisted numeric sharing with restore rules and auto persiste
   assert.match(page, /storeKey: 'stackrow:clv:v1'/);
   assert.doesNotMatch(page, /persistence: 'none'/);
 });
+
+test('clv: expansion-adjusted subscription LTV and the horizon guard', () => {
+  assert.equal(C.subscriptionClv({ arpaMonthly: 100, marginPct: 80, churnMonthlyPct: 2 }).ltv, 4000);
+  assert.equal(Math.round(C.subscriptionClv({ arpaMonthly: 100, marginPct: 80, churnMonthlyPct: 2, expansionMonthlyPct: 1 }).ltv), 7843);
+  assert.equal(C.subscriptionClv({ arpaMonthly: 100, marginPct: 80, churnMonthlyPct: 1, expansionMonthlyPct: 2 }).field, 'sub_horizon');
+  assert.ok(C.subscriptionClv({ arpaMonthly: 100, marginPct: 80, churnMonthlyPct: 1, expansionMonthlyPct: 2, horizonMonths: 12 }).ltv > 960);
+});
