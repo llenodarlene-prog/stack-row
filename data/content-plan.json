@@ -1178,5 +1178,151 @@
       "A1",
       "J4"
     ]
+  },
+  {
+    "id": "K1",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best AI Agent Platform Options for Business in 2027",
+    "primary_keyword": "best AI agent platform",
+    "slug": "/ai/best-ai-agent-platform/",
+    "cluster": "Enterprise AI",
+    "role": "Commercial Support",
+    "targets": [
+      "A3",
+      "F1"
+    ]
+  },
+  {
+    "id": "K2",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Vulnerability Management Tools for Risk-Based Remediation",
+    "primary_keyword": "vulnerability management tools",
+    "slug": "/cybersecurity/vulnerability-management-tools/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": [
+      "A1",
+      "K5",
+      "K10"
+    ]
+  },
+  {
+    "id": "K3",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Endpoint Management Software for IT Teams",
+    "primary_keyword": "best endpoint management software",
+    "slug": "/business-technology/endpoint-management-software/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": [
+      "A4",
+      "J4"
+    ]
+  },
+  {
+    "id": "K4",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Application Performance Monitoring Tools",
+    "primary_keyword": "application performance monitoring tools",
+    "slug": "/cloud-infrastructure/application-performance-monitoring-tools/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": [
+      "A5",
+      "K8"
+    ]
+  },
+  {
+    "id": "K5",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Penetration Testing Tools by Testing Stage",
+    "primary_keyword": "penetration testing tools",
+    "slug": "/cybersecurity/penetration-testing-tools/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": [
+      "A1",
+      "K2",
+      "K10"
+    ]
+  },
+  {
+    "id": "K6",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Cloud Cost Optimization Tools for FinOps Teams",
+    "primary_keyword": "cloud cost optimization tools",
+    "slug": "/cloud-infrastructure/cloud-cost-optimization-tools/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": [
+      "A5",
+      "K4",
+      "K9"
+    ]
+  },
+  {
+    "id": "K7",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Data Observability Tools for Modern Data Teams",
+    "primary_keyword": "data observability tools",
+    "slug": "/developer-data/data-observability-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "J8",
+      "F2",
+      "K4"
+    ]
+  },
+  {
+    "id": "K8",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best Hybrid Network Monitoring Tools for IT Teams",
+    "primary_keyword": "hybrid network monitoring",
+    "slug": "/cloud-infrastructure/hybrid-network-monitoring/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": [
+      "A5",
+      "E4",
+      "K4"
+    ]
+  },
+  {
+    "id": "K9",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "Best SaaS Management Platforms for IT and Finance",
+    "primary_keyword": "SaaS management platforms",
+    "slug": "/saas/saas-management-platforms/",
+    "cluster": "SaaS & Enterprise Software",
+    "role": "Commercial Support",
+    "targets": [
+      "A2",
+      "K6"
+    ]
+  },
+  {
+    "id": "K10",
+    "set": "listicles-2026-12",
+    "type": "blog",
+    "title": "SAST vs DAST: Differences, Use Cases, and When to Use Both",
+    "primary_keyword": "SAST vs DAST",
+    "slug": "/cybersecurity/sast-vs-dast/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": [
+      "A1",
+      "K2",
+      "K5"
+    ]
   }
 ]

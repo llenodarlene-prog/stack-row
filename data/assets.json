@@ -4357,5 +4357,893 @@
     "height": 450,
     "role": "page image, small",
     "alt": "A security team studies a wall map of attack paths and sector alerts for banking, health, aviation, energy and retail"
+  },
+  {
+    "path": "/assets/images/agent-workflow-presentation-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A presenter points to an agent workflow diagram on a wall screen while two colleagues listen"
+  },
+  {
+    "path": "/assets/images/agent-workflow-presentation-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A presenter points to an agent workflow diagram on a wall screen while two colleagues listen"
+  },
+  {
+    "path": "/assets/images/vulnerability-risk-heatmap-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A security lead points to a risk heatmap beside a prioritized vulnerability list while an analyst listens"
+  },
+  {
+    "path": "/assets/images/vulnerability-risk-heatmap-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A security lead points to a risk heatmap beside a prioritized vulnerability list while an analyst listens"
+  },
+  {
+    "path": "/assets/images/device-provisioning-desk-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "An IT technician checks a phone and tablet while setting up a new laptop as a colleague carries devices"
+  },
+  {
+    "path": "/assets/images/device-provisioning-desk-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "An IT technician checks a phone and tablet while setting up a new laptop as a colleague carries devices"
+  },
+  {
+    "path": "/assets/images/service-trace-error-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two engineers review a service trace with a red error node on a wall of monitoring screens"
+  },
+  {
+    "path": "/assets/images/service-trace-error-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two engineers review a service trace with a red error node on a wall of monitoring screens"
+  },
+  {
+    "path": "/assets/images/network-security-testing-desk-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A security tester studies a proxy and code window beside network switches on his desk"
+  },
+  {
+    "path": "/assets/images/network-security-testing-desk-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A security tester studies a proxy and code window beside network switches on his desk"
+  },
+  {
+    "path": "/assets/images/cloud-cost-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A team reviews cloud diagrams and cost charts on a wall of screens in a meeting room"
+  },
+  {
+    "path": "/assets/images/cloud-cost-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A team reviews cloud diagrams and cost charts on a wall of screens in a meeting room"
+  },
+  {
+    "path": "/assets/images/data-lineage-monitoring-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Three analysts study a data lineage graph and anomaly charts across four monitors"
+  },
+  {
+    "path": "/assets/images/data-lineage-monitoring-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Three analysts study a data lineage graph and anomaly charts across four monitors"
+  },
+  {
+    "path": "/assets/images/hybrid-network-alert-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "An engineer points to a traffic alert while a colleague reviews a hybrid network map on a wall screen"
+  },
+  {
+    "path": "/assets/images/hybrid-network-alert-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "An engineer points to a traffic alert while a colleague reviews a hybrid network map on a wall screen"
+  },
+  {
+    "path": "/assets/images/saas-spend-dashboard-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A manager points to a software spend dashboard as a colleague takes notes at a meeting table"
+  },
+  {
+    "path": "/assets/images/saas-spend-dashboard-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A manager points to a software spend dashboard as a colleague takes notes at a meeting table"
+  },
+  {
+    "path": "/assets/images/code-scan-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A developer reviews code findings on one screen while a colleague runs an application scan on another"
+  },
+  {
+    "path": "/assets/images/code-scan-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A developer reviews code findings on one screen while a colleague runs an application scan on another"
+  },
+  {
+    "path": "/assets/screenshots/microsoft-copilot-studio-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Copilot Studio Deal Desk Agent with instructions and a model picker listing OpenAI and Anthropic models",
+    "tool": "Microsoft Copilot Studio",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/salesforce-agentforce-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Agentforce Builder page with agent instructions, topics and an Agent Optimizer panel",
+    "tool": "Salesforce Agentforce",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/google-gemini-enterprise-agent-platform-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 1422,
+    "alt": "Gemini Enterprise agent gallery with My agents, agents from Google and agents from an organization",
+    "tool": "Google Gemini Enterprise Agent Platform",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/amazon-bedrock-agentcore-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 989,
+    "alt": "Amazon Bedrock AgentCore observability dashboard with session, trace and error metrics",
+    "tool": "Amazon Bedrock AgentCore",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/servicenow-ai-agents-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "ServiceNow AI agent monitor with an agent network map and safety, security and productivity scores",
+    "tool": "ServiceNow AI Agents",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ibm-watsonx-orchestrate-product-view-2026-12.webp",
+    "width": 1492,
+    "height": 898,
+    "alt": "IBM watsonx Orchestrate Create an agent screen with from-scratch and template options",
+    "tool": "IBM watsonx Orchestrate",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/uipath-agentic-automation-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "UiPath agent type selector with autonomous, conversational and coded agent options",
+    "tool": "UiPath Agentic Automation",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/langgraph-and-langsmith-product-view-2026-12.webp",
+    "width": 1998,
+    "height": 1714,
+    "alt": "LangSmith Edit evaluator screen with prompt, model settings and a sample run",
+    "tool": "LangGraph and LangSmith",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/relevance-ai-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 881,
+    "alt": "Relevance AI agent builder with agent instructions and a configuration side panel",
+    "tool": "Relevance AI",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/zapier-agents-product-view-2026-12.webp",
+    "width": 1218,
+    "height": 331,
+    "alt": "Zapier My agents list with filters and published and unpublished agents",
+    "tool": "Zapier Agents",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/tenable-vulnerability-management-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Tenable Vulnerability Management overview with severity counts, patch status and SLA progress",
+    "tool": "Tenable Vulnerability Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/qualys-vmdr-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Qualys dashboard with external attack surface counts, severity gauges and a world map",
+    "tool": "Qualys VMDR",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/rapid7-insightvm-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Rapid7 Remediation Hub listing prioritized remediations with risk reduction figures",
+    "tool": "Rapid7 InsightVM",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/microsoft-defender-vulnerability-management-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Microsoft Defender Vulnerabilities page listing CVEs with severity, exposed devices and dates",
+    "tool": "Microsoft Defender Vulnerability Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/crowdstrike-falcon-exposure-management-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "CrowdStrike Falcon exposure management table of applications and packages with filters",
+    "tool": "CrowdStrike Falcon Exposure Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/wiz-exposure-management-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 1294,
+    "alt": "Wiz Cloud Configuration Rules list with severity and status controls",
+    "tool": "Wiz Exposure Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/cisco-vulnerability-management-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 996,
+    "alt": "Cisco Vulnerability Management dashboard with a risk score and prioritized vulnerability list",
+    "tool": "Cisco Vulnerability Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/greenbone-openvas-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1032,
+    "alt": "Greenbone Security Assistant results view with severity chart and vulnerability table",
+    "tool": "Greenbone OpenVAS",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/microsoft-intune-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Microsoft Intune admin center compliance policy monitor with device status counts",
+    "tool": "Microsoft Intune",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/omnissa-workspace-one-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Omnissa Workspace ONE UEM getting started page with device and app management steps",
+    "tool": "Omnissa Workspace ONE",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/jamf-pro-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Jamf Pro dashboard with policy status rings and patch management status for Apple apps",
+    "tool": "Jamf Pro",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/kandji-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Kandji Automated Device Enrollment view listing an iPad with its profile and assignment date",
+    "tool": "Kandji",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ninjaone-endpoint-management-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "NinjaOne health score view with disk health, antivirus status and a device-type chart",
+    "tool": "NinjaOne Endpoint Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/manageengine-endpoint-central-product-view-2026-12.webp",
+    "width": 1910,
+    "height": 941,
+    "alt": "ManageEngine Endpoint Central inventory table of managed devices and software",
+    "tool": "ManageEngine Endpoint Central",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/jumpcloud-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "JumpCloud MDM Windows enrollment settings with enrolled device counts",
+    "tool": "JumpCloud",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/datadog-apm-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Datadog APM trace view with a flame graph of spans for a request",
+    "tool": "Datadog APM",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/new-relic-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "New Relic service map with user experience and service dependency nodes",
+    "tool": "New Relic",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/dynatrace-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Dynatrace service flow of requests across a multi-tier application",
+    "tool": "Dynatrace",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/cisco-appdynamics-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Cisco AppDynamics application flow map with call rates and health status per tier",
+    "tool": "Cisco AppDynamics",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/elastic-observability-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Elastic Observability trace waterfall showing spans for a service transaction",
+    "tool": "Elastic Observability",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/grafana-cloud-application-observability-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Grafana Cloud Application Observability dashboard with request rate and duration panels",
+    "tool": "Grafana Cloud Application Observability",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/sentry-product-view-2026-12.webp",
+    "width": 1500,
+    "height": 762,
+    "alt": "Sentry issues list with error events, user counts and trend sparklines",
+    "tool": "Sentry",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/honeycomb-product-view-2026-12.webp",
+    "width": 1316,
+    "height": 558,
+    "alt": "Honeycomb trace view with a span waterfall and field details",
+    "tool": "Honeycomb",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/nmap-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Zenmap window with target, profile and command fields for an Nmap intense scan",
+    "tool": "Nmap",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/burp-suite-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1152,
+    "alt": "Burp Suite windows showing the proxy and repeater panes",
+    "tool": "Burp Suite",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/owasp-zap-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 740,
+    "alt": "ZAP desktop Welcome to ZAP screen with automated and manual scan options",
+    "tool": "OWASP ZAP",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/metasploit-framework-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 780,
+    "alt": "Metasploit Framework msfconsole start-up banner with module counts in a terminal",
+    "tool": "Metasploit Framework",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/nessus-product-view-2026-12.webp",
+    "width": 1355,
+    "height": 866,
+    "alt": "Nessus scan results dashboard with severity counts and vulnerability charts",
+    "tool": "Nessus",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/nuclei-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 857,
+    "alt": "ProjectDiscovery Nuclei findings list with template names, severity and hosts",
+    "tool": "Nuclei",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/wireshark-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Wireshark packet list with source, destination, protocol and info columns",
+    "tool": "Wireshark",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/hashcat-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 720,
+    "alt": "Hashcat running in a Windows terminal, listing OpenCL devices and applicable optimizers",
+    "tool": "Hashcat",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/bloodhound-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 528,
+    "alt": "BloodHound path finding table of tools and categories",
+    "tool": "BloodHound",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/dradis-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Dradis project overview with an issues chart, methodology progress and recent activity",
+    "tool": "Dradis",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ibm-cloudability-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 1252,
+    "alt": "IBM Cloudability rightsizing recommendations with estimated savings",
+    "tool": "IBM Cloudability",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/cloudhealth-by-broadcom-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "CloudHealth dashboard with total cost by provider, subscription and service",
+    "tool": "CloudHealth by Broadcom",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/flexera-one-finops-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Flexera One FinOps spend analysis with total spend by vendor and daily breakdown",
+    "tool": "Flexera One FinOps",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/cloudzero-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 731,
+    "alt": "CloudZero untagged spend overview with allocation percentages and cost table",
+    "tool": "CloudZero",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/finout-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 662,
+    "alt": "Finout CostGuard view with potential savings by waste type and resource",
+    "tool": "Finout",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/vantage-product-view-2026-12.webp",
+    "width": 1643,
+    "height": 912,
+    "alt": "Vantage savings plan coverage chart and account summary table",
+    "tool": "Vantage",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/cast-ai-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "CAST AI cost comparison with cluster cost, savings and resource charts",
+    "tool": "CAST AI",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ibm-kubecost-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 740,
+    "alt": "IBM Kubecost overview with cluster costs, efficiency and savings panels",
+    "tool": "IBM Kubecost",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/prosperops-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "ProsperOps savings dashboard with effective savings rate and net savings trend",
+    "tool": "ProsperOps",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/monte-carlo-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Monte Carlo alerts list with a volume change chart and alert filters",
+    "tool": "Monte Carlo",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/bigeye-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Bigeye warehouse monitoring view with alerting metrics on sales dashboard tables",
+    "tool": "Bigeye",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/soda-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 1211,
+    "alt": "Soda dashboard with data quality check results and health rings",
+    "tool": "Soda",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/anomalo-product-view-2026-12.webp",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Anomalo table health and data quality check summary cards",
+    "tool": "Anomalo",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/acceldata-product-view-2026-12.webp",
+    "width": 1508,
+    "height": 890,
+    "alt": "Acceldata alerts list with severity, status and timestamps",
+    "tool": "Acceldata",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/sifflet-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Sifflet incidents list with severity, status and assignment filters",
+    "tool": "Sifflet",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/datafold-product-view-2026-12.webp",
+    "width": 1352,
+    "height": 955,
+    "alt": "Datafold data diff results comparing rows and columns between datasets",
+    "tool": "Datafold",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/elementary-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 727,
+    "alt": "Elementary anomaly detection chart of a missing-percent metric over time",
+    "tool": "Elementary",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/solarwinds-network-performance-monitor-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "SolarWinds Network Performance Monitor summary with node status and top interfaces",
+    "tool": "SolarWinds Network Performance Monitor",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/paessler-prtg-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Paessler PRTG Network Monitor dashboards with sensor gauges and maps",
+    "tool": "Paessler PRTG",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/manageengine-opmanager-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "ManageEngine OpManager device summary with availability, packet loss and response time",
+    "tool": "ManageEngine OpManager",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/logicmonitor-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1054,
+    "alt": "LogicMonitor dashboard with device tiles and network throughput graphs",
+    "tool": "LogicMonitor",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/auvik-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Auvik site map with monitored network locations across North America",
+    "tool": "Auvik",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/cisco-thousandeyes-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Cisco ThousandEyes path visualization with response time chart",
+    "tool": "Cisco ThousandEyes",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/kentik-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Kentik test dashboard with network service health and test results",
+    "tool": "Kentik",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/zabbix-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Zabbix dashboard with host availability, problems and service status panels",
+    "tool": "Zabbix",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/zylo-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 1248,
+    "alt": "Zylo insights page with renewals on the horizon and multiple users expensing alerts",
+    "tool": "Zylo",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/torii-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Torii applications list with discovery date, status and sources",
+    "tool": "Torii",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/bettercloud-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "BetterCloud workflow builder with onboarding and offboarding workflow cards",
+    "tool": "BetterCloud",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/zluri-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Zluri Applications in your organization grid with app tiles",
+    "tool": "Zluri",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/productiv-product-view-2026-12.webp",
+    "width": 1296,
+    "height": 728,
+    "alt": "Productiv App List with apps by size chart, contract spend and past 12-month spend",
+    "tool": "Productiv",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/lumos-product-view-2026-12.webp",
+    "width": 2000,
+    "height": 1305,
+    "alt": "Lumos app store grid with request access tiles for common business apps",
+    "tool": "Lumos",
+    "source": "vendor-press-kit",
+    "captured": "2026-12",
+    "credit": "Lumos"
+  },
+  {
+    "path": "/assets/screenshots/cledara-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Cledara filter results view with status, budget, owner and category filters",
+    "tool": "Cledara",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/spendflo-product-view-2026-12.webp",
+    "width": 1456,
+    "height": 919,
+    "alt": "Spendflo renewals list with upcoming contract dates",
+    "tool": "Spendflo",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/josys-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Josys Discovered Apps list with category, risk level and approval status",
+    "tool": "Josys",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/semgrep-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1518,
+    "alt": "Semgrep code finding with rule details, file path and remediation guidance",
+    "tool": "Semgrep",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/burp-suite-dast-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 870,
+    "alt": "Burp Suite DAST site configuration form for adding a scan target",
+    "tool": "Burp Suite DAST",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/github-code-scanning-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "GitHub pull request check showing a CodeQL high severity code scanning alert",
+    "tool": "GitHub code scanning",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/gitlab-vulnerability-report-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "GitLab vulnerability report with severity counts and detected findings",
+    "tool": "GitLab vulnerability report",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/burp-suite-crawl-paths-view-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Burp Suite crawl paths view with site map tree and HTTP request and response",
+    "tool": "Burp Suite",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/snyk-product-view-2026-12.webp",
+    "width": 1554,
+    "height": 686,
+    "alt": "Snyk ignore dialog for a cross-site request forgery issue with reason and expiry",
+    "tool": "Snyk",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]
