@@ -10,7 +10,7 @@ tool: uptime-calculator
 order: 26
 category: Cloud and Infrastructure
 card: Turn an SLA into allowed downtime, track an error budget, or combine components.
-reviewed: 2026-11-16
+reviewed: 2026-12-08
 primary_keyword: uptime calculator
 complete: true
 ---
@@ -49,6 +49,7 @@ A month here is one twelfth of an average Gregorian year, 30.44 days.
 | Allowed downtime | Period length × (1 − availability) |
 | Availability | 1 − downtime ÷ period length |
 | Error budget left | Allowed downtime − downtime used |
+| Burn rate | Share of budget used ÷ share of period elapsed |
 | Availability from incidents | 1 − (incidents × MTTR) ÷ period length |
 | Components in series | A1 × A2 × … × An |
 | Redundant copies | 1 − (1 − A)^copies |
@@ -60,6 +61,12 @@ The error budget idea comes from site reliability engineering. As [Google's SRE 
 Load the example to see a 99.9% target. It allows 1 minute 26 seconds of downtime a day, 43 minutes 50 seconds a month and 8 hours 45 minutes 57 seconds a year.
 
 Now suppose your app needs three services that are each 99.9% available. In series they give 99.9% × 99.9% × 99.9% ≈ 99.7%, about 2 hours 11 minutes of downtime a month. Run two independent copies of the whole path and the combined figure rises to about 99.999%. That assumes the copies fail independently, which shared databases or a single region break.
+
+## Error Budget Burn Rate
+
+The error budget tab can also show how fast the budget is being spent. Enter the days elapsed in the period and the calculator divides the share of budget used by the share of time gone. A burn rate of 1 means the budget lasts exactly to the end of the period. Above 1, it runs out early.
+
+Suppose a 99.9% monthly target has used 20 minutes of downtime 10 days into the month. That is about 45.6% of the 43 minute 50 second budget in about 32.9% of the month, a burn rate of 1.39. At that pace the month ends with about 1 hour 1 minute of downtime, so the team can afford only about 1 minute 10 seconds a day for the rest of the month. [Google's SRE workbook](https://sre.google/workbook/alerting-on-slos/) uses the same burn-rate idea to decide when to page an on-call engineer.
 
 ## Limits
 
@@ -100,4 +107,5 @@ Only if the copies fail independently. Two servers in the same rack, region or b
 
 - [Google SRE book: Embracing Risk](https://sre.google/sre-book/embracing-risk/)
 - [Google SRE book: Service Level Objectives](https://sre.google/sre-book/service-level-objectives/)
+- [Google SRE workbook: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
 - [NIST SP 800-34 Rev. 1: Contingency Planning Guide](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)

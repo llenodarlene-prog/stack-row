@@ -149,3 +149,11 @@ test('cyberattack tracker page: no innerHTML and only the CISA mirror is fetched
   assert.deepEqual(fetches, ['KEV_URL']);
   assert.match(page, /const KEV_URL = 'https:\/\/raw\.githubusercontent\.com\/cisagov\/kev-data\/main\/known_exploited_vulnerabilities\.json'/);
 });
+
+test('uptime: error budget burn rate, projection and daily allowance', () => {
+  const r = U.budgetBurn(99.9, U.PERIODS.month, 20 * 60, 10 * 86400);
+  assert.equal(Number(r.burn.toFixed(2)), 1.39);
+  assert.equal(Math.round(r.projectedUsed / 60), 61);
+  assert.equal(Math.round(r.perDayLeft), 70);
+  assert.equal(U.budgetBurn(99.9, U.PERIODS.month, 60, 0).burn, null);
+});
