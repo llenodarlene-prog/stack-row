@@ -124,9 +124,9 @@ test('cyberattack tracker: incident data is complete, dated and sourced', async 
   vm.runInContext(await readFile('src/scripts/kev-snapshot.js', 'utf8'), ctx);
   const { incidents, updated } = ctx.StackRowIncidents;
   assert.ok(!Number.isNaN(Date.parse(updated)));
-  const types = ['supply-chain', 'ransomware', 'outage', 'ai-agent'];
+  const types = ['supply-chain', 'ransomware', 'breach', 'outage', 'ai-agent'];
   const statuses = ['investigating', 'contained', 'resolved', 'policy'];
-  const ai = ['none-found', 'none-reported', 'reported', 'confirmed', 'policy'];
+  const ai = ['none-found', 'none-reported', 'reported', 'confirmed', 'ai-assisted', 'policy'];
   assert.equal(new Set(incidents.map(i => i.id)).size, incidents.length);
   for (const i of incidents) {
     assert.match(i.id, /^[a-z0-9-]+$/);
