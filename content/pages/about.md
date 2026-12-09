@@ -59,4 +59,4 @@ If something needs correcting, please send the page URL, the statement concerned
 
 We also welcome relevant research leads and contributor proposals. Include the question you want to answer, the evidence available, and any commercial relationship connected to the topic. Sending a proposal does not guarantee publication.
 
-Editorial questions and corrections can be sent to [stackrow@gmail.com](mailto:stackrow@gmail.com).
+Editorial questions and corrections can be sent to [stackrow205@gmail.com](mailto:stackrow205@gmail.com). You can also reach our content lead at [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).

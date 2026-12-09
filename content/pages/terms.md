@@ -28,7 +28,7 @@ We aim to present useful and accurate information. However, reports, product fea
 
 We do not promise that all content will be complete, current, error-free, or suitable for a particular purpose. Verify important details with the original source or provider before making a decision. Examples and editorial frameworks are not guarantees of performance, savings, or security outcomes.
 
-We may correct, revise, or remove content. You can report a possible error by emailing stackrow@gmail.com with the page URL and supporting information.
+We may correct, revise, or remove content. You can report a possible error by emailing stackrow205@gmail.com with the page URL and supporting information.
 
 ## Using Our Content
 
@@ -36,7 +36,7 @@ Content published on Stack Row may be protected by copyright, trademark, or othe
 
 You may browse the website and share links to its public pages. Any copying, republication, commercial reuse, or adaptation beyond what applicable law allows requires permission from the relevant rights holder. Crediting Stack Row does not by itself replace that permission.
 
-For permission requests, email stackrow@gmail.com with the content URL and your proposed use.
+For permission requests, email stackrow205@gmail.com with the content URL and your proposed use.
 
 ## Acceptable Use
 
@@ -74,4 +74,4 @@ We may revise these terms to reflect changes to the website or applicable requir
 
 ## Contact
 
-Questions about these terms can be sent to [stackrow@gmail.com](mailto:stackrow@gmail.com).
+Questions about these terms can be sent to [stackrow205@gmail.com](mailto:stackrow205@gmail.com).

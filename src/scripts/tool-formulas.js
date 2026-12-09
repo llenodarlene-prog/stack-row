@@ -655,5 +655,34 @@
     }
   };
 
-  root.StackRowFormulas = { Rfp, Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
+  // Cloud planning estimate from entered rates. Tiered egress uses [tier size in GB, $ per GB].
+  const Cloud = {
+    egress(gb, tiers, freeGb = 0) {
+      let left = Math.max(0, gb - freeGb), cost = 0;
+      for (const [size, rate] of tiers) { const used = Math.min(left, size); cost += used * rate; left -= used; if (left <= 0) break; }
+      return cost;
+    },
+    estimate(i) {
+      const hours = i.hours ?? 730, disc = 1 - (i.commitPct || 0) / 100;
+      const computeAt = h => (i.instances || 0) * (i.hourly || 0) * h * disc;
+      const compute = computeAt(hours);
+      const storage = (i.blockGb || 0) * (i.blockRate || 0) + (i.snapGb || 0) * (i.snapRate || 0) + (i.objectGb || 0) * (i.objectRate || 0);
+      const database = i.database || 0;
+      const egress = i.egressTiers ? Cloud.egress(i.egressGb || 0, i.egressTiers, i.egressFreeGb || 0) : (i.egressGb || 0) * (i.egressRate || 0);
+      const network = egress + (i.lbs || 0) * ((i.lbHourly || 0) + (i.lcus || 0) * (i.lcuHourly || 0)) * 730 + (i.ips || 0) * (i.ipHourly || 0) * 730;
+      const operations = (i.logsGb || 0) * (i.logsRate || 0) + (i.otherOps || 0);
+      const base = compute + storage + database + network + operations;
+      const support = base * (i.supportPct || 0) / 100;
+      const total = base + support;
+      let scheduled = null;
+      if (i.scheduledHours > 0 && i.scheduledHours < hours) {
+        const sc = computeAt(i.scheduledHours);
+        const t2 = (base - compute + sc) * (1 + (i.supportPct || 0) / 100);
+        scheduled = { compute: sc, total: t2, saving: total - t2 };
+      }
+      return { compute, storage, database, network, egress, operations, support, total, annual: total * 12, perUser: i.users ? total / i.users : null, scheduled };
+    }
+  };
+
+  root.StackRowFormulas = { Cloud, Rfp, Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
 })(typeof window !== 'undefined' ? window : globalThis);
