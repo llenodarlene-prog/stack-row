@@ -207,11 +207,21 @@
 
   // Constant churn, constant contribution. With zero churn the simple formula
   // has no finite answer, so a finite horizon in months is required instead.
-  function subscriptionClv({ arpaMonthly, marginPct, churnMonthlyPct, horizonMonths = 0 }) {
+  function subscriptionClv({ arpaMonthly, marginPct, churnMonthlyPct, horizonMonths = 0, expansionMonthlyPct = 0 }) {
     if (!(arpaMonthly >= 0)) return clvFail('sub_arpa', 'Enter revenue per account.');
     if (marginPct > 100) return clvFail('sub_margin', 'Use a gross margin of 100% or less.');
     if (churnMonthlyPct >= 100) return clvFail('sub_churn', 'Churn of 100% or more means every customer leaves in the first period. Use a lower rate.');
     const monthlyContribution = arpaMonthly * (marginPct / 100);
+    if (expansionMonthlyPct) {
+      // Expansion grows surviving accounts' revenue: contribution × ((1 + e)(1 − c))^t.
+      const g = (1 + expansionMonthlyPct / 100) * (1 - churnMonthlyPct / 100);
+      if (g >= 1) {
+        if (!(horizonMonths > 0)) return clvFail('sub_horizon', 'Expansion is at least as large as churn, so value never declines. Enter a horizon in months.');
+        let ltv = 0; for (let t = 0; t < horizonMonths; t += 1) ltv += monthlyContribution * Math.pow(g, t);
+        return { ok: true, model: 'subscription', monthlyContribution, lifetimeMonths: horizonMonths, ltv, horizonUsed: true, expansion: true };
+      }
+      return { ok: true, model: 'subscription', monthlyContribution, lifetimeMonths: churnMonthlyPct > 0 ? 100 / churnMonthlyPct : horizonMonths, ltv: monthlyContribution / (1 - g), horizonUsed: false, expansion: true };
+    }
     if (churnMonthlyPct <= 0) {
       if (!(horizonMonths > 0)) return clvFail('sub_horizon', 'With zero churn the simple formula has no limit. Enter a horizon in months, or a churn rate above zero.');
       return { ok: true, model: 'subscription', monthlyContribution, lifetimeMonths: horizonMonths, ltv: monthlyContribution * horizonMonths, horizonUsed: true };

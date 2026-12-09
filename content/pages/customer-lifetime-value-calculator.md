@@ -1,7 +1,7 @@
 ---
 title: Customer Lifetime Value Calculator
 seo_title: Customer Lifetime Value Calculator (CLV and LTV) | Stack Row
-description: Estimate customer lifetime value with subscription, repeat-purchase, discounted or historical models, see every formula, and compare LTV to acquisition cost and payback.
+description: Estimate customer lifetime value with subscription, repeat-purchase, discounted or historical models, add expansion revenue, and compare LTV to CAC, payback and cohort acquisition spend.
 slug: /tools/customer-lifetime-value-calculator/
 type: page
 template: calculator
@@ -10,7 +10,7 @@ tool: customer-lifetime-value-calculator
 order: 23
 category: SaaS and Startups
 card: Estimate CLV four ways, with scenarios, LTV to CAC and payback months.
-reviewed: 2026-11-16
+reviewed: 2026-12-08
 primary_keyword: customer lifetime value calculator
 complete: true
 ---
@@ -38,7 +38,9 @@ Add a customer acquisition cost to see LTV to CAC and payback. The scenario rang
 | Repeat purchase | Average order value × purchases per year × gross margin × lifespan in years |
 | Discounted | Sum over each month t of contribution × retention^(t−1) ÷ (1 + monthly discount rate)^t |
 | Historical | (Revenue to date − direct costs to date) ÷ customers |
+| Subscription with expansion | Monthly contribution ÷ (1 − (1 + expansion) × (1 − churn)) |
 | LTV to CAC | Lifetime value ÷ customer acquisition cost |
+| Monthly acquisition spend | New customers per month × CAC |
 | CAC payback | Acquisition cost ÷ monthly gross profit per customer |
 
 Yearly churn is converted to a monthly rate assuming it is steady: 20% a year is about 1.84% a month, not 1.67%. Yearly revenue is divided by 12. The discounted model converts the annual discount rate to a monthly rate the same way.
@@ -55,6 +57,14 @@ Load the example: a subscription at $100 a month with an 80% gross margin and 2%
 - With a $1,200 acquisition cost, LTV to CAC is 3.33 to 1 and payback takes $1,200 ÷ $80 = 15 months.
 
 With a ±20% range, the conservative case (2.4% churn, 64% margin) gives $2,666.67, and the optimistic case (1.6% churn, 96% margin) gives $6,000. Small changes in churn move the answer a lot.
+
+## Expansion and Cohort Spend
+
+Many SaaS accounts grow after they sign up, through seat growth or plan upgrades. Enter a monthly expansion rate in the subscription tab and the calculator lets retained accounts grow by that rate each month. In the example, adding 1% monthly expansion to 2% churn raises lifetime value from $4,000 to about $7,843, and LTV to CAC from 3.33 to about 6.5 to 1.
+
+If expansion is equal to or larger than churn, revenue from a cohort never shrinks, so the simple formula has no limit. The calculator then asks for a horizon in months and sums the value over that period.
+
+Add new customers per month to see the acquisition budget behind those numbers. With 25 new customers a month at a $1,200 CAC, monthly acquisition spend is $30,000, and each monthly cohort is worth about $100,000 over its lifetime without expansion, or about $196,000 with 1% monthly expansion. Teams tracking cash should compare that spend with the [burn rate calculator](/tools/burn-rate-calculator/).
 
 ## Limits of These Estimates
 

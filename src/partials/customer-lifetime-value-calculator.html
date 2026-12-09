@@ -13,6 +13,7 @@
       <div class="calc-field"><label for="cl-margin">Gross margin (%)</label><input id="cl-margin" name="sub_margin" inputmode="decimal" autocomplete="off" data-slider="0,100,1"></div>
       <div class="calc-field"><label for="cl-churn">Churn rate (%)</label><input id="cl-churn" name="sub_churn" inputmode="decimal" autocomplete="off"></div>
       <div class="calc-field"><label for="cl-churn-unit">Churn is per</label><select id="cl-churn-unit" name="sub_churn_unit"><option value="month">Month</option><option value="year">Year</option></select></div>
+      <div class="calc-field"><label for="cl-expansion">Monthly expansion from existing accounts (%)</label><input id="cl-expansion" name="sub_expansion" inputmode="decimal" autocomplete="off"><p class="calc-hint">Optional. Upgrades and seat growth on accounts that stay.</p></div>
       <div class="calc-field"><label for="cl-horizon">Horizon in months (needed if churn is 0)</label><input id="cl-horizon" name="sub_horizon" inputmode="numeric" autocomplete="off"></div>
     </div>
   </div>
@@ -47,6 +48,7 @@
   </div>
   <div class="calc-grid">
     <div class="calc-field"><label for="cl-cac">Customer acquisition cost (optional)</label><input id="cl-cac" name="cac" inputmode="decimal" autocomplete="off"></div>
+    <div class="calc-field"><label for="cl-new">New customers per month (optional)</label><input id="cl-new" name="new_customers" inputmode="numeric" autocomplete="off"><p class="calc-hint">Shows monthly acquisition spend and the value of each new cohort.</p></div>
     <div class="calc-field"><label for="cl-spread">Scenario range (± %)</label><input id="cl-spread" name="spread" inputmode="decimal" autocomplete="off" value="20"></div>
     <div class="calc-field"><label for="cl-currency">Currency</label><select id="cl-currency" name="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option></select></div>
   </div>

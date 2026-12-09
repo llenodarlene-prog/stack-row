@@ -138,6 +138,15 @@
     const allowed = periodSeconds * (1 - slaPct / 100);
     return { allowed, used: usedSeconds, remaining: allowed - usedSeconds, consumedPct: allowed > 0 ? (usedSeconds / allowed) * 100 : (usedSeconds > 0 ? Infinity : 0) };
   }
+  // Burn rate: share of the budget used divided by share of the period elapsed.
+  // 1 means on pace; above 1 the budget runs out before the period ends.
+  function budgetBurn(slaPct, periodSeconds, usedSeconds, elapsedSeconds) {
+    const b = errorBudget(slaPct, periodSeconds, usedSeconds);
+    if (!(elapsedSeconds > 0) || elapsedSeconds > periodSeconds) return { ...b, burn: null };
+    const elapsedPct = elapsedSeconds / periodSeconds * 100;
+    const left = periodSeconds - elapsedSeconds;
+    return { ...b, elapsedPct, burn: b.allowed > 0 ? b.consumedPct / elapsedPct : null, projectedUsed: usedSeconds / elapsedSeconds * periodSeconds, perDayLeft: left > 0 ? Math.max(b.remaining, 0) / (left / 86400) : null };
+  }
   // Steady-state availability from failure and repair times: MTBF / (MTBF + MTTR).
   function availabilityFromIncidents(incidents, mttrSeconds, periodSeconds) {
     if (!(incidents >= 0) || !(mttrSeconds >= 0)) return fail('incidents', 'Use zero or more incidents and repair minutes.');
@@ -272,7 +281,7 @@
   root.StackRowUtilityTools = {
     Passphrase: { SEPARATORS, randomIndex, passphraseEntropy, generatePassphrase, generatePassphrases, strengthBand, exhaustYears },
     Yaml: { YAML_LIMITS, parseYamlSafely, formatYaml, yamlToJson, jsonToYaml },
-    Uptime: { PERIODS, allowedDowntime, availabilityFromDowntime, errorBudget, availabilityFromIncidents, serialAvailability, parallelAvailability, formatDuration },
+    Uptime: { PERIODS, allowedDowntime, availabilityFromDowntime, errorBudget, budgetBurn, availabilityFromIncidents, serialAvailability, parallelAvailability, formatDuration },
     Cron: { CRON_FIELDS, MACROS, parseCron, describeCron, nextCronRuns }
   };
 })(typeof window !== 'undefined' ? window : globalThis);
