@@ -278,3 +278,13 @@ test('rfp builder: weighted scores, scaling and document sections', () => {
   for (const h of ['## 3. Functional Requirements', '## 4. Security and Privacy', '## 7. Pricing', '## 9. Evaluation Criteria', '| Functional fit | 30% |', 'SCIM provisioning']) assert.ok(md.includes(h), h);
   assert.ok(Rfp.markdown({ category: 'unknown', weights: w }).includes('Request for Proposal: Software'));
 });
+
+test('cloud cost planner: worked example, tiered egress and scheduled hours', async () => {
+  const ctx = {};
+  vm.runInNewContext((await readFile('src/scripts/tool-formulas.js', 'utf8')) + (await readFile('src/scripts/cloud-prices.js', 'utf8')), ctx);
+  const { Cloud } = ctx.StackRowFormulas; const P = ctx.StackRowCloudPrices;
+  const r = Cloud.estimate({ instances: 4, hourly: P.instance.hourly, blockGb: 400, blockRate: P.blockPerGb, snapGb: 200, snapRate: P.snapshotPerGb, objectGb: 2000, objectRate: P.objectPerGb, database: 350, egressGb: 1500, egressTiers: P.egressTiers, egressFreeGb: 100, lbs: 1, lbHourly: P.lbHourly, lcus: 2, lcuHourly: P.lcuHourly, ips: 2, ipHourly: P.ipv4Hourly, logsGb: 50, logsRate: P.logsPerGb, supportPct: 10, users: 500, scheduledHours: 250 });
+  close(r.compute, 294.34); close(r.storage, 88); close(r.network, 161.41); close(r.total, 1010.62); close(r.scheduled.saving, 212.89);
+  close(Cloud.egress(20000, P.egressTiers, 0), 1751.2);
+  close(Cloud.estimate({ instances: 2, hourly: 1, hours: 100, commitPct: 50 }).compute, 100);
+});
