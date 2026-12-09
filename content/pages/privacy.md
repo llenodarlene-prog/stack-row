@@ -12,13 +12,13 @@ complete: true
 
 Effective Date: November 19, 2026
 
-This Privacy Policy explains how Stack Row handles personal information in connection with stackrow.org and communications sent to stackrow@gmail.com.
+This Privacy Policy explains how Stack Row handles personal information in connection with stackrow.org and communications sent to stackrow205@gmail.com.
 
 ## Who Is Responsible for Your Information
 
 Stack Row is an independent technology publication. The publisher of Stack Row is responsible for the processing described in this policy.
 
-For privacy questions or requests, email [stackrow@gmail.com](mailto:stackrow@gmail.com). Use “Privacy Request” in the subject line.
+For privacy questions or requests, email [stackrow205@gmail.com](mailto:stackrow205@gmail.com). Use “Privacy Request” in the subject line.
 
 ## Information You Send Us
 
@@ -60,7 +60,7 @@ Your choice is stored in your browser's local storage under the key stackrow:con
 
 ## Service Providers and Other Disclosures
 
-Our contact address uses Gmail. Email sent to stackrow@gmail.com is processed through Google’s email service. Information about Google’s own practices is available in the [Google Privacy Policy](https://policies.google.com/privacy).
+Our contact address uses Gmail. Email sent to stackrow205@gmail.com is processed through Google’s email service. Information about Google’s own practices is available in the [Google Privacy Policy](https://policies.google.com/privacy).
 
 Hostinger hosts the website, and Google supplies its fonts and its analytics service, as described above. Information about how Google uses data from sites that use its services is available at [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). Each provider handles the technical data it receives under its own terms and privacy policy.
 
@@ -88,7 +88,7 @@ Our service providers operate internationally. Information you send us, and the 
 
 Depending on where you live and which laws apply, you may have rights concerning access, correction, deletion, restriction, portability, or objection to certain uses of your information. Where processing is based on consent, you may have a right to withdraw that consent without affecting earlier lawful processing.
 
-To make a request, email stackrow@gmail.com and explain what you would like us to do. We may need limited information to verify your identity and locate the relevant records. Please do not send an identity document unless specifically requested through an appropriate process.
+To make a request, email stackrow205@gmail.com and explain what you would like us to do. We may need limited information to verify your identity and locate the relevant records. Please do not send an identity document unless specifically requested through an appropriate process.
 
 We will assess and respond to requests under applicable law. Some rights are subject to legal conditions or exceptions. You may also have the right to complain to the data protection or consumer authority where you live.
 
@@ -110,4 +110,4 @@ We will update this policy when the practices it describes change. The effective
 
 ## Contact
 
-Send privacy questions to [stackrow@gmail.com](mailto:stackrow@gmail.com).
+Send privacy questions to [stackrow205@gmail.com](mailto:stackrow205@gmail.com).

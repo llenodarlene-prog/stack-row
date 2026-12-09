@@ -1,7 +1,7 @@
 ---
 title: Contact Stack Row
 seo_title: Contact Stack Row | Editorial, Corrections and Inquiries
-description: Contact Stack Row with editorial questions, corrections, research leads, contributor proposals, or business inquiries. Email stackrow@gmail.com.
+description: Contact Stack Row with editorial questions, corrections, research leads, contributor proposals, or business inquiries. Email stackrow205@gmail.com.
 slug: /contact/
 type: page
 primary_keyword: contact Stack Row
@@ -11,7 +11,9 @@ complete: true
 
 # Contact Stack Row
 
-Have a question about our coverage, a correction to suggest, or a technology topic worth examining? Email [stackrow@gmail.com](mailto:stackrow@gmail.com).
+Have a question about our coverage, a correction to suggest, or a technology topic worth examining? Email [stackrow205@gmail.com](mailto:stackrow205@gmail.com).
+
+For editorial matters and contributor proposals, you can also reach our content lead, [Darlene Aberin](/about/darlene-aberin/), at [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).
 
 A clear subject line and relevant details help us understand your message.
 
@@ -40,5 +42,5 @@ Please do not email passwords, access keys, confidential customer records, or ot
 For privacy questions, use the subject “Privacy Request.” Details about the handling of personal information belong in our [Privacy Policy](/privacy/).
 
 ::: actions
-[Email Stack Row](mailto:stackrow@gmail.com)
+[Email Stack Row](mailto:stackrow205@gmail.com)
 :::
