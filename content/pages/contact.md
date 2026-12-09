@@ -13,6 +13,8 @@ complete: true
 
 Have a question about our coverage, a correction to suggest, or a technology topic worth examining? Email [stackrow205@gmail.com](mailto:stackrow205@gmail.com).
 
+For editorial matters and contributor proposals, you can also reach our content lead, [Darlene Aberin](/about/darlene-aberin/), at [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).
+
 A clear subject line and relevant details help us understand your message.
 
 ## What to Include
