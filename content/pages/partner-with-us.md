@@ -14,7 +14,7 @@ complete: true
 Reach the people who choose, build, and run business technology. Stack Row works with technology and SaaS companies on sponsored posts, guest posts, and brand features that meet the same evidence standard as the rest of the publication.
 
 ::: actions
-[Email a Partnership Inquiry](mailto:stackrow@gmail.com) [See the Options](#options)
+[Email a Partnership Inquiry](mailto:stackrow205@gmail.com) [See the Options](#options)
 :::
 
 ## Ways to Work With Us {#options}
@@ -77,5 +77,5 @@ A short, specific inquiry helps us reply with the right information. Please incl
 Rates and availability are shared in reply to your inquiry.
 
 ::: actions
-[Email stackrow@gmail.com](mailto:stackrow@gmail.com)
+[Email stackrow205@gmail.com](mailto:stackrow205@gmail.com)
 :::
