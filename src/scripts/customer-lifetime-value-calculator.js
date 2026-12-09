@@ -7,7 +7,7 @@
   const C = window.StackRowBusinessTools?.Clv;
   if (!T || !C) return;
   const NUM = /^-?[\d,]{0,15}(\.\d{0,6})?$/;
-  const numeric = ['sub_arpa', 'sub_margin', 'sub_churn', 'sub_horizon', 's_revenue', 's_orders', 's_customers', 's_margin', 's_lifespan', 'd_arpa', 'd_margin', 'd_churn', 'd_discount', 'd_horizon', 'h_revenue', 'h_costs', 'h_customers', 'cac', 'spread'];
+  const numeric = ['sub_arpa', 'sub_margin', 'sub_churn', 'sub_horizon', 's_revenue', 's_orders', 's_customers', 's_margin', 's_lifespan', 'd_arpa', 'd_margin', 'd_churn', 'd_discount', 'd_horizon', 'h_revenue', 'h_costs', 'h_customers', 'cac', 'spread', 'sub_expansion', 'new_customers'];
   const restore = Object.fromEntries(numeric.map(n => [n, { pattern: NUM, maxLength: 24 }]));
   Object.assign(restore, { sub_arpa_unit: /^(month|year)$/, sub_churn_unit: /^(month|year)$/, s_period: /^(1|3|6|12)$/, currency: /^(USD|EUR|GBP|CAD|AUD)$/ });
   const pct = v => `${T.formatNumber(v, 2)}%`;
@@ -86,21 +86,23 @@
       const margin = c.number('sub_margin', { required: true, label: 'gross margin', max: 100 });
       const churnRaw = c.number('sub_churn', { required: true, label: 'a churn rate' });
       const horizon = c.number('sub_horizon', { label: 'a horizon', whole: true, max: 600 });
-      if ([arpaRaw, margin, churnRaw, horizon, cac, spread].some(Number.isNaN)) return null;
+      const expansion = c.number('sub_expansion', { label: 'an expansion rate', max: 50 });
+      const newCustomers = c.number('new_customers', { label: 'new customers', whole: true, max: 1e7 });
+      if ([arpaRaw, margin, churnRaw, horizon, expansion, newCustomers, cac, spread].some(Number.isNaN)) return null;
       const arpa = c.value('sub_arpa_unit') === 'year' ? arpaRaw / 12 : arpaRaw;
       if (churnRaw >= 100) { c.fail('sub_churn', 'Churn of 100% or more means every customer leaves in the first period. Use a lower rate.'); return null; }
       const churn = c.value('sub_churn_unit') === 'year' ? C.monthlyFromAnnualChurn(churnRaw) : churnRaw;
-      const run = (m, ch) => C.subscriptionClv({ arpaMonthly: arpa, marginPct: m, churnMonthlyPct: ch, horizonMonths: horizon });
+      const run = (m, ch) => C.subscriptionClv({ arpaMonthly: arpa, marginPct: m, churnMonthlyPct: ch, horizonMonths: horizon, expansionMonthlyPct: expansion });
       const r = run(margin, churn);
       if (!r.ok) { c.fail(r.field, r.message); return null; }
       const low = run(Math.max(0, margin * (1 - s)), churn * (1 + s)); const high = run(Math.min(100, margin * (1 + s)), churn * (1 - s));
       const ue = C.unitEconomics(r.ltv, cac, r.monthlyContribution);
       return {
-        metrics: [['Customer lifetime value', money(r.ltv), r.horizonUsed ? `${money(r.monthlyContribution)} × ${horizon} months (zero churn, finite horizon)` : `${money(r.monthlyContribution)} ÷ ${pct(churn)} monthly churn`, true], ['Monthly contribution', money(r.monthlyContribution), `${money(arpa)} × ${pct(margin)}`], ['Average lifetime', `${n2(r.lifetimeMonths)} months`, r.horizonUsed ? 'Horizon you entered' : `1 ÷ ${pct(churn)}`], ...(ue ? [['LTV to CAC', `${n2(ue.ratio)} : 1`, `${money(r.ltv)} ÷ ${money(cac)}`], ['CAC payback', `${n2(ue.paybackMonths)} months`, `${money(cac)} ÷ ${money(r.monthlyContribution)}`]] : [])],
+        metrics: [['Customer lifetime value', money(r.ltv), r.horizonUsed ? `${money(r.monthlyContribution)} a month summed over ${horizon} months${expansion ? ' with expansion' : ' (zero churn)'}` : expansion ? `${money(r.monthlyContribution)} ÷ (1 − (1 + ${pct(expansion)}) × (1 − ${pct(churn)}))` : `${money(r.monthlyContribution)} ÷ ${pct(churn)} monthly churn`, true], ['Monthly contribution', money(r.monthlyContribution), `${money(arpa)} × ${pct(margin)}`], ['Average lifetime', `${n2(r.lifetimeMonths)} months`, r.horizonUsed ? 'Horizon you entered' : `1 ÷ ${pct(churn)}`], ...(ue ? [['LTV to CAC', `${n2(ue.ratio)} : 1`, `${money(r.ltv)} ÷ ${money(cac)}`], ['CAC payback', `${n2(ue.paybackMonths)} months`, `${money(cac)} ÷ ${money(r.monthlyContribution)}`]] : []), ...(newCustomers && cac ? [['Monthly acquisition spend', money(newCustomers * cac), `${n2(newCustomers)} new customers × ${money(cac)}`], ['Lifetime value of each monthly cohort', money(newCustomers * r.ltv), `${n2(newCustomers)} × ${money(r.ltv)}`]] : [])],
         nodes: [viz.range('Scenario range', { low: low.ok ? low.ltv : 0, high: high.ok ? high.ltv : 0, max: Math.max(high.ok ? high.ltv : 1, 1), lowDisplay: `Conservative ${low.ok ? money(low.ltv) : 'n/a'}`, highDisplay: `Optimistic ${high.ok ? money(high.ltv) : 'n/a'}` })],
-        lines: [c.value('sub_churn_unit') === 'year' ? `${pct(churnRaw)} annual churn equals ${pct(churn)} a month, assuming a steady rate.` : '', 'This simple formula assumes churn and revenue stay constant. Real cohorts usually churn faster at first.'].filter(Boolean),
+        lines: [c.value('sub_churn_unit') === 'year' ? `${pct(churnRaw)} annual churn equals ${pct(churn)} a month, assuming a steady rate.` : '', expansion ? `Includes ${pct(expansion)} monthly expansion on retained accounts, which offsets part of churn.` : '', 'This simple formula assumes churn and revenue stay constant. Real cohorts usually churn faster at first.'].filter(Boolean),
         warning: !high.ok && churn * (1 - s) <= 0 ? 'The optimistic case reaches zero churn, which needs a horizon. Enter one to see it.' : '',
-        inputs: [['Model', 'Subscription'], ['Revenue per account (monthly)', money(arpa)], ['Gross margin', pct(margin)], ['Monthly churn', pct(churn)], ['Horizon', horizon ? `${horizon} months` : 'Not used'], ['CAC', cac ? money(cac) : 'Not entered'], ['Scenario range', `±${pct(spread)}`]],
+        inputs: [['Model', 'Subscription'], ['Revenue per account (monthly)', money(arpa)], ['Gross margin', pct(margin)], ['Monthly churn', pct(churn)], ['Monthly expansion', expansion ? pct(expansion) : 'Not used'], ['Horizon', horizon ? `${horizon} months` : 'Not used'], ['New customers per month', newCustomers ? n2(newCustomers) : 'Not entered'], ['CAC', cac ? money(cac) : 'Not entered'], ['Scenario range', `±${pct(spread)}`]],
         outputs: [['LTV (base)', money(r.ltv)], ['LTV (conservative)', low.ok ? money(low.ltv) : 'n/a'], ['LTV (optimistic)', high.ok ? money(high.ltv) : 'n/a'], ['Monthly contribution', money(r.monthlyContribution)], ['Lifetime months', n2(r.lifetimeMonths)], ...(ue ? [['LTV:CAC', `${n2(ue.ratio)}:1`], ['Payback months', n2(ue.paybackMonths)]] : [])]
       };
     }
