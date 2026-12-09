@@ -12,21 +12,21 @@ category: Cybersecurity
 app_category: SecurityApplication
 action: Open tracker
 card: Follow recent cyberattacks, outages and AI agent incidents, plus live exploited vulnerabilities.
-reviewed: 2026-11-20
+reviewed: 2026-12-09
 primary_keyword: cyberattack tracker
 complete: true
 ---
 
 # Cyberattack Tracker
 
-A cyberattack tracker collects recent attacks and outages in one place, with what happened, the stated cause and where things stand. This tracker covers supply-chain attacks, ransomware, major outages and AI agent incidents, each checked against named reporting. A live panel shows the vulnerabilities CISA says attackers are exploiting right now.
+A cyberattack tracker collects recent attacks and outages in one place, with what happened, the stated cause and where things stand. This tracker covers data breaches, supply-chain attacks, ransomware, major outages and AI agent incidents, each checked against named reporting. A live panel shows the vulnerabilities CISA says attackers are exploiting right now.
 
 ## How to Use the Tracker
 
 - **Incidents** lists events newest first. Filter by type, search for a company or cause, or filter by status. Open "Cause, impact, timeline and sources" on any card for the details, and copy a direct link to share it.
 - **Live: exploited vulnerabilities** loads CISA's Known Exploited Vulnerabilities catalog in your browser and refreshes every 15 minutes while the page is open. Search by vendor or CVE, show only flaws linked to ransomware, or change the time window.
 
-The four numbers at the top count tracked incidents, cyberattacks, outages and attacks where AI involvement has been confirmed.
+The four numbers at the top count tracked incidents, cyberattacks, outages, and attacks the affected company says were carried out with AI assistance.
 
 ## What Each Label Means
 
