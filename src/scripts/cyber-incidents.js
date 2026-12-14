@@ -5,19 +5,56 @@
 (function (root) {
   'use strict';
   root.StackRowIncidents = {
-    updated: '2026-12-09T12:00:00Z',
+    updated: '2026-12-14T12:00:00Z',
     incidents: [
       {
+        id: 'ryanair-apexx-2026-12', date: '2026-12-03', title: 'Ryanair says a breach at payment provider APEXX exposed about 500,000 passengers\' details',
+        orgs: ['Ryanair', 'APEXX'], type: 'supply-chain', sector: 'Travel', status: 'investigating', ai: 'none-reported',
+        summary: 'Ryanair said an unauthorized third party accessed a database at APEXX, its third-party payment provider, on or around December 3. Names, contact details and booking references were exposed.',
+        cause: 'Unauthorized access to the payment provider\'s database. The method has not been disclosed.',
+        impact: 'About 500,000 passengers. Ryanair says card numbers, security codes and other financial data were not exposed. APEXX has stopped processing Ryanair payments until the incident is resolved.',
+        timeline: [['2026-12-03', 'Unauthorized access to the APEXX database, according to Ryanair.'], ['2026-12-11', 'Ryanair discloses the breach and notifies regulators and customers.']],
+        sources: [['BleepingComputer', 'https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/'], ['Irish Examiner', 'https://www.irishexaminer.com/news/arid-41949574.html']]
+      },
+      {
+        id: 'nestle-2026-12', date: '2026-12-10', title: 'Nestlé confirms hackers accessed employee, consumer and partner data',
+        orgs: ['Nestlé'], type: 'breach', sector: 'Consumer goods', status: 'investigating', ai: 'none-reported',
+        summary: 'Nestlé said it found unauthorized third-party access to some company data, including employee information and some consumer and partner data. Business operations and customer service were not affected.',
+        cause: 'Not disclosed. Two extortion groups claimed the attack; Nestlé has not confirmed either claim.',
+        impact: 'The number of people affected has not been disclosed. Nestlé is notifying authorities and affected individuals.',
+        timeline: [['2026-12', 'Extortion groups claim to have stolen Nestlé data.'], ['2026-12-10', 'Nestlé confirms unauthorized access to company data.']],
+        sources: [['SecurityWeek', 'https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/'], ['Swissinfo', 'https://www.swissinfo.ch/eng/swiss-economy/nestl%C3%A9-confirms-we-have-been-the-victim-of-a-cyber-attack/92520114']]
+      },
+      {
+        id: 'avant-2026-12', date: '2026-12-07', title: 'Online lender Avant reports a breach affecting nearly 11 million people',
+        orgs: ['Avant'], type: 'breach', sector: 'Finance', status: 'contained', ai: 'none-reported',
+        summary: 'A filing with the Oregon Department of Justice lists 10,986,148 affected people. Depending on the person, exposed data may include Social Security numbers, dates of birth, and bank account and routing numbers.',
+        cause: 'An intruder logged in with credentials belonging to one of Avant\'s vendors. Avant believes the activity may have started as early as April 8. The N0n extortion group claimed the attack.',
+        impact: 'Nearly 11 million people notified. Avant is offering two years of free credit monitoring.',
+        timeline: [['2026-04-08', 'Earliest suspected unauthorized activity.'], ['2026-10-27', 'Breach discovered.'], ['2026-12-07', 'State filings list nearly 11 million affected people.']],
+        sources: [['SecurityWeek', 'https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/']]
+      },
+      {
+        id: 'principal-2026-12', date: '2026-12-02', title: 'Principal Financial takes systems offline after suspicious activity, locking customers out of accounts',
+        orgs: ['Principal Financial Group'], type: 'breach', sector: 'Finance', status: 'investigating', ai: 'none-reported',
+        summary: 'Principal detected suspicious activity late on December 2 and took systems offline as a precaution. Its website, customer portals, mobile app and call centers were affected, leaving retirement and insurance customers unable to access accounts for days.',
+        cause: 'Not disclosed. Principal has not described the attack type or how access was gained.',
+        impact: 'Principal says its investigation has found no impact on customer data or accounts. Restoration was still under way on December 11.',
+        timeline: [['2026-12-02', 'Suspicious activity detected; systems taken offline.'], ['2026-12-11', 'Principal says it expects progress restoring access that week.']],
+        sources: [['BleepingComputer', 'https://www.bleepingcomputer.com/news/security/principal-financial-group-hit-by-cyberattack-takes-systems-offline/'], ['Insurance Business', 'https://www.insurancebusinessmag.com/us/news/benefits/401k-cyberattack-locks-millions-out-of-principal-financial-accounts-600838.aspx']]
+      },
+      {
         id: 'lg-energy-solution-2026-12', date: '2026-12-06', title: 'LG Energy Solution pauses production at all 15 battery plants after a cyberattack',
-        orgs: ['LG Energy Solution', 'Tesla', 'General Motors'], type: 'breach', sector: 'Manufacturing', status: 'investigating', ai: 'none-reported',
+        orgs: ['LG Energy Solution', 'Tesla', 'General Motors'], type: 'breach', sector: 'Manufacturing', status: 'resolved', ai: 'none-reported',
         summary: 'The world\'s third-largest EV battery maker detected an external cyberattack early on December 6 and shut down its network systems, halting production at its plants in South Korea, the United States, China, Poland, Indonesia and Canada.',
-        cause: 'Not disclosed. Korean media described a suspected ransomware attack, but no group had claimed it and the company had not confirmed encryption or data theft.',
+        cause: 'Not disclosed. Korean media described a suspected ransomware attack, but the company has not confirmed ransomware, a ransom demand, the attacker or any data theft.',
         impact: 'A regulatory filing said the suspended Korean operations account for 32.4% of current revenue. Customers including Tesla and GM could face supply delays.',
         timeline: [
           ['2026-12-06', 'Attack detected in the early hours; networks shut down and production suspended.'],
-          ['2026-12-07', 'Seven of 15 plants resume by 3 p.m. KST and 10 of 15 by 10 p.m. KST, the company says.']
+          ['2026-12-07', 'Seven of 15 plants resume by 3 p.m. KST and 10 of 15 by 10 p.m. KST, the company says.'],
+          ['2026-12-09', 'All 15 plants back in production by 10 p.m. KST, about 87 hours after the shutdown.']
         ],
-        sources: [['BleepingComputer', 'https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/'], ['Al Jazeera', 'https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know']]
+        sources: [['BleepingComputer', 'https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/'], ['Seoul Economic Daily', 'https://en.sedaily.com/economy/2026/12/09/lg-energy-solution-restarts-all-15-global-plants-87-hours'], ['Al Jazeera', 'https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know']]
       },
       {
         id: 'doordash-2026-11', date: '2026-11-25', title: 'DoorDash breach exposes customer contact and delivery address data after an AI-assisted attack',
@@ -38,8 +75,8 @@
         summary: 'Australia\'s largest supermarket chain said attackers accessed its group customer database, exposing names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers.',
         cause: 'Unauthorized database access; the method has not been disclosed.',
         impact: 'The database holds about 14 million records; the number of affected people is still being assessed. Card details, bank details and passwords were not affected, the company says. New Zealand customers were not affected.',
-        timeline: [['2026-12-04', 'Woolworths discloses the breach, restricts its website and rewards app, and notifies the ACSC and OAIC.']],
-        sources: [['BleepingComputer', 'https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/'], ['iTnews', 'https://www.itnews.com.au/news/woolworths-group-customer-database-breached-630876']]
+        timeline: [['2026-12-04', 'Woolworths discloses the breach, restricts its website and rewards app, and notifies the ACSC and OAIC.'], ['2026-12', 'Data advertised for sale on a hacking forum; the seller claims about 10 million customers. Woolworths says it has not verified the data.']],
+        sources: [['BleepingComputer', 'https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/'], ['Australian Cyber Security Magazine', 'https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/'], ['iTnews', 'https://www.itnews.com.au/news/woolworths-group-customer-database-breached-630876']]
       },
       {
         id: 'uk-ransom-ban-2026-12', date: '2026-12-03', title: 'UK confirms a ban on ransomware payments by public bodies and critical infrastructure',

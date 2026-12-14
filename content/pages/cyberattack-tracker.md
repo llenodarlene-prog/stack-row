@@ -12,7 +12,7 @@ category: Cybersecurity
 app_category: SecurityApplication
 action: Open tracker
 card: Follow recent cyberattacks, outages and AI agent incidents, plus live exploited vulnerabilities.
-reviewed: 2026-12-09
+reviewed: 2026-12-14
 primary_keyword: cyberattack tracker
 complete: true
 ---
