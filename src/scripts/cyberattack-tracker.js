@@ -10,9 +10,9 @@
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
   const icon = name => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'ti'); s.setAttribute('aria-hidden', 'true'); const u = document.createElementNS('http://www.w3.org/2000/svg', 'use'); u.setAttribute('href', `#ti-${name}`); s.append(u); return s; };
-  const TYPES = { all: ['All', 'list'], 'supply-chain': ['Supply chain', 'hierarchy-2'], ransomware: ['Ransomware', 'lock'], outage: ['Outage', 'alert-triangle'], 'ai-agent': ['AI agents', 'robot'] };
+  const TYPES = { all: ['All', 'list'], 'supply-chain': ['Supply chain', 'hierarchy-2'], ransomware: ['Ransomware', 'lock'], breach: ['Data breach', 'database'], outage: ['Outage', 'alert-triangle'], 'ai-agent': ['AI agents', 'robot'] };
   const STATUS = { investigating: 'Investigating', contained: 'Contained', resolved: 'Resolved', policy: 'Policy change' };
-  const AI = { 'none-found': 'No AI involvement found', 'none-reported': 'No AI link reported', reported: 'Agent activity reported', confirmed: 'Agent behavior confirmed', policy: 'AI agent policy' };
+  const AI = { 'none-found': 'No AI involvement found', 'none-reported': 'No AI link reported', reported: 'Agent activity reported', confirmed: 'Agent behavior confirmed', 'ai-assisted': 'AI-assisted attack, per the company', policy: 'AI agent policy' };
   const fmtDate = d => { const [y, m, day] = d.split('-').map(Number); return new Intl.DateTimeFormat('en-US', { month: 'short', day: day ? 'numeric' : undefined, year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(y, (m || 1) - 1, day || 1))); };
   const updated = new Date(DATA.updated);
   const incidents = DATA.incidents;
@@ -22,9 +22,9 @@
   // Summary stats.
   const stats = [
     ['Incidents tracked', String(incidents.length), `Since ${fmtDate(incidents.map(i => i.date).sort()[0].slice(0, 7))}`],
-    ['Cyberattacks', String(incidents.filter(i => ['supply-chain', 'ransomware'].includes(i.type)).length), 'Supply chain and ransomware'],
+    ['Cyberattacks', String(incidents.filter(i => ['supply-chain', 'ransomware', 'breach'].includes(i.type) && i.status !== 'policy').length), 'Breaches, supply chain and ransomware'],
     ['Outages', String(incidents.filter(i => i.type === 'outage').length), 'None caused by an attack'],
-    ['Attacks with AI confirmed', String(incidents.filter(i => ['supply-chain', 'ransomware'].includes(i.type) && i.ai === 'confirmed').length), 'Across tracked attacks']
+    ['AI-assisted attacks', String(incidents.filter(i => ['supply-chain', 'ransomware', 'breach'].includes(i.type) && ['confirmed', 'ai-assisted'].includes(i.ai)).length), 'Confirmed by the affected company']
   ];
   const statBox = $('trk-stats');
   for (const [label, value, note] of stats) { const c = el('div', 'trk-stat'); c.append(el('p', 'trk-stat-value', value), el('p', 'trk-stat-label', label), el('p', 'trk-stat-note', note)); statBox.append(c); }
