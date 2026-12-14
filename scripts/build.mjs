@@ -198,6 +198,17 @@ function image(key, { sizes, eager = false, decorative = false }) {
 }
 
 const typeLabels = { article: 'Article', blog: 'Blog' };
+// Visible publish and update dates. Scheduled posts carry their scheduled day,
+// which is the day they go live.
+const isoDate = value => new Date(publishInstant(value)).toISOString();
+const shortDate = value => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(publishInstant(value)));
+const fullDate = value => new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(publishInstant(value)));
+const dateTag = (value, fmt = shortDate) => value ? `<time datetime="${isoDate(value)}">${fmt(value)}</time>` : '';
+const postDates = item => {
+  if (!item.published) return '';
+  const updated = item.modified && isoDate(item.modified).slice(0, 10) > isoDate(item.published).slice(0, 10);
+  return `<span>Published ${dateTag(item.published, fullDate)}</span>${updated ? `<span>Updated ${dateTag(item.modified, fullDate)}</span>` : ''}`;
+};
 const pills = item => `<span class="pill pill-${item.type}">${typeLabels[item.type]}</span>${item.draft ? '<span class="pill pill-draft">Draft</span>' : ''}`;
 
 function cardKind(entry) {
@@ -215,7 +226,7 @@ function card(entry) {
   const badge = glyph ? `<span class="icon-badge">${icon(glyph)}</span>` : '';
   if (kind === 'chip') return `<li class="chip">${badge}<span>${escapeHtml(title)}</span></li>`;
   const media = kind === 'topic' && target.image ? `<div class="card-media">${image(target.image, { sizes: '(min-width: 900px) 380px, 100vw' })}</div>` : '';
-  const label = kind === 'post' ? `<p class="pill-row">${pills(target)}</p>` : '';
+  const label = kind === 'post' ? `<p class="pill-row">${pills(target)}${target.published ? `<span class="card-date">${dateTag(target.published)}</span>` : ''}</p>` : '';
   const heading = href ? `<a href="${href}">${escapeHtml(title)}</a>` : escapeHtml(title);
   const more = href ? `<span class="card-more" aria-hidden="true">${kind === 'topic' ? 'Explore' : 'Read'} ${icon('arrow-right')}</span>` : '';
   return `<article class="card card-${kind}">${media}<div class="card-body">${badge}${label}<h3>${heading}</h3>${text ? render(text) : ''}${more}</div></article>`;
@@ -245,7 +256,7 @@ function coverage(item) {
   const filters = types.size > 1
     ? `<div class="filters" role="group" aria-label="Filter coverage"><button type="button" data-filter="all" aria-pressed="true">All Content</button><button type="button" data-filter="article" aria-pressed="false">Articles</button><button type="button" data-filter="blog" aria-pressed="false">Blogs</button></div>`
     : '';
-  const rows = hubPosts.map(post => `<tr data-type="${post.type}"><td class="index-title"><a href="${post.slug}">${escapeHtml(post.title)}</a><p>${escapeHtml(post.description)}</p></td><td class="index-type">${pills(post)}</td><td class="index-length">${minutes(post)} min read</td><td class="index-arrow" aria-hidden="true">${icon('arrow-right')}</td></tr>`).join('');
+  const rows = hubPosts.map(post => `<tr data-type="${post.type}"><td class="index-title"><a href="${post.slug}">${escapeHtml(post.title)}</a><p>${escapeHtml(post.description)}</p></td><td class="index-type">${pills(post)}</td><td class="index-length">${post.published ? `${dateTag(post.published)}<br>` : ''}${minutes(post)} min read</td><td class="index-arrow" aria-hidden="true">${icon('arrow-right')}</td></tr>`).join('');
   return `${filters}<div class="table-wrap index-wrap"><table class="index-table"><thead><tr><th scope="col">Title</th><th scope="col">Type</th><th scope="col" class="index-length">Length</th><th scope="col" class="index-arrow"><span class="visually-hidden">Open</span></th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
@@ -492,8 +503,8 @@ function schemaFor(item, url) {
       '@type': item.type === 'blog' ? 'BlogPosting' : 'Article',
       '@id': articleId, headline: item.title, description: item.description, url,
       mainEntityOfPage: { '@id': pageId }, image: `${siteUrl}${socialImage(item)}`,
-      datePublished: item.published || undefined,
-      dateModified: item.modified || item.published || undefined,
+      datePublished: item.published ? isoDate(item.published) : undefined,
+      dateModified: item.modified || item.published ? isoDate(item.modified || item.published) : undefined,
       author: item.author ? { '@type': 'Person', name: item.author, url: item.author_url ? canonical(siteUrl, item.author_url) : undefined } : { '@id': orgId },
       publisher: { '@id': orgId },
       articleSection: hubFor(item)?.label || hubFor(item)?.title || undefined,
@@ -675,7 +686,7 @@ function main(item) {
     const figure = picture ? `<figure class="post-figure"><div class="shell">${image(picture, { sizes: '(min-width: 1240px) 1200px, 100vw', eager: true })}</div></figure>` : '';
     const crumbs = `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a>${hub ? `<span aria-hidden="true">/</span><a href="${hub.slug}">${escapeHtml(hub.label || hub.title)}</a>` : ''}</nav>`;
     const byline = item.author ? `<span>By ${item.author_url ? `<a href="${item.author_url}">${escapeHtml(item.author)}</a>` : escapeHtml(item.author)}</span>` : '';
-    const meta = isPost(item) ? `<p class="post-meta">${pills(item)}${byline}<span>${minutes(item)} min read</span></p>` : '';
+    const meta = isPost(item) ? `<p class="post-meta">${pills(item)}${byline}${postDates(item)}<span>${minutes(item)} min read</span></p>` : '';
     const toc = isPost(item) && outline.length > 2
       ? `<aside class="post-aside"><nav class="toc" aria-label="On This Page"><p class="toc-title">On This Page</p><ol>${outline.map(entry => `<li><a href="#${entry.id}">${entry.text}</a></li>`).join('')}</ol></nav></aside>`
       : '';

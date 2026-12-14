@@ -69,7 +69,8 @@ code { padding: .12rem .4rem; border: 1px solid var(--sr-border); border-radius:
 .icon-badge { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: var(--sr-radius); background: var(--sr-tint); color: var(--sr-blue); }
 .icon-badge .icon { width: 1.35rem; height: 1.35rem; }
 .icon-badge-large { background: var(--sr-navy); color: var(--sr-cyan); }
-.pill-row { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .8rem; }
+.pill-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0 0 .8rem; }
+.card-date { color: var(--sr-muted); font: 400 .74rem/1.4 var(--sr-mono); }
 .pill { display: inline-block; padding: .2rem .5rem; border-radius: 4px; font: 500 .68rem/1.4 var(--sr-mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 .pill-article { background: var(--sr-tint); color: #1d4ed8; }
 .pill-blog { background: #e3f8fc; color: #0e7490; }
