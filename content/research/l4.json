@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "content_id": "L4",
+  "slug": "/developer-data/best-data-catalog-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-14",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-14",
+      "keyword": "data catalog tools",
+      "search_volume": 480,
+      "seo_difficulty": 23,
+      "cpc_usd": 27.84,
+      "source": "Ubersuggest keyword data in the owner research brief (StackRow Developer & Data Next 10, 2026-12-14)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Developer & Data Next 10, 2026-12-14). Documentation-based comparison; no hands-on testing claimed; no pricing or statistics claimed.",
+  "sources": [
+    {
+      "url": "https://docs.datahub.com/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.open-metadata.org/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.atlan.com/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.alation.com/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://productresources.collibra.com/docs/collibra/latest/Content/Catalog/to_catalog.htm",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.informatica.com/products/data-governance/cloud-data-governance-and-catalog.html",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.snowflake.com/en/product/features/horizon/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.cloud.google.com/knowledge-catalog/docs",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/data-catalog-get-started",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "corrections": [
+    "Moved the Quick Answer into the introduction and added Key Takeaways.",
+    "Replaced the Related Stack Row Resources list with contextual body links.",
+    "Renamed Sources to Resources and added a captioned product screenshot for each listed tool where an official product view was available."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}
