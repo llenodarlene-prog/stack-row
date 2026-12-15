@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "content_id": "L7",
+  "slug": "/cloud-infrastructure/best-log-management-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-14",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-14",
+      "keyword": "log management tools",
+      "search_volume": 390,
+      "seo_difficulty": 34,
+      "cpc_usd": 161.24,
+      "source": "Ubersuggest keyword data in the owner research brief (StackRow Developer & Data Next 10, 2026-12-14)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Developer & Data Next 10, 2026-12-14). Documentation-based comparison; no hands-on testing claimed; no pricing or statistics claimed.",
+  "sources": [
+    {
+      "url": "https://docs.splunk.com/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.elastic.co/docs/solutions/observability/logs",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.datadoghq.com/logs/log_configuration/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://grafana.com/docs/loki/latest/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.sumologic.com/solutions/log-management/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://go2docs.graylog.org/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.newrelic.com/docs/logs/get-started/get-started-log-management/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.logz.io/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://betterstack.com/docs/logs/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://documentation.solarwinds.com/en/success_center/loggly/default.htm",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "corrections": [
+    "Moved the Quick Answer into the introduction and added Key Takeaways.",
+    "Replaced the Related Stack Row Resources list with contextual body links.",
+    "Renamed Sources to Resources and added a captioned product screenshot for each listed tool where an official product view was available."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}

@@ -5245,5 +5245,518 @@
     "tool": "Snyk",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/images/data-lineage-server-room-laptop-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "An engineer checks a laptop beside a glass-walled server room",
+    "credit": "Photo by Christina Morillo on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-lineage-server-room-laptop-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "An engineer checks a laptop beside a glass-walled server room",
+    "credit": "Photo by Christina Morillo on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-quality-chart-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "An analyst reviews a volatile line chart on a laptop at a desk",
+    "credit": "Photo by Mikhail Nilov on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-quality-chart-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "An analyst reviews a volatile line chart on a laptop at a desk",
+    "credit": "Photo by Mikhail Nilov on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/etl-elt-whiteboard-session-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Developers work at code screens while a colleague sketches curves on a whiteboard",
+    "credit": "Photo by Mikhail Nilov on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/etl-elt-whiteboard-session-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Developers work at code screens while a colleague sketches curves on a whiteboard",
+    "credit": "Photo by Mikhail Nilov on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-catalog-team-dashboard-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two colleagues discuss a data dashboard on a laptop in a bright office",
+    "credit": "Photo by Vitaly Gariev on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-catalog-team-dashboard-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two colleagues discuss a data dashboard on a laptop in a bright office",
+    "credit": "Photo by Vitaly Gariev on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/devops-code-review-desk-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A developer points at code on a laptop screen beside a keyboard",
+    "credit": "Photo by Jakub Zerdzicki on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/devops-code-review-desk-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A developer points at code on a laptop screen beside a keyboard",
+    "credit": "Photo by Jakub Zerdzicki on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/ci-cd-code-editor-laptop-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A laptop on a wooden desk shows a code editor with a project tree",
+    "credit": "Photo by Daniil Komov on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/ci-cd-code-editor-laptop-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A laptop on a wooden desk shows a code editor with a project tree",
+    "credit": "Photo by Daniil Komov on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/log-management-network-switch-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Ethernet cables bundled with blue ties run into a row of network modules",
+    "credit": "Photo by Sergei Starostin on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/log-management-network-switch-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Ethernet cables bundled with blue ties run into a row of network modules",
+    "credit": "Photo by Sergei Starostin on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/database-monitoring-server-racks-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Rack-mounted servers with status lights in a data center aisle",
+    "credit": "Photo by Sergei Starostin on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/database-monitoring-server-racks-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Rack-mounted servers with status lights in a data center aisle",
+    "credit": "Photo by Sergei Starostin on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-catalog-dictionary-paperwork-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "A person writes on printed forms next to a laptop showing data charts",
+    "credit": "Photo by Kampus Production on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-catalog-dictionary-paperwork-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "A person writes on printed forms next to a laptop showing data charts",
+    "credit": "Photo by Kampus Production on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-observability-fiber-cables-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Blue fiber cables plugged into server ports with green status lights",
+    "credit": "Photo by Brett Sayles on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/images/data-observability-fiber-cables-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Blue fiber cables plugged into server ports with green status lights",
+    "credit": "Photo by Brett Sayles on Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "path": "/assets/screenshots/openmetadata-column-lineage-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 939,
+    "alt": "OpenMetadata lineage graph showing column-level links between tables and a dashboard",
+    "tool": "OpenMetadata",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/datahub-column-lineage-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 698,
+    "alt": "DataHub lineage view tracing columns across upstream and downstream datasets",
+    "tool": "DataHub",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/atlan-impact-lineage-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 630,
+    "alt": "Atlan lineage graph linking raw orders and customer tables to a revenue model",
+    "tool": "Atlan",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/great-expectations-data-docs-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 753,
+    "alt": "Great Expectations Data Docs page listing failed and passed column expectations",
+    "tool": "Great Expectations",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/soda-failed-check-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 707,
+    "alt": "Soda failed rows analysis table for a data quality check",
+    "tool": "Soda",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/aws-glue-data-quality-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 571,
+    "alt": "AWS Glue Data Quality score and rule results for a table",
+    "tool": "AWS Glue Data Quality",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/datahub-search-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 898,
+    "alt": "DataHub search results with type, platform, and domain filters",
+    "tool": "DataHub",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/atlan-asset-discovery-product-view-2026-12.webp",
+    "width": 1258,
+    "height": 1056,
+    "alt": "Atlan asset page for a sales expenses table with summary, owners, and tags",
+    "tool": "Atlan",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/databricks-unity-catalog-product-view-2026-12.webp",
+    "width": 1456,
+    "height": 514,
+    "alt": "Databricks Catalog Explorer listing catalogs and suggested assets",
+    "tool": "Databricks Unity Catalog",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/github-actions-visualization-graph-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 969,
+    "alt": "GitHub Actions workflow graph with build, integration, lint, and deploy jobs",
+    "tool": "GitHub Actions",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/argo-cd-sync-view-product-view-2026-12.webp",
+    "width": 1428,
+    "height": 507,
+    "alt": "Argo CD application view showing healthy and synced resources in a tree",
+    "tool": "Argo CD",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/terraform-plan-review-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 1812,
+    "alt": "HCP Terraform run page showing a finished plan awaiting confirmation",
+    "tool": "Terraform",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/elastic-discover-logs-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 923,
+    "alt": "Elastic Discover with a log query, histogram, and document table",
+    "tool": "Elastic",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/grafana-loki-logs-drilldown-product-view-2026-12.webp",
+    "width": 1440,
+    "height": 1100,
+    "alt": "Grafana Logs Drilldown view of a service with log volume and lines",
+    "tool": "Grafana Loki",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/datadog-log-management-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 1050,
+    "alt": "Datadog trace view with correlated log lines for a checkout request",
+    "tool": "Datadog Log Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/datadog-database-monitoring-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 646,
+    "alt": "Datadog Database Monitoring explain plan with node costs for a query",
+    "tool": "Datadog Database Monitoring",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/percona-monitoring-and-management-product-view-2026-12.webp",
+    "width": 1278,
+    "height": 1280,
+    "alt": "Percona Monitoring and Management Query Analytics list with filters",
+    "tool": "Percona Monitoring and Management",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/redgate-monitor-product-view-2026-12.webp",
+    "width": 1278,
+    "height": 820,
+    "alt": "Redgate Monitor global dashboard with SQL Server instance health cards",
+    "tool": "Redgate Monitor",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/openlineage-marquez-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 525,
+    "alt": "Marquez web UI showing a lineage graph of jobs and datasets",
+    "tool": "OpenLineage and Marquez",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/collibra-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 400,
+    "alt": "Collibra diagram view tracing data from sources to a credit score model",
+    "tool": "Collibra",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/alation-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 730,
+    "alt": "Alation Catalog asset page with description, data quality checks, and tags",
+    "tool": "Alation",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/dataedo-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 640,
+    "alt": "Dataedo data lineage tab linking SQL Server tables to a Power BI model",
+    "tool": "Dataedo",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/dbt-data-tests-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 866,
+    "alt": "dbt Studio editor with a SQL model, file tree, and lineage panel",
+    "tool": "dbt Data Tests",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/databricks-data-quality-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 280,
+    "alt": "Databricks Lakeflow pipeline editor with SQL code and a pipeline graph",
+    "tool": "Databricks",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ataccama-one-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 1159,
+    "alt": "Ataccama ONE catalog item showing overall data quality at 75 percent",
+    "tool": "Ataccama ONE",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/snowflake-horizon-catalog-product-view-2026-12.webp",
+    "width": 1206,
+    "height": 680,
+    "alt": "Snowflake dynamic table page with lag metrics and refresh history",
+    "tool": "Snowflake Horizon Catalog",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/opentofu-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 394,
+    "alt": "OpenTofu configuration file defining an AWS provider and S3 bucket",
+    "tool": "OpenTofu",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ansible-automation-platform-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 428,
+    "alt": "Red Hat Ansible Automation Platform overview with resource counts and job activity",
+    "tool": "Ansible Automation Platform",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/splunk-product-view-2026-12.webp",
+    "width": 1348,
+    "height": 678,
+    "alt": "Splunk Cloud New Search page with an event timeline and web access events",
+    "tool": "Splunk",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/sumo-logic-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 350,
+    "alt": "Sumo Logic dashboard with a world map, donut chart, and bar charts",
+    "tool": "Sumo Logic",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/graylog-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 824,
+    "alt": "Graylog search dashboard with facility pie chart, application counts, and message volume",
+    "tool": "Graylog",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/new-relic-logs-product-view-2026-12.webp",
+    "width": 1422,
+    "height": 898,
+    "alt": "New Relic logs UI with a log volume chart and a list of log messages",
+    "tool": "New Relic Logs",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/logz-io-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 438,
+    "alt": "Logz.io Explore view with log fields, a histogram, and an AI analysis panel",
+    "tool": "Logz.io",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/solarwinds-loggly-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 768,
+    "alt": "Loggly search with applied filters, an event timeline, and event counts",
+    "tool": "SolarWinds Loggly",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/ibm-instana-product-view-2026-12.webp",
+    "width": 1324,
+    "height": 748,
+    "alt": "IBM Instana infrastructure map with a selected host and its system details",
+    "tool": "IBM Instana",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/manageengine-applications-manager-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 519,
+    "alt": "Applications Manager SQL Server performance tab with CPU time charts for top queries",
+    "tool": "ManageEngine Applications Manager",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/pganalyze-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1002,
+    "alt": "pganalyze query page with an EXPLAIN plan and node timings",
+    "tool": "pganalyze",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]

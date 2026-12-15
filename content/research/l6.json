@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "content_id": "L6",
+  "slug": "/developer-data/ci-cd-vs-devops/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-14",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-14",
+      "keyword": "CI/CD vs DevOps",
+      "search_volume": 170,
+      "seo_difficulty": 33,
+      "cpc_usd": 1.49,
+      "source": "Ubersuggest keyword data in the owner research brief (StackRow Developer & Data Next 10, 2026-12-14)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Developer & Data Next 10, 2026-12-14). Documentation-based comparison; no hands-on testing claimed; no pricing or statistics claimed.",
+  "sources": [
+    {
+      "url": "https://docs.github.com/en/actions/automating-builds-and-tests/about-continuous-integration",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.gitlab.com/ci/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/user-guide/what-is-azure-devops",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://aws.amazon.com/what-is/ci-cd/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://dora.dev/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "corrections": [
+    "Moved the Quick Answer into the introduction and added Key Takeaways.",
+    "Replaced the Related Stack Row Resources list with contextual body links.",
+    "Renamed Sources to Resources and added a captioned product screenshot for each listed tool where an official product view was available."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}
