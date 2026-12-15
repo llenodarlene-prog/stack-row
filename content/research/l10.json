@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "content_id": "L10",
+  "slug": "/developer-data/data-quality-vs-data-observability/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-14",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-14",
+      "keyword": "data quality vs data observability",
+      "search_volume": 30,
+      "seo_difficulty": 20,
+      "cpc_usd": 0,
+      "source": "Ubersuggest keyword data in the owner research brief (StackRow Developer & Data Next 10, 2026-12-14)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Developer & Data Next 10, 2026-12-14). Documentation-based comparison; no hands-on testing claimed; no pricing or statistics claimed.",
+  "sources": [
+    {
+      "url": "https://docs.soda.io/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.greatexpectations.io/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.aws.amazon.com/glue/latest/dg/glue-data-quality.html",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.open-metadata.org/latest/how-to-guides/data-quality-observability",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.montecarlodata.com/platform/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://docs.databricks.com/aws/en/lakehouse-monitoring/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "corrections": [
+    "Moved the Quick Answer into the introduction and added Key Takeaways.",
+    "Replaced the Related Stack Row Resources list with contextual body links.",
+    "Renamed Sources to Resources and added a captioned product screenshot for each listed tool where an official product view was available."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}
