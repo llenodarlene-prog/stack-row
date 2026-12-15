@@ -5758,5 +5758,50 @@
     "tool": "pganalyze",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/solarwinds-database-performance-analyzer-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 628,
+    "alt": "SolarWinds DPA home page with wait time charts, status summary, and database instance list",
+    "tool": "SolarWinds Database Performance Analyzer",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/hexnode-uem-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1051,
+    "alt": "Hexnode MDM App Settings list with app publishers, platforms, licenses, and filter options",
+    "tool": "Hexnode UEM",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/renovate-product-view-2026-12.webp",
+    "width": 1200,
+    "height": 1156,
+    "alt": "Renovate pull request updating the diff package with age, adoption, passing, and confidence badges",
+    "tool": "Renovate",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/google-knowledge-catalog-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 731,
+    "alt": "Google Knowledge Catalog architecture diagram linking agents, MCP, and Google Cloud data sources",
+    "tool": "Google Knowledge Catalog",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/aws-glue-data-catalog-product-view-2026-12.webp",
+    "width": 1600,
+    "height": 854,
+    "alt": "AWS Glue Data Catalog tables from the us-legislators sample opened in a data modeling tool",
+    "tool": "AWS Glue Data Catalog",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]

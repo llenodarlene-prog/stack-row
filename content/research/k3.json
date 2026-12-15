@@ -66,14 +66,14 @@
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
+    "status": "approved",
     "by": "Claude QA layer",
-    "date_utc": "2026-12-08"
+    "date_utc": "2026-12-15"
   },
   "qa": {
-    "status": "pending",
+    "status": "approved",
     "by": "Claude QA layer",
-    "date_utc": "2026-12-08"
+    "date_utc": "2026-12-15"
   },
   "corrections": [
     "Removed two filler sentences repeated in every product section (78 occurrences across the set).",
@@ -81,5 +81,5 @@
     "Removed 'Verify current capabilities and terms before publication or purchase' from the final recommendation.",
     "Fixed lowercase brand names (Microsoft, SaaS, FinOps, IBM, Google, AWS, Kubernetes, Falcon, CI, IT)."
   ],
-  "approval_note": "REVISE: Hexnode UEM screenshot missing (supplied image was a login illustration; vendor site shows only stock photography). Owner capture needed."
+  "approval_note": "Owner gives final approval before publication. Hexnode UEM screenshot supplied by the owner 2026-12-15."
 }
