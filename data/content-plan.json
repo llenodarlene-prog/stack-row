@@ -1324,5 +1324,143 @@
       "K2",
       "K5"
     ]
+  },
+  {
+    "id": "L1",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "10 Best Data Lineage Tools for Tracing Data Across Modern Platforms",
+    "primary_keyword": "data lineage tools",
+    "slug": "/developer-data/best-data-lineage-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "L3",
+      "L4",
+      "L9"
+    ]
+  },
+  {
+    "id": "L2",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "10 Best Data Quality Tools for Testing, Monitoring, and Remediation",
+    "primary_keyword": "data quality tools",
+    "slug": "/developer-data/best-data-quality-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "L10",
+      "K7"
+    ]
+  },
+  {
+    "id": "L3",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "ETL vs ELT: Differences, Architecture, Costs, and Use Cases",
+    "primary_keyword": "ETL vs ELT",
+    "slug": "/developer-data/etl-vs-elt/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "J8"
+    ]
+  },
+  {
+    "id": "L4",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "10 Best Data Catalog Tools for Discovery, Governance, and AI Readiness",
+    "primary_keyword": "data catalog tools",
+    "slug": "/developer-data/best-data-catalog-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "L1",
+      "L9"
+    ]
+  },
+  {
+    "id": "L5",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "10 Best DevOps Tools for Automation Across the Delivery Lifecycle",
+    "primary_keyword": "DevOps tools for automation",
+    "slug": "/developer-data/devops-tools-for-automation/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "F9"
+    ]
+  },
+  {
+    "id": "L6",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "CI/CD vs DevOps: How the Practices and Toolchains Fit Together",
+    "primary_keyword": "CI/CD vs DevOps",
+    "slug": "/developer-data/ci-cd-vs-devops/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "L5"
+    ]
+  },
+  {
+    "id": "L7",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "10 Best Log Management Tools for Centralized Search and Troubleshooting",
+    "primary_keyword": "log management tools",
+    "slug": "/cloud-infrastructure/best-log-management-tools/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": [
+      "A5",
+      "B8"
+    ]
+  },
+  {
+    "id": "L8",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "10 Best Database Monitoring Tools for Performance and Reliability",
+    "primary_keyword": "database monitoring tools",
+    "slug": "/cloud-infrastructure/best-database-monitoring-tools/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": [
+      "A5",
+      "L7"
+    ]
+  },
+  {
+    "id": "L9",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "Data Catalog vs Data Dictionary: Functions, Ownership, and Use Cases",
+    "primary_keyword": "data catalog vs data dictionary",
+    "slug": "/developer-data/data-catalog-vs-data-dictionary/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "L4",
+      "L1"
+    ]
+  },
+  {
+    "id": "L10",
+    "set": "developer-data-2026-12",
+    "type": "blog",
+    "title": "Data Quality vs Data Observability: What Each Practice Detects",
+    "primary_keyword": "data quality vs data observability",
+    "slug": "/developer-data/data-quality-vs-data-observability/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [
+      "L2",
+      "K7"
+    ]
   }
 ]

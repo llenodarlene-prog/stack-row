@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "content_id": "L3",
+  "slug": "/developer-data/etl-vs-elt/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-14",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-14",
+      "keyword": "ETL vs ELT",
+      "search_volume": 1900,
+      "seo_difficulty": 39,
+      "cpc_usd": 10.38,
+      "source": "Ubersuggest keyword data in the owner research brief (StackRow Developer & Data Next 10, 2026-12-14)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Developer & Data Next 10, 2026-12-14). Documentation-based comparison; no hands-on testing claimed; no pricing or statistics claimed.",
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/compare/the-difference-between-etl-and-elt/",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.databricks.com/discover/etl/vs-elt",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://www.getdbt.com/blog/etl-vs-elt",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://cloud.google.com/learn/what-is-etl",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl",
+      "checked_utc": "2026-12-15",
+      "method": "Official vendor or project documentation cited by the owner draft; reachable 2026-12-15."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-15"
+  },
+  "corrections": [
+    "Moved the Quick Answer into the introduction and added Key Takeaways.",
+    "Replaced the Related Stack Row Resources list with contextual body links.",
+    "Renamed Sources to Resources and added a captioned product screenshot for each listed tool where an official product view was available."
+  ],
+  "approval_note": "Owner gives final approval before publication."
+}
