@@ -16,3 +16,11 @@ ErrorDocument 404 /404/
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
+
+# Stylesheets and scripts carry a content hash in their names
+# (main.7323cf57f8.css), so a new deploy always uses a new file name.
+<IfModule mod_headers.c>
+  <FilesMatch "\.[0-9a-f]{10}\.(css|js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
