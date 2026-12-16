@@ -508,7 +508,7 @@ function schemaFor(item, url) {
       mainEntityOfPage: { '@id': pageId }, image: `${siteUrl}${socialImage(item)}`,
       datePublished: item.published ? isoDate(item.published) : undefined,
       dateModified: item.modified || item.published ? isoDate(item.modified || item.published) : undefined,
-      author: item.author ? { '@type': 'Person', name: item.author, url: item.author_url ? canonical(siteUrl, item.author_url) : undefined } : { '@id': orgId },
+      author: item.author ? { '@type': 'Person', '@id': item.author_url ? `${canonical(siteUrl, item.author_url)}#person` : undefined, name: item.author, url: item.author_url ? canonical(siteUrl, item.author_url) : undefined } : { '@id': orgId },
       publisher: { '@id': orgId },
       articleSection: hubFor(item)?.label || hubFor(item)?.title || undefined,
       isPartOf: hubFor(item) ? { '@id': `${canonical(siteUrl, hubFor(item).slug)}#webpage` } : undefined,
@@ -540,6 +540,18 @@ function schemaFor(item, url) {
     };
     webpage.mainEntity = { '@id': `${url}#app` };
     return { '@context': 'https://schema.org', '@graph': [organization, website, webpage, app, { ...breadcrumbs(item), '@id': `${url}#breadcrumb` }, ...(faq.length ? [{ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq }] : [])] };
+  }
+  // Author profile: a ProfilePage whose main entity is the Person that every
+  // byline points to. Only facts shown on the visible page go in here.
+  if (item.profile) {
+    const person = {
+      '@type': 'Person', '@id': `${url}#person`, name: item.title, url, description: item.description,
+      jobTitle: item.job_title || undefined, image: item.image ? `${siteUrl}${socialImage(item)}` : undefined,
+      worksFor: { '@id': orgId }
+    };
+    webpage['@type'] = 'ProfilePage';
+    webpage.mainEntity = { '@id': `${url}#person` };
+    return { '@context': 'https://schema.org', '@graph': [organization, website, webpage, person, { ...breadcrumbs(item), '@id': `${url}#breadcrumb` }] };
   }
   return { '@context': 'https://schema.org', '@graph': item.noindex ? [webpage] : [organization, website, webpage, { ...breadcrumbs(item), '@id': `${url}#breadcrumb` }] };
 }
@@ -738,6 +750,7 @@ for (const item of visible) {
   <meta name="description" content="${escapeHtml(item.description)}">
   <meta name="robots" content="${robots}">
   <link rel="canonical" href="${url}">
+  <link rel="alternate" type="application/rss+xml" title="Stack Row" href="${siteUrl}/feed.xml">
   <meta property="og:type" content="${isPost(item) ? 'article' : 'website'}">
   <meta property="og:site_name" content="${escapeHtml(site.name)}">
   <meta property="og:title" content="${escapeHtml(fullTitle)}">
