@@ -17,25 +17,25 @@ if (buildEnv === 'production' && process.env.SITE_URL && process.env.SITE_URL.re
   throw new Error('SITE_URL differs from data/site.json');
 }
 const indexable = buildEnv === 'production' && site.launch_status === 'ready';
-// Google Tag Manager runs on production only, never on staging or local
-// builds. Consent Mode v2 starts with analytics denied in the EEA, the UK and
-// Switzerland and granted elsewhere; advertising storage is always denied.
-// A visitor's choice from the cookie banner (saved in localStorage) overrides
-// the default before the container loads.
-const gtmId = (site.analytics?.environments || []).includes(buildEnv) && /^GTM-[A-Z0-9]{4,12}$/.test(site.analytics?.gtm_id || '') ? site.analytics.gtm_id : '';
-// GA4 is configured here (not as a tag inside the container) so the page
-// address it records never includes a query string, which can hold
+// Google Analytics 4 runs on production only, never on staging or local
+// builds. It loads directly through gtag.js, not through a Tag Manager
+// container: the container also fired GA4, which counted every page view
+// twice and added about 1 MB of script. Consent Mode v2 starts with analytics
+// denied in the EEA, the UK and Switzerland and granted elsewhere; advertising
+// storage is always denied. A visitor's choice from the cookie banner (saved
+// in localStorage) overrides the default before the tag loads. The page
+// address sent to GA4 never includes a query string, which can hold
 // calculator values from share links.
-const ga4Id = gtmId && /^G-[A-Z0-9]{6,12}$/.test(site.analytics?.ga4_id || '') ? site.analytics.ga4_id : '';
+const ga4Id = (site.analytics?.environments || []).includes(buildEnv) && /^G-[A-Z0-9]{6,12}$/.test(site.analytics?.ga4_id || '') ? site.analytics.ga4_id : '';
+const gtmId = ga4Id;
 const CONSENT_REGIONS = ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'];
-const gtmHead = gtmId ? `
+const gtmHead = ga4Id ? `
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
   gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:${JSON.stringify(CONSENT_REGIONS)}});
   gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
   try{var c=localStorage.getItem('stackrow:consent');if(c==='granted'||c==='denied')gtag('consent','update',{analytics_storage:c});}catch(e){}
-  ${ga4Id ? `gtag('js',new Date());gtag('config','${ga4Id}',{page_location:location.origin+location.pathname});` : ''}
-  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');</script>${ga4Id ? `
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${ga4Id}"></script>` : ''}` : '';
+  gtag('js',new Date());gtag('config','${ga4Id}',{page_location:location.origin+location.pathname});</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${ga4Id}"></script>` : '';
 const consentBanner = gtmId ? `
   <div class="consent-banner" id="consent-banner" role="region" aria-label="Cookie choices" hidden><p>Stack Row uses Google Analytics cookies to see which pages are useful. No advertising cookies are used. <a href="/privacy/#cookies-and-similar-technologies">Privacy policy</a></p><div class="consent-actions"><button type="button" class="consent-accept" data-consent="granted">Accept analytics</button><button type="button" class="consent-reject" data-consent="denied">Reject</button></div></div>` : '';
 const dist = path.resolve(process.env.OUT_DIR || 'dist');
@@ -766,9 +766,10 @@ for (const item of visible) {
   <meta name="theme-color" content="${site.colors.navy}">
   <link rel="icon" href="/assets/brand/stack-row-icon-192.png" type="image/png">
   <script type="application/ld+json">${schema}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Sora:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>${item.template === 'home' ? `
+  <link rel="preload" href="/assets/images/precision-manufacturing-cell-800.jpg" as="image" media="(max-width: 800px)" fetchpriority="high">
+  <link rel="preload" href="/assets/images/precision-manufacturing-cell-1600.jpg" as="image" media="(min-width: 801px)" fetchpriority="high">` : ''}
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${stylesheet}">
   <script src="${script}" defer></script>${isQuestions(item) ? `
   <link rel="stylesheet" href="${questionStyles}">` : ''}${item.template === 'calculator' || item.template === 'tools' ? `
@@ -778,7 +779,7 @@ for (const item of visible) {
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header"><div class="shell site-header-inner"><a class="brand" href="${navigation.home.url}" aria-label="${escapeHtml(site.name)} home"><img src="/assets/brand/stack-row-logo-header.png" alt="${escapeHtml(site.name)}" width="566" height="173"></a><nav class="nav-topics" aria-label="Topics"><ul>${navItems(navigation.topics, item)}</ul></nav><nav class="nav-utility" aria-label="Site"><ul>${navItems(navigation.utility, item)}</ul></nav></div></header>
+  <header class="site-header"><div class="shell site-header-inner"><a class="brand" href="${navigation.home.url}" aria-label="${escapeHtml(site.name)} home"><picture><source srcset="/assets/brand/stack-row-logo-header.webp" type="image/webp"><img src="/assets/brand/stack-row-logo-header.png" alt="${escapeHtml(site.name)}" width="566" height="173"></picture></a><nav class="nav-topics" aria-label="Topics"><ul>${navItems(navigation.topics, item)}</ul></nav><nav class="nav-utility" aria-label="Site"><ul>${navItems(navigation.utility, item)}</ul></nav></div></header>
   <main id="content">${content}</main>
   <footer class="site-footer"><div class="shell footer-grid"><div class="footer-brand"><strong>${escapeHtml(site.name)}</strong><p class="footer-tagline">${escapeHtml(site.tagline)}</p><p>${escapeHtml(site.description)}</p>${email}</div>${footerColumns}<p class="copyright">© ${new Date().getUTCFullYear()} ${escapeHtml(site.name)}. All rights reserved.</p>${gtmId ? '<p class="footer-consent"><button type="button" class="calc-link" id="consent-settings">Cookie settings</button></p>' : ''}</div></footer>${consentBanner}
 </body>
@@ -810,5 +811,6 @@ const llmsSections = hubs.filter(hub => indexed.includes(hub)).map(hub => {
 }).filter(Boolean);
 await writeFile(path.join(dist, 'llms.txt'), `# ${site.name}\n\n> ${site.description}\n\n${llmsSections.join('\n')}`);
 await cp('src/static/.htaccess', path.join(dist, '.htaccess'));
+await cp('src/static/fonts', path.join(dist, 'fonts'), { recursive: true });
 await writeFile(path.join(dist, 'build-manifest.json'), JSON.stringify({ site: site.name, environment: buildEnv, indexable, buildDate, pages: pageRecords, planItems: plan.filter(item => !item.set).length, totalPlanItems: plan.length }, null, 2) + '\n');
 console.log(`Built ${pageRecords.length} pages for ${site.name} (${buildEnv}; indexable=${indexable})`);

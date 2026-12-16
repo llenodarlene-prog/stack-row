@@ -1,7 +1,7 @@
 ---
 title: Uptime and SLA Calculator
 seo_title: Uptime and SLA Calculator: Allowed Downtime and Error Budgets | Stack Row
-description: Convert an SLA percentage into allowed downtime per day, month and year, work out availability from downtime or incidents, track an error budget, and combine components.
+description: Convert an SLA percentage into allowed downtime per day, month and year, work out availability from downtime or incidents, and track an error budget.
 slug: /tools/uptime-calculator/
 type: page
 template: calculator
