@@ -490,7 +490,9 @@ function schemaFor(item, url) {
   const organization = {
     '@type': 'Organization', '@id': orgId, name: site.name, url: `${siteUrl}/`,
     logo: { '@type': 'ImageObject', url: `${siteUrl}/assets/brand/stack-row-icon.png` },
-    slogan: site.tagline, email: site.contact_email || undefined
+    slogan: site.tagline, email: site.contact_email || undefined,
+    address: site.address ? { '@type': 'PostalAddress', addressRegion: site.address.region, addressCountry: site.address.country } : undefined,
+    sameAs: site.same_as?.length ? site.same_as : undefined
   };
   const website = {
     '@type': 'WebSite', '@id': websiteId, name: site.name, url: `${siteUrl}/`,

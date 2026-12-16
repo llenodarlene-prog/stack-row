@@ -25,5 +25,13 @@
       "production"
     ],
     "ga4_id": "G-8CYQ4PDYLY"
-  }
+  },
+  "address": {
+    "region": "Albay",
+    "country": "PH",
+    "country_name": "Philippines"
+  },
+  "same_as": [
+    "https://www.linkedin.com/company/stack-row/"
+  ]
 }
