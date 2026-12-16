@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { icon } from './icons.mjs';
 import { canonical, cleanSlug, escapeHtml, markdownToHtml, publishInstant, PUBLISHED_PATTERN, readContent } from './lib.mjs';
@@ -159,6 +160,8 @@ for (const asset of assets.filter(item => item.deploy !== false)) {
   const target = path.join(dist, source);
   await mkdir(path.dirname(target), { recursive: true });
   await cp(source, target);
+  // Photos ship with a WebP copy made from the same file (see image()).
+  if (/^assets\/images\/.+\.jpg$/.test(source) && existsSync(source.replace(/\.jpg$/, '.webp'))) await cp(source.replace(/\.jpg$/, '.webp'), target.replace(/\.jpg$/, '.webp'));
 }
 
 const contentFiles = (await files('content')).filter(file => file.endsWith('.md')).sort();
@@ -197,7 +200,12 @@ function image(key, { sizes, eager = false, decorative = false }) {
   const large = assetByPath.get(`/assets/images/${key}-1600.jpg`);
   const small = assetByPath.get(`/assets/images/${key}-800.jpg`);
   if (!large || !small) throw new Error(`unknown image: ${key}`);
-  return `<img src="${small.path}" srcset="${small.path} ${small.width}w, ${large.path} ${large.width}w" sizes="${sizes}" width="${large.width}" height="${large.height}" alt="${decorative ? '' : escapeHtml(large.alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`;
+  const tag = `<img src="${small.path}" srcset="${small.path} ${small.width}w, ${large.path} ${large.width}w" sizes="${sizes}" width="${large.width}" height="${large.height}" alt="${decorative ? '' : escapeHtml(large.alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`;
+  // A WebP copy of each size is served to browsers that support it; the JPEG
+  // stays as the fallback and keeps the alt text and dimensions.
+  const webp = [small, large].map(asset => asset.path.replace(/\.jpg$/, '.webp'));
+  if (!webp.every(file => existsSync(file.replace(/^\//, '')))) return tag;
+  return `<picture><source type="image/webp" srcset="${webp[0]} ${small.width}w, ${webp[1]} ${large.width}w" sizes="${sizes}">${tag}</picture>`;
 }
 
 const typeLabels = { article: 'Article', blog: 'Blog' };
@@ -767,8 +775,8 @@ for (const item of visible) {
   <link rel="icon" href="/assets/brand/stack-row-icon-192.png" type="image/png">
   <script type="application/ld+json">${schema}</script>
   <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>${item.template === 'home' ? `
-  <link rel="preload" href="/assets/images/precision-manufacturing-cell-800.jpg" as="image" media="(max-width: 800px)" fetchpriority="high">
-  <link rel="preload" href="/assets/images/precision-manufacturing-cell-1600.jpg" as="image" media="(min-width: 801px)" fetchpriority="high">` : ''}
+  <link rel="preload" href="/assets/images/precision-manufacturing-cell-800.webp" as="image" type="image/webp" media="(max-width: 800px)" fetchpriority="high">
+  <link rel="preload" href="/assets/images/precision-manufacturing-cell-1600.webp" as="image" type="image/webp" media="(min-width: 801px)" fetchpriority="high">` : ''}
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${stylesheet}">
   <script src="${script}" defer></script>${isQuestions(item) ? `
