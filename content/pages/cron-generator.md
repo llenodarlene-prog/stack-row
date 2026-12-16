@@ -1,7 +1,7 @@
 ---
 title: Cron Expression Generator
 seo_title: Cron Expression Generator and Explainer with Next Run Times | Stack Row
-description: Build or paste a cron expression, read it in plain English, and see its next five run times in any time zone. Supports ranges, lists, steps, names and @daily shortcuts.
+description: Build or paste a cron expression, read it in plain English, and see its next five run times in any time zone. Supports ranges, lists, steps and shortcuts.
 slug: /tools/cron-generator/
 type: page
 template: calculator

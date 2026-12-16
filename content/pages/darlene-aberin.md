@@ -1,7 +1,7 @@
 ---
 title: Darlene Aberin
 seo_title: Darlene Aberin, Technology Writer | Stack Row
-description: Darlene Aberin covers cybersecurity, SaaS, enterprise AI, and business infrastructure for Stack Row, focusing on what technology requires from the organizations adopting it.
+description: Darlene Aberin covers cybersecurity, SaaS, enterprise AI and business infrastructure for Stack Row, focusing on what technology asks of the teams adopting it.
 slug: /about/darlene-aberin/
 type: page
 primary_keyword: Darlene Aberin

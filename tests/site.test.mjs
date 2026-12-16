@@ -141,7 +141,7 @@ test('brand tokens match the approved brief', async () => {
   assert.equal(site.fonts.technical, 'IBM Plex Mono');
 });
 
-test('Google Tag Manager loads once, with consent defaults first, on production only', async () => {
+test('Google Analytics loads once, without a Tag Manager container, with consent defaults first, on production only', async () => {
   const prod = await mkdtemp(path.join(tmpdir(), 'stack-row-'));
   const staging = await mkdtemp(path.join(tmpdir(), 'stack-row-'));
   try {
@@ -149,11 +149,11 @@ test('Google Tag Manager loads once, with consent defaults first, on production 
     await run(process.execPath, ['scripts/build.mjs'], { env: { ...process.env, BUILD_ENV: 'staging', OUT_DIR: staging, SITE_URL: '' } });
     for (const page of ['index.html', 'privacy/index.html', 'tools/uuid-generator/index.html']) {
       const html = await readFile(path.join(prod, page), 'utf8');
-      assert.equal((html.match(/googletagmanager\.com\/gtm\.js/g) || []).length, 1, page);
+      assert.equal((html.match(/googletagmanager\.com\/gtm\.js/g) || []).length, 0, page);
       assert.match(html, /<head>\s*<meta charset="utf-8">\s*<script>window\.dataLayer/);
-      assert.ok(html.indexOf("gtag('consent','default'") < html.indexOf('gtm.js?id='), 'consent default comes before the container');
+      assert.ok(html.indexOf("gtag('consent','default'") < html.indexOf('gtag/js?id='), 'consent default comes before the tag');
       assert.match(html, /ad_storage:'denied'/);
-      assert.match(html, /'GTM-W64QQ24V'/);
+      assert.doesNotMatch(html, /GTM-W64QQ24V/);
       assert.match(html, /gtag\('config','G-8CYQ4PDYLY',\{page_location:location\.origin\+location\.pathname\}\)/);
       assert.equal((html.match(/gtag\/js\?id=G-8CYQ4PDYLY/g) || []).length, 1);
       assert.match(html, /id="consent-banner"/);

@@ -1,7 +1,7 @@
 ---
 title: Cloud Cost Planner
 seo_title: Cloud Computing Cost Calculator and Planner | Stack Row
-description: Plan a monthly cloud bill from compute, storage, database, data transfer, load balancers, IP addresses, logs and support, with an AWS example and a scheduled-use comparison.
+description: Plan a monthly cloud bill from compute, storage, databases, data transfer, load balancers, logs and support, with an AWS example and a scheduled-use comparison.
 slug: /tools/cloud-computing-cost-calculator/
 type: page
 template: calculator

@@ -1,7 +1,7 @@
 ---
 title: Customer Lifetime Value Calculator
 seo_title: Customer Lifetime Value Calculator (CLV and LTV) | Stack Row
-description: Estimate customer lifetime value with subscription, repeat-purchase, discounted or historical models, add expansion revenue, and compare LTV to CAC, payback and cohort acquisition spend.
+description: Estimate customer lifetime value with subscription, repeat-purchase, discounted or historical models, then compare LTV to CAC and payback period.
 slug: /tools/customer-lifetime-value-calculator/
 type: page
 template: calculator

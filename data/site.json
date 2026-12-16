@@ -21,7 +21,6 @@
     "white": "#FFFFFF"
   },
   "analytics": {
-    "gtm_id": "GTM-W64QQ24V",
     "environments": [
       "production"
     ],
