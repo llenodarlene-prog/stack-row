@@ -166,3 +166,21 @@ test('Google Analytics loads once, without a Tag Manager container, with consent
     await rm(staging, { recursive: true, force: true });
   }
 });
+
+test('production publishes Markdown copies only for sitemap pages, and staging none', async () => {
+  const prod = await mkdtemp(path.join(tmpdir(), 'stack-row-'));
+  const staging = await mkdtemp(path.join(tmpdir(), 'stack-row-'));
+  try {
+    await run(process.execPath, ['scripts/build.mjs'], { env: { ...process.env, BUILD_ENV: 'production', OUT_DIR: prod, SITE_URL: '' } });
+    await run(process.execPath, ['scripts/build.mjs'], { env: { ...process.env, BUILD_ENV: 'staging', OUT_DIR: staging, SITE_URL: '' } });
+    const list = async dir => (await readdir(dir, { recursive: true })).filter(file => file.endsWith('index.md')).map(file => `/${file.replace(/index\.md$/, '')}`).sort();
+    const sitemap = (await readFile(path.join(prod, 'sitemap.xml'), 'utf8')).match(/<loc>[^<]+<\/loc>/g).map(loc => new URL(loc.slice(5, -6)).pathname).sort();
+    assert.deepEqual(await list(prod), sitemap);
+    assert.deepEqual(await list(staging), []);
+    assert.match(await readFile(path.join(prod, 'robots.txt'), 'utf8'), /^Content-Signal: search=yes, ai-input=yes, ai-train=no$/m);
+    assert.match(await readFile(path.join(prod, 'index.html'), 'utf8'), /<link rel="alternate" type="text\/markdown" href="[^"]*\/index\.md">/);
+  } finally {
+    await rm(prod, { recursive: true, force: true });
+    await rm(staging, { recursive: true, force: true });
+  }
+});

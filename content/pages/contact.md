@@ -15,6 +15,8 @@ Have a question about our coverage, a correction to suggest, or a technology top
 
 For editorial matters and contributor proposals, you can also reach our content lead, [Darlene Aberin](/about/darlene-aberin/), at [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).
 
+Stack Row is based in Albay, Philippines, and works online. You can also follow us on [LinkedIn](https://www.linkedin.com/company/stack-row/).
+
 A clear subject line and relevant details help us understand your message.
 
 ## What to Include
