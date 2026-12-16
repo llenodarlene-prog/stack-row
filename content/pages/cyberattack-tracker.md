@@ -1,6 +1,6 @@
 ---
 title: Cyberattack Tracker
-seo_title: Cyberattack Tracker: Live Incidents, Outages and Exploited Vulnerabilities | Stack Row
+seo_title: Cyberattack Tracker: Live Incidents and Outages | Stack Row
 description: Follow recent cyberattacks, major outages and AI agent incidents with sources and status, plus a live feed of vulnerabilities attackers are exploiting now.
 slug: /tools/cyberattack-tracker/
 type: page

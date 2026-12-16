@@ -1,7 +1,7 @@
 ---
 title: Download Time Calculator
 seo_title: Download Time and Bandwidth Calculator | Stack Row
-description: Calculate download or upload time from file size and connection speed, the speed needed to meet a deadline, how much data a link can move, or the bandwidth a team needs.
+description: Calculate download or upload time from file size and connection speed, the speed needed to meet a deadline, or the bandwidth a team needs.
 slug: /tools/download-time-calculator/
 type: page
 template: calculator

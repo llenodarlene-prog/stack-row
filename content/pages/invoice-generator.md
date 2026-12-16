@@ -1,7 +1,7 @@
 ---
 title: Free Invoice Generator
 seo_title: Free Invoice Generator with Logo: Make a PDF Invoice | Stack Row
-description: Create a professional invoice in your browser with your logo, line items, discounts, tax and payments, then print it or save it as a PDF. No account and nothing uploaded.
+description: Create a professional invoice in your browser with your logo, line items, discounts and tax, then print it or save it as a PDF. No account, nothing uploaded.
 slug: /tools/invoice-generator/
 type: page
 template: calculator
