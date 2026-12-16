@@ -49,6 +49,7 @@ AddType "text/markdown; charset=utf-8" .md
     Header append Vary "Accept"
   </FilesMatch>
   # Homepage: point agents at the site guide and the Markdown copy (RFC 8288).
-  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=SR_HOME
-  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=REDIRECT_SR_HOME
+  # No quoted parameters: the host keeps backslash escapes literally.
+  Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate" env=SR_HOME
+  Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate" env=REDIRECT_SR_HOME
 </IfModule>
