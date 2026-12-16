@@ -31,3 +31,24 @@ ErrorDocument 404 /404/
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 </IfModule>
+
+# Agents that ask for Markdown (Accept: text/markdown) get the page's
+# index.md copy instead of the HTML. Browsers never send that header.
+AddType "text/markdown; charset=utf-8" .md
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_URI} ^(.*/)$
+  RewriteCond %{DOCUMENT_ROOT}%1index.md -f
+  RewriteRule ^ %1index.md [L]
+  # Flag homepage requests so the Link header below is sent only there.
+  RewriteRule ^(index\.(html|md))?$ - [E=SR_HOME:1]
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|md)$">
+    Header append Vary "Accept"
+  </FilesMatch>
+  # Homepage: point agents at the site guide and the Markdown copy (RFC 8288).
+  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=SR_HOME
+  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=REDIRECT_SR_HOME
+</IfModule>

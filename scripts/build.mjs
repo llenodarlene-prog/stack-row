@@ -758,7 +758,8 @@ for (const item of visible) {
   <meta name="description" content="${escapeHtml(item.description)}">
   <meta name="robots" content="${robots}">
   <link rel="canonical" href="${url}">
-  <link rel="alternate" type="application/rss+xml" title="Stack Row" href="${siteUrl}/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Stack Row" href="${siteUrl}/feed.xml">${indexable && !draft && !item.scheduled && !item.noindex && item.body ? `
+  <link rel="alternate" type="text/markdown" href="${url}index.md">` : ''}
   <meta property="og:type" content="${isPost(item) ? 'article' : 'website'}">
   <meta property="og:site_name" content="${escapeHtml(site.name)}">
   <meta property="og:title" content="${escapeHtml(fullTitle)}">
@@ -800,6 +801,14 @@ for (const item of visible) {
     return asset ? `${match} width="${asset.width}" height="${asset.height}"` : match;
   });
   await writeFile(target, sized);
+  // Markdown copy for agents that send Accept: text/markdown (see .htaccess).
+  // Production only, and only for pages that are live and indexable.
+  if (indexable && !draft && !item.scheduled && !item.noindex && item.body) {
+    const header = [`> ${item.description}`, '', `Source: ${url}`, isPost(item) && item.author ? `Author: ${item.author}` : '', isPost(item) && item.published ? `Published: ${isoDate(item.published).slice(0, 10)}` : '', isPost(item) && (item.modified || item.published) ? `Updated: ${isoDate(item.modified || item.published).slice(0, 10)}` : ''].filter((line, i) => line || i === 1).join('\n');
+    const body = item.body.replace(/^:::.*$/gm, '').replace(/\]\(\//g, `](${siteUrl}/`).replace(/\n{3,}/g, '\n\n').trim();
+    const titled = /^# /.test(body) ? body.replace(/^(# .*\n)/, `$1\n${header}\n`) : `# ${item.title}\n\n${header}\n\n${body}`;
+    await writeFile(target.replace(/index\.html$/, 'index.md'), `${titled}\n`);
+  }
   pageRecords.push({ slug: item.slug, source: item.source, draft, scheduled: item.scheduled === true, published: item.published || null, type: item.type, url });
 }
 
@@ -808,7 +817,7 @@ const sitemap = indexed.map(item => `  <url><loc>${canonical(siteUrl, item.slug)
 await writeFile(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
 const feedEntries = publishedPosts.slice(0, 20).map(item => `<entry><title>${escapeHtml(item.title)}</title><id>${canonical(siteUrl, item.slug)}</id><link href="${canonical(siteUrl, item.slug)}"/><updated>${String(item.modified || item.published).slice(0, 10)}T00:00:00Z</updated></entry>`).join('');
 await writeFile(path.join(dist, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>${site.name}</title><id>${siteUrl}/</id><link href="${siteUrl}/feed.xml" rel="self"/>${feedEntries}</feed>\n`);
-await writeFile(path.join(dist, 'robots.txt'), indexable ? `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n');
+await writeFile(path.join(dist, 'robots.txt'), indexable ? `User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n');
 // llms.txt gives AI crawlers a plain index of live content, grouped by silo.
 // It is built from the same indexed set as the sitemap, so drafts and
 // scheduled posts never appear before their publish date.
