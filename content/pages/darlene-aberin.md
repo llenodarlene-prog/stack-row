@@ -7,6 +7,8 @@ type: page
 primary_keyword: Darlene Aberin
 image: darlene-aberin
 complete: true
+profile: true
+job_title: Technology Writer
 ---
 
 # Darlene Aberin
