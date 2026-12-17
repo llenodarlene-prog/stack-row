@@ -41,6 +41,7 @@ AddType "text/markdown; charset=utf-8" .md
   RewriteRule ^mcp$ mcp/index.php [L]
   RewriteRule ^mcp/server-card$ mcp/server-card.json [L]
   RewriteRule ^mcp/data\.json$ - [F,L]
+  RewriteRule ^mcp/calculators\.php$ - [F,L]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteCond %{REQUEST_URI} ^(.*/)$
   RewriteCond %{DOCUMENT_ROOT}%1index.md -f
