@@ -179,6 +179,22 @@ test('production publishes Markdown copies only for sitemap pages, and staging n
     assert.deepEqual(await list(staging), []);
     assert.match(await readFile(path.join(prod, 'robots.txt'), 'utf8'), /^Content-Signal: search=yes, ai-input=yes, ai-train=no$/m);
     assert.match(await readFile(path.join(prod, 'index.html'), 'utf8'), /<link rel="alternate" type="text\/markdown" href="[^"]*\/index\.md">/);
+    // MCP server: production only, its data covers exactly the pages with Markdown copies, and the card points at the endpoint.
+    const mcp = JSON.parse(await readFile(path.join(prod, 'mcp', 'data.json'), 'utf8'));
+    assert.deepEqual(mcp.articles.map(article => article.path).sort(), sitemap);
+    assert.ok(mcp.calculators.length > 0);
+    const card = JSON.parse(await readFile(path.join(prod, '.well-known', 'mcp', 'server-card.json'), 'utf8'));
+    assert.equal(card.name, 'org.stackrow/stackrow');
+    assert.match(card.remotes[0].url, /\/mcp\/$/);
+    assert.deepEqual(JSON.parse(await readFile(path.join(prod, 'mcp', 'server-card.json'), 'utf8')), card);
+    assert.equal((await readdir(staging)).includes('mcp'), false);
+    const out = JSON.parse((await run('php', ['-r', `require '${path.join(prod, 'mcp', 'index.php')}'; $d = json_decode(file_get_contents('${path.join(prod, 'mcp', 'data.json')}'), true);
+      $s = tool_search($d, ['query' => 'ransomware']);
+      try { tool_get_article($d, ['url' => '/../../etc/passwd']); $bad = 'served'; } catch (InvalidArgumentException $e) { $bad = 'rejected'; }
+      echo json_encode(['tools' => array_column(mcp_tools($d, []), 'name'), 'hits' => $s['count'], 'bad' => $bad]);`])).stdout);
+    assert.deepEqual(out.tools, ['search_articles', 'get_article', 'list_calculators']);
+    assert.ok(out.hits > 0);
+    assert.equal(out.bad, 'rejected');
   } finally {
     await rm(prod, { recursive: true, force: true });
     await rm(staging, { recursive: true, force: true });

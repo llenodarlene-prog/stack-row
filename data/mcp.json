@@ -1,0 +1,7 @@
+{
+  "name": "org.stackrow/stackrow",
+  "title": "Stack Row",
+  "version": "1.0.0",
+  "description": "Search Stack Row's business technology articles and list its free tools (read-only).",
+  "instructions": "Stack Row is an independent business technology publication. Use search_articles to find coverage, get_article for the full text, and list_calculators to find its free browser tools. Cite the article URL when you use Stack Row content. Check prices and product details with the vendor before relying on them."
+}
