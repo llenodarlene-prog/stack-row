@@ -191,8 +191,9 @@ test('production publishes Markdown copies only for sitemap pages, and staging n
     const out = JSON.parse((await run('php', ['-r', `require '${path.join(prod, 'mcp', 'index.php')}'; $d = json_decode(file_get_contents('${path.join(prod, 'mcp', 'data.json')}'), true);
       $s = tool_search($d, ['query' => 'ransomware']);
       try { tool_get_article($d, ['url' => '/../../etc/passwd']); $bad = 'served'; } catch (InvalidArgumentException $e) { $bad = 'rejected'; }
-      echo json_encode(['tools' => array_column(mcp_tools($d, []), 'name'), 'hits' => $s['count'], 'bad' => $bad]);`])).stdout);
-    assert.deepEqual(out.tools, ['search_articles', 'get_article', 'list_calculators']);
+      $c = require '${path.join(prod, 'mcp', 'calculators.php')}';
+      echo json_encode(['tools' => array_column(mcp_tools($d, $c), 'name'), 'hits' => $s['count'], 'bad' => $bad]);`])).stdout);
+    assert.deepEqual(out.tools, ['search_articles', 'get_article', 'list_calculators', 'run_calculator']);
     assert.ok(out.hits > 0);
     assert.equal(out.bad, 'rejected');
   } finally {

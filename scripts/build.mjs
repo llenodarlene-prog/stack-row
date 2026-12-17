@@ -839,6 +839,7 @@ if (indexable) {
   await mkdir(path.join(dist, '.well-known', 'mcp'), { recursive: true });
   await mkdir(mcpDir, { recursive: true });
   await cp('src/mcp/server.php', path.join(mcpDir, 'index.php'));
+  await cp('src/mcp/calculators.php', path.join(mcpDir, 'calculators.php'));
   await writeFile(path.join(mcpDir, 'data.json'), JSON.stringify({ site: { name: site.name, url: siteUrl, disclaimer: '' }, server: mcpConfig, articles: mcpPages, calculators }) + '\n');
   const card = {
     $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json',
