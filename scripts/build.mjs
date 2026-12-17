@@ -735,6 +735,7 @@ function main(item) {
 }
 
 const pageRecords = [];
+const mcpPages = [];
 for (const item of visible) {
   const url = canonical(siteUrl, item.slug);
   const draft = item.draft === true;
@@ -810,6 +811,14 @@ for (const item of visible) {
     const body = item.body.replace(/^:::.*$/gm, '').replace(/\]\(\//g, `](${siteUrl}/`).replace(/\n{3,}/g, '\n\n').trim();
     const titled = /^# /.test(body) ? body.replace(/^(# .*\n)/, `$1\n${header}\n`) : `# ${item.title}\n\n${header}\n\n${body}`;
     await writeFile(target.replace(/index\.html$/, 'index.md'), `${titled}\n`);
+    mcpPages.push({
+      title: item.title, url, path: item.slug, section: hubFor(item)?.label || hubFor(item)?.title || (item.template === 'calculator' ? 'Tools' : 'General'), type: isPost(item) ? 'article' : 'page',
+      ...(isPost(item) && item.author ? { author: item.author } : {}), ...(isPost(item) && item.published ? { published: isoDate(item.published).slice(0, 10) } : {}),
+      ...(isPost(item) && (item.modified || item.published) ? { modified: isoDate(item.modified || item.published).slice(0, 10) } : {}),
+      description: item.description, keywords: item.primary_keyword || '',
+      // Every distinct word of the body, so search finds topics a post covers beyond its title and summary.
+      terms: [...new Set(String(item.body).toLowerCase().replace(/\]\([^)]*\)/g, ' ').split(/[^a-z0-9]+/).filter(word => word.length > 2))].join(' ')
+    });
   }
   pageRecords.push({ slug: item.slug, source: item.source, draft, scheduled: item.scheduled === true, published: item.published || null, type: item.type, url });
 }
@@ -819,6 +828,29 @@ const sitemap = indexed.map(item => `  <url><loc>${canonical(siteUrl, item.slug)
 await writeFile(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
 const feedEntries = publishedPosts.slice(0, 20).map(item => `<entry><title>${escapeHtml(item.title)}</title><id>${canonical(siteUrl, item.slug)}</id><link href="${canonical(siteUrl, item.slug)}"/><updated>${String(item.modified || item.published).slice(0, 10)}T00:00:00Z</updated></entry>`).join('');
 await writeFile(path.join(dist, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>${site.name}</title><id>${siteUrl}/</id><link href="${siteUrl}/feed.xml" rel="self"/>${feedEntries}</feed>\n`);
+// MCP server (read-only), production only: the shared PHP kit from Fin Loom
+// (src/mcp/server.php, never edited per site), this site's search data built
+// from the same live pages that get Markdown copies, and its Server Card.
+if (indexable) {
+  const mcpConfig = await readJson('data/mcp.json');
+  const calculators = visible.filter(entry => entry.template === 'calculator' && entry.draft !== true && !entry.scheduled && !entry.noindex)
+    .map(entry => ({ id: cleanSlug(entry.slug).split('/').pop(), name: entry.title, url: canonical(siteUrl, entry.slug), category: entry.category || 'Tools', description: entry.card || entry.description }));
+  const mcpDir = path.join(dist, 'mcp');
+  await mkdir(path.join(dist, '.well-known', 'mcp'), { recursive: true });
+  await mkdir(mcpDir, { recursive: true });
+  await cp('src/mcp/server.php', path.join(mcpDir, 'index.php'));
+  await writeFile(path.join(mcpDir, 'data.json'), JSON.stringify({ site: { name: site.name, url: siteUrl, disclaimer: '' }, server: mcpConfig, articles: mcpPages, calculators }) + '\n');
+  const card = {
+    $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json',
+    name: mcpConfig.name, title: mcpConfig.title, version: mcpConfig.version, description: mcpConfig.description, websiteUrl: `${siteUrl}/`,
+    icons: [{ src: `${siteUrl}/assets/brand/stack-row-icon-192.png`, mimeType: 'image/png' }],
+    remotes: [{ type: 'streamable-http', url: `${siteUrl}/mcp/`, supportedProtocolVersions: ['2025-11-25', '2025-06-18', '2025-03-26'] }]
+  };
+  const cardJson = JSON.stringify(card, null, 2) + '\n';
+  await writeFile(path.join(mcpDir, 'server-card.json'), cardJson);
+  await writeFile(path.join(dist, '.well-known', 'mcp', 'server-card.json'), cardJson);
+  await writeFile(path.join(dist, '.well-known', 'ai-catalog.json'), JSON.stringify({ entries: [{ type: 'application/mcp-server-card+json', url: `${siteUrl}/mcp/server-card` }] }, null, 2) + '\n');
+}
 await writeFile(path.join(dist, 'robots.txt'), indexable ? `User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n');
 // llms.txt gives AI crawlers a plain index of live content, grouped by silo.
 // It is built from the same indexed set as the sitemap, so drafts and

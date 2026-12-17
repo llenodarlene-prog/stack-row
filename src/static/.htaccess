@@ -1,5 +1,5 @@
 Options -Indexes
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
@@ -37,6 +37,10 @@ ErrorDocument 404 /404/
 AddType "text/markdown; charset=utf-8" .md
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # MCP server: /mcp and /mcp/ run the PHP endpoint; its Server Card is also at /mcp/server-card.
+  RewriteRule ^mcp$ mcp/index.php [L]
+  RewriteRule ^mcp/server-card$ mcp/server-card.json [L]
+  RewriteRule ^mcp/data\.json$ - [F,L]
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteCond %{REQUEST_URI} ^(.*/)$
   RewriteCond %{DOCUMENT_ROOT}%1index.md -f
@@ -53,3 +57,11 @@ AddType "text/markdown; charset=utf-8" .md
   Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate" env=SR_HOME
   Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate" env=REDIRECT_SR_HOME
 </IfModule>
+
+# MCP discovery files can be read by agents on any origin.
+<FilesMatch "^(server-card\.json|ai-catalog\.json)$">
+  <IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
+  </IfModule>
+</FilesMatch>
