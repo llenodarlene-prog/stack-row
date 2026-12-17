@@ -715,12 +715,12 @@
   },
   {
     "path": "/assets/screenshots/adobe-workfront-product-page-2026-11.webp",
-    "width": 1440,
-    "height": 672,
-    "alt": "Adobe Workfront page headed \"Where human-agent work gets done\" beside a project task list with owners, durations and progress",
+    "width": 1296,
+    "height": 836,
+    "alt": "Adobe Workfront marketing workspace with campaigns, projects and record types",
     "tool": "Adobe Workfront",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/aomei-backupper-product-page-2026-11.webp",
@@ -832,12 +832,12 @@
   },
   {
     "path": "/assets/screenshots/cloudflare-product-page-2026-11.webp",
-    "width": 1440,
-    "height": 900,
-    "alt": "Cloudflare homepage on an orange banner about the share of internet traffic it serves, with a Start building for free button",
+    "width": 715,
+    "height": 324,
+    "alt": "Cloudflare dashboard Web Application Firewall page with managed rulesets",
     "tool": "Cloudflare",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/copy-ai-product-page-2026-11.webp",
@@ -1021,12 +1021,12 @@
   },
   {
     "path": "/assets/screenshots/jasper-product-page-2026-11.webp",
-    "width": 1440,
-    "height": 900,
-    "alt": "Jasper homepage headed \"Applied AI for Enterprise Marketing\" with Get a Demo and Start Free Trial buttons",
+    "width": 1258,
+    "height": 798,
+    "alt": "Jasper home screen with a prompt box, Jasper IQ content settings and featured agents",
     "tool": "Jasper",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/keeper-product-page-2026-11.webp",
@@ -1237,12 +1237,12 @@
   },
   {
     "path": "/assets/screenshots/salesforce-agentforce-product-page-2026-11.webp",
-    "width": 1098,
-    "height": 571,
-    "alt": "Agentforce page with the headline \"Scale service with Agentforce\" and a diagram of AI agents handling service tasks",
+    "width": 1024,
+    "height": 576,
+    "alt": "Agentforce Studio screens for Agentforce Builder, Testing Center and Observability",
     "tool": "Salesforce Agentforce",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/salesforce-sales-cloud-product-page-2026-11.webp",
@@ -1534,21 +1534,21 @@
   },
   {
     "path": "/assets/screenshots/crewai-homepage-2026-11.webp",
-    "width": 1347,
-    "height": 740,
-    "alt": "CrewAI homepage headed \"The Enterprise Agent Build & Runtime\" above a prompt box to describe an agent",
+    "width": 1440,
+    "height": 894,
+    "alt": "CrewAI Studio visual editor showing a social media crew with agents and linked tasks",
     "tool": "CrewAI",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/langgraph-product-page-2026-11.webp",
-    "width": 1348,
-    "height": 926,
-    "alt": "LangGraph page headed \"Balance agent control with agency\" with Start building and Read the docs buttons",
+    "width": 1440,
+    "height": 885,
+    "alt": "LangGraph UI showing an agent graph with start, agent, action and end nodes beside a thread",
     "tool": "LangGraph",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/qlik-product-page-2026-11.webp",
@@ -2565,11 +2565,11 @@
   {
     "path": "/assets/screenshots/casepeer-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
-    "alt": "8am CasePeer page for personal injury practice management with review scores and a demo button",
+    "height": 799,
+    "alt": "CASEpeer client trust screen with deposits, debits and a trust balance sheet",
     "tool": "8am CASEpeer",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/microsoft-teams-product-page-2026-11.webp",
@@ -2925,11 +2925,11 @@
   {
     "path": "/assets/screenshots/fly-io-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
-    "alt": "Fly.io page headed \"Computers for agents, from sandboxes to production\" with a start free button",
+    "height": 1029,
+    "alt": "Fly.io Machines list with regions, states and resources for an app",
     "tool": "Fly.io",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/xero-product-page-2026-11.webp",
@@ -3033,11 +3033,11 @@
   {
     "path": "/assets/screenshots/tabnine-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
-    "alt": "Tricentis page with a notice that Tabnine is now part of Tricentis",
+    "height": 913,
+    "alt": "Tabnine Pro completing an Express middleware function in a code editor",
     "tool": "Tabnine",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/continue-product-page-2026-11.webp",
@@ -3060,11 +3060,11 @@
   {
     "path": "/assets/screenshots/epicor-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
-    "alt": "Epicor Kinetic ERP page headed \"Operations Transformed\" with demo and product tour buttons",
+    "height": 775,
+    "alt": "Epicor Kinetic home screen with tasks, customer charges and open order charts",
     "tool": "Epicor Kinetic",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/dynamics-scm-product-page-2026-11.webp",
@@ -3307,12 +3307,12 @@
   },
   {
     "path": "/assets/screenshots/autodesk-forma-product-page-2026-11.webp",
-    "width": 2000,
-    "height": 1125,
-    "alt": "Autodesk Forma diagram showing Forma above the AEC data model and Platform Services, linked to Revit and AutoCAD",
+    "width": 1024,
+    "height": 556,
+    "alt": "Autodesk Forma site design view with a noise analysis over 3D buildings",
     "tool": "Autodesk Forma",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/buildertrend-product-page-2026-11.webp",
@@ -5498,9 +5498,9 @@
   },
   {
     "path": "/assets/screenshots/atlan-asset-discovery-product-view-2026-12.webp",
-    "width": 1258,
-    "height": 1056,
-    "alt": "Atlan asset page for a sales expenses table with summary, owners, and tags",
+    "width": 691,
+    "height": 472,
+    "alt": "Atlan lineage view for a Snowflake table and its downstream assets",
     "tool": "Atlan",
     "source": "own-capture",
     "captured": "2026-12"
