@@ -771,10 +771,10 @@
     "path": "/assets/screenshots/azure-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Microsoft Azure homepage headed \"Ship AI agents faster in Microsoft Foundry\" with an Ask Microsoft question box below",
+    "alt": "Microsoft Defender for Cloud page headed \"Cloud security\" with a security dashboard",
     "tool": "Microsoft Azure",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/bitwarden-product-page-2026-11.webp",
@@ -915,10 +915,10 @@
     "path": "/assets/screenshots/descript-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Descript homepage headed \"AI-editing for every kind of video\" above an Underlord editing assistant panel",
+    "alt": "Descript page showing text-based video editing with a transcript beside the video frame",
     "tool": "Descript",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/docker-product-page-2026-11.webp",
@@ -1131,10 +1131,10 @@
     "path": "/assets/screenshots/okta-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Okta homepage headed \"Bring agents out of the shadows\" with Dive deeper and Contact sales buttons over an office scene",
+    "alt": "Okta Lifecycle Management page showing the profile sources panel for HR systems",
     "tool": "Okta",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/oneplan-product-page-2026-11.webp",
@@ -1158,10 +1158,10 @@
     "path": "/assets/screenshots/orbstack-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "OrbStack homepage headed \"Say goodbye to slow, clunky containers and VMs\" with a Get OrbStack button above the Mac app",
+    "alt": "OrbStack page showing the containers and Linux machines app windows",
     "tool": "OrbStack",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/paessler-prtg-product-page-2026-11.webp",
@@ -1176,10 +1176,10 @@
     "path": "/assets/screenshots/palo-alto-networks-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Palo Alto Networks homepage promoting its Cortex AI platform: \"Ask. Remediate. Optimize.\"",
+    "alt": "Cortex XSIAM page headed \"Every SOC capability on one platform\" with SOC console screens",
     "tool": "Palo Alto Networks",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/parallels-desktop-product-page-2026-11.webp",
@@ -1329,10 +1329,10 @@
     "path": "/assets/screenshots/surfer-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Surfer homepage for its AI visibility platform with Try Surfer Platform and Get free AI visibility report buttons",
+    "alt": "Surfer Content Editor page showing a draft article with the content score panel",
     "tool": "Surfer",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/tableau-f2-product-page-2026-11.webp",
@@ -1797,10 +1797,10 @@
     "path": "/assets/screenshots/orbstack-homepage-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "OrbStack homepage headed \"Say goodbye to slow, clunky containers and VMs\" above the Mac app",
+    "alt": "OrbStack homepage headed \"Say goodbye to slow, clunky containers and VMs\" with the app window",
     "tool": "OrbStack",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/colima-homepage-2026-11.webp",
@@ -1930,12 +1930,12 @@
   },
   {
     "path": "/assets/screenshots/poe-sign-in-page-2026-11.webp",
-    "width": 1363,
-    "height": 936,
-    "alt": "Poe sign-in page inviting users to chat with GPT, Claude, Gemini, Grok and thousands of other bots",
+    "width": 1440,
+    "height": 900,
+    "alt": "Poe App Store listing with app screens of chat, image and video tools",
     "tool": "Poe",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/github-copilot-product-page-2026-11.webp",
@@ -2058,10 +2058,10 @@
     "path": "/assets/screenshots/azure-pipelines-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Microsoft Azure Pipelines page headed \"Build and deploy faster with Azure Pipelines\"",
+    "alt": "Azure Pipelines page showing a pipeline run view beside the workflow feature list",
     "tool": "Azure Pipelines",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/bitbucket-product-page-2026-11.webp",
@@ -2155,21 +2155,21 @@
   },
   {
     "path": "/assets/screenshots/microsoft-authenticator-product-page-2026-11.webp",
-    "width": 1347,
-    "height": 876,
-    "alt": "Microsoft Authenticator page headed \"Download Microsoft Authenticator\" with Download the app button",
+    "width": 1440,
+    "height": 900,
+    "alt": "Microsoft Authenticator App Store listing with app screens of accounts and sign-in approval",
     "tool": "Microsoft Authenticator",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/duo-mobile-product-page-2026-11.webp",
-    "width": 1348,
-    "height": 926,
-    "alt": "Cisco Duo page headed \"Duo Mobile app: secure access from your smartphone\" with download buttons",
+    "width": 1440,
+    "height": 900,
+    "alt": "Duo Mobile App Store listing with app screens of push login approval",
     "tool": "Duo Mobile",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/bitwarden-authenticator-product-page-2026-11.webp",
@@ -2386,11 +2386,11 @@
   {
     "path": "/assets/screenshots/domo-v2-product-page-2026-11.webp",
     "width": 1440,
-    "height": 461,
-    "alt": "Domo page headed \"Governed Data for AI Agents\" beside a fraud dashboard with an AI question prompt",
+    "height": 900,
+    "alt": "Domo page showing AI chat, integration and real-time business dashboard screens",
     "tool": "Domo",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/1password-app-product-image-2026-11.webp",
@@ -2521,10 +2521,10 @@
     "path": "/assets/screenshots/smokeball-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Smokeball page for legal practice management software headed \"Powering People Law\" with demo and pricing buttons",
+    "alt": "Smokeball page showing a matter dashboard with recorded time and fees",
     "tool": "Smokeball",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/cosmolex-product-page-2026-11.webp",
@@ -2539,28 +2539,28 @@
     "path": "/assets/screenshots/filevine-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Filevine LOIS page headed \"Legal AI that runs the firm\" with an assistant chat window",
+    "alt": "Filevine page showing the LOIS legal AI workspace with a case chat panel",
     "tool": "Filevine",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/actionstep-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Actionstep legal practice management page headed \"Build Your Firm Advantage\" with platform and AI buttons",
+    "alt": "Actionstep App Store listing with matter and contact screens from the mobile app",
     "tool": "Actionstep",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/leap-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "LEAP page headed \"Software that helps law firms get more done\" with demo video and client story buttons",
+    "alt": "LEAP Mobile App Store listing with matter, client and document screens",
     "tool": "LEAP",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/casepeer-product-page-2026-11.webp",
@@ -2575,10 +2575,10 @@
     "path": "/assets/screenshots/microsoft-teams-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Microsoft Teams page headed \"The AI-Powered Platform for Work\" with a download button",
+    "alt": "Microsoft Teams page showing a Teams chat and meeting window",
     "tool": "Microsoft Teams",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/google-chat-product-page-2026-11.webp",
@@ -2638,10 +2638,10 @@
     "path": "/assets/screenshots/discord-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Discord home page headed \"Group chat that's all fun and games\" with download and browser buttons",
+    "alt": "Discord page showing a chat screen in the app under \"Make your group chats more fun\"",
     "tool": "Discord",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/element-product-page-2026-11.webp",
@@ -2656,19 +2656,19 @@
     "path": "/assets/screenshots/procore-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Procore construction project management page headed \"The system of intelligence for the built world\"",
+    "alt": "Procore page showing the project dashboard with open items and Procore AI",
     "tool": "Procore",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/fieldwire-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Fieldwire by Hilti page headed \"Jobsite Management for Construction Teams\" with app store ratings",
+    "alt": "Fieldwire page showing the mobile app task list for messaging, punch lists and inspections",
     "tool": "Fieldwire",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/jobtread-product-page-2026-11.webp",
@@ -2710,10 +2710,10 @@
     "path": "/assets/screenshots/houzz-pro-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Houzz Pro page for contractors and designers headed \"Build the Future with AI, Today\"",
+    "alt": "Houzz Pro App Store listing with invoicing, project and 3D floor plan screens",
     "tool": "Houzz Pro",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/constructiononline-product-page-2026-11.webp",
@@ -2728,10 +2728,10 @@
     "path": "/assets/screenshots/linear-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Linear page headed \"The product development system for teams and agents\" with a dark app preview",
+    "alt": "Linear homepage headed \"Where your teams plan, build, and review software\" with the issue workspace",
     "tool": "Linear",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/youtrack-product-page-2026-11.webp",
@@ -2755,10 +2755,10 @@
     "path": "/assets/screenshots/azure-boards-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Microsoft Azure Boards product page with a \"Get started with Azure\" button",
+    "alt": "Azure Boards page showing a Kanban board beside the sprint planning feature list",
     "tool": "Azure Boards",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/openproject-product-page-2026-11.webp",
@@ -2791,19 +2791,19 @@
     "path": "/assets/screenshots/toast-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Toast POS page headed \"Built for Busy\" with a chef in a restaurant kitchen",
+    "alt": "Toast Now App Store listing with app screens of sales reporting and menu management",
     "tool": "Toast",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/lightspeed-restaurant-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Lightspeed restaurant POS page headed \"Serve better with one fast, flexible platform\"",
+    "alt": "Lightspeed Restaurant POS App Store listing with floor plan, order and menu screens",
     "tool": "Lightspeed Restaurant",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/touchbistro-product-page-2026-11.webp",
@@ -2818,19 +2818,19 @@
     "path": "/assets/screenshots/spoton-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "SpotOn restaurant POS page headed \"Step into the future of restaurant tech\" with a tablet menu",
+    "alt": "SpotOn Dashboard App Store listing with app screens of sales and employee reports",
     "tool": "SpotOn",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/clover-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Clover for Restaurants page headed \"You bring the flavor, Clover powers the pay\"",
+    "alt": "Clover App Store listing with app screens of rewards, offers and nearby merchants",
     "tool": "Clover",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/restaurant365-product-page-2026-11.webp",
@@ -2845,10 +2845,10 @@
     "path": "/assets/screenshots/7shifts-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "7shifts page headed \"The platform behind great restaurant teams\" with a get started button",
+    "alt": "7shifts page showing the hiring tool with a job postings list and applicant tracking toggles",
     "tool": "7shifts",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/marginedge-product-page-2026-11.webp",
@@ -2935,10 +2935,10 @@
     "path": "/assets/screenshots/xero-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Xero US page headed \"The all-in-one to get your business done\" with an invoice paid card",
+    "alt": "Xero Accounting App Store listing with invoice, dashboard and receipt capture screens",
     "tool": "Xero",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/zoho-books-product-page-2026-11.webp",
@@ -3007,10 +3007,10 @@
     "path": "/assets/screenshots/antigravity-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Google Antigravity page headed \"Experience liftoff with the next-gen agent platform\" with a download button",
+    "alt": "Google Antigravity page showing the Antigravity App command panel for a new project",
     "tool": "Google Antigravity",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/jetbrains-ai-product-page-2026-11.webp",
@@ -3070,10 +3070,10 @@
     "path": "/assets/screenshots/dynamics-scm-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Microsoft Dynamics 365 Supply Chain Management page with guided tour and sales buttons",
+    "alt": "Dynamics 365 Supply Chain Management page showing a demand planning forecast screen",
     "tool": "Dynamics 365 Supply Chain Management",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/sap-s4hana-product-page-2026-11.webp",
@@ -3106,10 +3106,10 @@
     "path": "/assets/screenshots/mrpeasy-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "MRPeasy page for AI-powered MRP software for small manufacturers with 10 to 200 employees",
+    "alt": "MRPeasy App Store listing with manufacturing order, schedule and inventory screens",
     "tool": "MRPeasy",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/dynamics-sales-product-page-2026-11.webp",
@@ -3133,10 +3133,10 @@
     "path": "/assets/screenshots/copper-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Copper page headed \"The CRM that helps you be there for your clients\" with a Google Workspace badge",
+    "alt": "Copper CRM page showing the Copper sidebar working inside a Gmail inbox",
     "tool": "Copper",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/attio-product-page-2026-11.webp",
@@ -3661,37 +3661,37 @@
     "path": "/assets/screenshots/n8n-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "n8n home page headed \"Build the agent. Understand its workflow.\" with a workflow node canvas",
+    "alt": "n8n page showing a new-user onboarding workflow on the visual canvas",
     "tool": "n8n",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/power-automate-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Microsoft Power Automate product page with Try for free and guided tour buttons",
+    "alt": "Power Automate page showing a process mining dashboard under \"Automate and optimize business processes\"",
     "tool": "Microsoft Power Automate",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/workato-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Workato home page headed \"The Platform to Govern and Scale Enterprise AI\"",
+    "alt": "Workato page showing the AIRO agent workspace under \"One agentic experience\"",
     "tool": "Workato",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/uipath-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "UiPath home page headed \"Your clear path to AI results\" with Try for free and platform buttons",
+    "alt": "UiPath page showing an orchestrated agentic process flow from intake to funding",
     "tool": "UiPath",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/boomi-product-page-2026-11.webp",
@@ -3715,10 +3715,10 @@
     "path": "/assets/screenshots/kissflow-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Kissflow home page headed \"Build enterprise apps for the AI era\" with a demo button",
+    "alt": "Kissflow page showing a purchase approval request beside AI workflow questions",
     "tool": "Kissflow",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/monday-home-page-2026-11.webp",
@@ -3733,10 +3733,10 @@
     "path": "/assets/screenshots/loom-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Loom home page headed \"One video is worth a thousand words\" with Get Loom for Free and Chrome extension buttons",
+    "alt": "Loom page showing the record-for-agent prompt panel under \"Show it in Loom, ship with any agent\"",
     "tool": "Loom",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/camtasia-product-page-2026-11.webp",
@@ -3751,19 +3751,19 @@
     "path": "/assets/screenshots/screenpal-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "ScreenPal home page headed \"Keep your content real. Let AI do the rest.\" with a recording toolbar",
+    "alt": "ScreenPal page showing capture, editing and AI tools in recorder and editor screens",
     "tool": "ScreenPal",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/zight-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Zight home page headed \"Show it, don't type it.\" with Sign up free and Watch it work buttons",
+    "alt": "Zight page showing a screen recording of a revenue report with the camera bubble",
     "tool": "Zight",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/vidyard-product-page-2026-11.webp",
@@ -3778,10 +3778,10 @@
     "path": "/assets/screenshots/descript-home-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Descript home page headed \"AI-editing for every kind of video\" with an Underlord editing assistant panel",
+    "alt": "Descript page showing the record step of the editor with the Underlord assistant",
     "tool": "Descript",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/obs-product-page-2026-11.webp",
@@ -3805,10 +3805,10 @@
     "path": "/assets/screenshots/snagit-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Snagit page by TechSmith with Download Snagit and Buy Snagit buttons above a laptop preview",
+    "alt": "Snagit page showing Step Capture turning clicks into a shareable process guide",
     "tool": "Snagit",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/clipchamp-product-page-2026-11.webp",
@@ -3850,10 +3850,10 @@
     "path": "/assets/screenshots/teamviewer-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "TeamViewer Remote page headed \"Secure remote access and IT support\" with an offer banner",
+    "alt": "TeamViewer Remote page showing AI session insights under \"Remote support, now powered by AI\"",
     "tool": "TeamViewer Remote",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/anydesk-help-center-2026-11.webp",
@@ -3868,10 +3868,10 @@
     "path": "/assets/screenshots/remotepc-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "RemotePC HelpDesk page headed \"Fast and Simple Remote Computer and Mobile support\"",
+    "alt": "RemotePC HelpDesk page showing the technician console for on-demand remote sessions",
     "tool": "RemotePC HelpDesk",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/beyondtrust-documentation-2026-11.webp",
@@ -3922,19 +3922,19 @@
     "path": "/assets/screenshots/jsm-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Jira Service Management page headed \"high-velocity service management\" with a sign-up form",
+    "alt": "Jira Service Management page showing an IT support help center article with an AI help prompt",
     "tool": "Jira Service Management",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/zendesk-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Zendesk page headed \"AI-powered customer service software\" with a free trial email field",
+    "alt": "Zendesk page showing the AI agent builder with an order cancellation procedure",
     "tool": "Zendesk",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/zoho-desk-product-page-2026-11.webp",
@@ -3958,10 +3958,10 @@
     "path": "/assets/screenshots/helpscout-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Help Scout home page headed \"Where support teams turn conversations into word-of-mouth\"",
+    "alt": "Help Scout App Store listing with inbox, notification and conversation screens",
     "tool": "Help Scout",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/hubspot-service-product-page-2026-11.webp",
@@ -3976,10 +3976,10 @@
     "path": "/assets/screenshots/intercom-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Intercom home page headed \"A complete system for AI and human customer service\"",
+    "alt": "Intercom Conversations App Store listing with inbox and conversation reply screens",
     "tool": "Intercom",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/front-product-page-2026-11.webp",
@@ -4012,10 +4012,10 @@
     "path": "/assets/screenshots/box-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Box home page about intelligent content management with Get started and Contact us buttons",
+    "alt": "Box page showing a shared document workspace with an approved file under \"Collaborate easily and securely\"",
     "tool": "Box",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/m-files-product-page-2026-11.webp",
@@ -4039,19 +4039,19 @@
     "path": "/assets/screenshots/laserfiche-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Laserfiche home page headed \"Smarter Content Management Built for Smarter Business\"",
+    "alt": "Laserfiche App Store listing with repository, folder and task screens",
     "tool": "Laserfiche",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/egnyte-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Egnyte home page headed \"Contextual Knowledge. Adaptive Intelligence.\" with demo and product buttons",
+    "alt": "Egnyte page showing the file workspace with streamed large files and an AI assistant panel",
     "tool": "Egnyte",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/revver-product-page-2026-11.webp",
@@ -4075,10 +4075,10 @@
     "path": "/assets/screenshots/dropbox-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Dropbox business page with a Find your plan button and a file collaboration preview",
+    "alt": "Dropbox App Store listing with file, upload and document scanning screens",
     "tool": "Dropbox Business",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/opentext-product-page-2026-11.webp",
@@ -4147,10 +4147,10 @@
     "path": "/assets/screenshots/sortly-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Sortly home page headed \"Easy Inventory Software for Teams on the Move\" with trial and plans buttons",
+    "alt": "Sortly page showing the mobile app scanning a QR label and an inventory item record",
     "tool": "Sortly",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/lightspeed-product-page-2026-11.webp",
@@ -4201,10 +4201,10 @@
     "path": "/assets/screenshots/matillion-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Matillion home page headed \"Cloud data integration and ETL, now autonomous\"",
+    "alt": "Matillion page showing the Matillion ETL pipeline designer screen",
     "tool": "Matillion",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/hevo-documentation-2026-11.webp",
@@ -4219,10 +4219,10 @@
     "path": "/assets/screenshots/talend-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Qlik Talend Cloud page headed \"Deliver Trusted, AI-ready Data with Qlik Talend Cloud\"",
+    "alt": "Qlik Talend Cloud page showing the data transformation pipeline designer",
     "tool": "Qlik Talend Cloud",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/aws-glue-product-page-2026-11.webp",
@@ -4246,10 +4246,10 @@
     "path": "/assets/screenshots/1password-business-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "1Password business page headed \"Your business security, simplified\" with Talk to an expert and See plans buttons",
+    "alt": "1Password Business page showing credential, password and SaaS access dashboard cards",
     "tool": "1Password Business",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/bitwarden-business-page-2026-11.webp",
@@ -4273,10 +4273,10 @@
     "path": "/assets/screenshots/dashlane-business-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Dashlane business page headed \"Effortless password protection\" with contact sales buttons",
+    "alt": "Dashlane business page showing the password vault login list with AI-powered autofill",
     "tool": "Dashlane Business",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/proton-pass-home-page-2026-11.webp",
@@ -4291,10 +4291,10 @@
     "path": "/assets/screenshots/lastpass-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "LastPass business page headed \"Keep your business passwords secure\" with a trial email field",
+    "alt": "LastPass App Store listing with vault and password autofill screens",
     "tool": "LastPass Business",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/zoho-vault-product-page-2026-11.webp",
@@ -4327,10 +4327,10 @@
     "path": "/assets/screenshots/square-home-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Square home page headed \"Local legend or global icon. Make it big on your block.\" with Get started and Contact sales buttons",
+    "alt": "Square Retail Point of Sale App Store listing with checkout and inventory screens",
     "tool": "Square for Retail",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/mulesoft-product-page-2026-11.webp",
