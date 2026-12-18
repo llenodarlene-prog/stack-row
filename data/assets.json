@@ -1129,9 +1129,9 @@
   },
   {
     "path": "/assets/screenshots/okta-product-page-2026-11.webp",
-    "width": 1440,
-    "height": 900,
-    "alt": "Okta Lifecycle Management page showing the profile sources panel for HR systems",
+    "width": 1400,
+    "height": 800,
+    "alt": "Okta Lifecycle Management page with status and group rule panels for contractor access",
     "tool": "Okta",
     "source": "own-capture",
     "captured": "2026-12"
@@ -1158,7 +1158,7 @@
     "path": "/assets/screenshots/orbstack-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "OrbStack page showing the containers and Linux machines app windows",
+    "alt": "OrbStack homepage with its containers app window below the headline",
     "tool": "OrbStack",
     "source": "own-capture",
     "captured": "2026-12"
@@ -1175,7 +1175,7 @@
   {
     "path": "/assets/screenshots/palo-alto-networks-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
+    "height": 884,
     "alt": "Cortex XSIAM page headed \"Every SOC capability on one platform\" with SOC console screens",
     "tool": "Palo Alto Networks",
     "source": "own-capture",
@@ -1518,10 +1518,10 @@
     "path": "/assets/screenshots/zapier-agents-product-page-2026-11.webp",
     "width": 1440,
     "height": 900,
-    "alt": "Zapier Agents page headed \"Meet your new AI teammates\" with Get started free and See templates buttons",
+    "alt": "Zapier Agents page with the All agents list showing three example agents",
     "tool": "Zapier Agents",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/relevance-ai-product-image-2026-11.webp",
@@ -1598,11 +1598,11 @@
   {
     "path": "/assets/screenshots/sisense-homepage-2026-11.webp",
     "width": 1440,
-    "height": 900,
-    "alt": "Sisense homepage headed \"AI inside your product. Under your brand.\" beside a product video",
+    "height": 790,
+    "alt": "Sisense homepage with the AI inside your product headline beside an analytics intelligence dashboard",
     "tool": "Sisense",
     "source": "own-capture",
-    "captured": "2026-11"
+    "captured": "2026-12"
   },
   {
     "path": "/assets/screenshots/data-studio-overview-page-2026-11.webp",
@@ -2538,7 +2538,7 @@
   {
     "path": "/assets/screenshots/filevine-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
+    "height": 856,
     "alt": "Filevine page showing the LOIS legal AI workspace with a case chat panel",
     "tool": "Filevine",
     "source": "own-capture",
@@ -3867,7 +3867,7 @@
   {
     "path": "/assets/screenshots/remotepc-product-page-2026-11.webp",
     "width": 1440,
-    "height": 900,
+    "height": 820,
     "alt": "RemotePC HelpDesk page showing the technician console for on-demand remote sessions",
     "tool": "RemotePC HelpDesk",
     "source": "own-capture",
@@ -4732,8 +4732,8 @@
   },
   {
     "path": "/assets/screenshots/datadog-apm-product-view-2026-12.webp",
-    "width": 1600,
-    "height": 900,
+    "width": 773,
+    "height": 445,
     "alt": "Datadog APM trace view with a flame graph of spans for a request",
     "tool": "Datadog APM",
     "source": "own-capture",
@@ -4804,8 +4804,8 @@
   },
   {
     "path": "/assets/screenshots/nmap-product-view-2026-12.webp",
-    "width": 1600,
-    "height": 900,
+    "width": 692,
+    "height": 390,
     "alt": "Zenmap window with target, profile and command fields for an Nmap intense scan",
     "tool": "Nmap",
     "source": "own-capture",
@@ -4813,8 +4813,8 @@
   },
   {
     "path": "/assets/screenshots/burp-suite-product-view-2026-12.webp",
-    "width": 1200,
-    "height": 1152,
+    "width": 505,
+    "height": 497,
     "alt": "Burp Suite windows showing the proxy and repeater panes",
     "tool": "Burp Suite",
     "source": "own-capture",
@@ -4921,8 +4921,8 @@
   },
   {
     "path": "/assets/screenshots/cloudzero-product-view-2026-12.webp",
-    "width": 1200,
-    "height": 731,
+    "width": 475,
+    "height": 314,
     "alt": "CloudZero untagged spend overview with allocation percentages and cost table",
     "tool": "CloudZero",
     "source": "own-capture",
@@ -5047,8 +5047,8 @@
   },
   {
     "path": "/assets/screenshots/solarwinds-network-performance-monitor-product-view-2026-12.webp",
-    "width": 1600,
-    "height": 900,
+    "width": 1048,
+    "height": 600,
     "alt": "SolarWinds Network Performance Monitor summary with node status and top interfaces",
     "tool": "SolarWinds Network Performance Monitor",
     "source": "own-capture",
@@ -5056,8 +5056,8 @@
   },
   {
     "path": "/assets/screenshots/paessler-prtg-product-view-2026-12.webp",
-    "width": 1600,
-    "height": 900,
+    "width": 623,
+    "height": 372,
     "alt": "Paessler PRTG Network Monitor dashboards with sensor gauges and maps",
     "tool": "Paessler PRTG",
     "source": "own-capture",
@@ -5065,8 +5065,8 @@
   },
   {
     "path": "/assets/screenshots/manageengine-opmanager-product-view-2026-12.webp",
-    "width": 1600,
-    "height": 900,
+    "width": 915,
+    "height": 392,
     "alt": "ManageEngine OpManager device summary with availability, packet loss and response time",
     "tool": "ManageEngine OpManager",
     "source": "own-capture",
@@ -5092,8 +5092,8 @@
   },
   {
     "path": "/assets/screenshots/cisco-thousandeyes-product-view-2026-12.webp",
-    "width": 1600,
-    "height": 900,
+    "width": 994,
+    "height": 558,
     "alt": "Cisco ThousandEyes path visualization with response time chart",
     "tool": "Cisco ThousandEyes",
     "source": "own-capture",
