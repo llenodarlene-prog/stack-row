@@ -5813,9 +5813,9 @@
   },
   {
     "path": "/assets/screenshots/depot-ci-product-page-2026-12.webp",
-    "width": 1440,
-    "height": 640,
-    "alt": "Depot CI product page headed Depot CI, a programmable CI engine that supports GitHub Actions workflows",
+    "width": 1600,
+    "height": 911,
+    "alt": "Depot CI workflow runs view with a nightly run, its failed job message, and a timeline of five jobs",
     "tool": "Depot CI",
     "source": "own-capture",
     "captured": "2026-12"
