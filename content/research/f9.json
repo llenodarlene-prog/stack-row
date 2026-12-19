@@ -80,6 +80,26 @@
       "url": "https://www.jetbrains.com/teamcity/buy/",
       "checked_utc": "2026-11-01",
       "method": "Cited by the owner draft (checked 2026-11-01). Spot-checked by Claude 2026-11-07 where noted in corrections."
+    },
+    {
+      "url": "https://depot.dev/products/ci",
+      "checked_utc": "2026-12-19",
+      "method": "Sponsored listing for Depot CI. Copy checked by Claude 2026-12-19 against this page: depot ci migrate, .depot/ copy, separate secrets-and-vars import, Developer plan $20/month with 2,000 shared sandbox minutes."
+    },
+    {
+      "url": "https://depot.dev/docs/ci/overview",
+      "checked_utc": "2026-12-19",
+      "method": "Sponsored listing for Depot CI. Copy checked by Claude 2026-12-19 against this page: depot ci migrate, .depot/ copy, separate secrets-and-vars import, Developer plan $20/month with 2,000 shared sandbox minutes."
+    },
+    {
+      "url": "https://depot.dev/pricing",
+      "checked_utc": "2026-12-19",
+      "method": "Sponsored listing for Depot CI. Copy checked by Claude 2026-12-19 against this page: depot ci migrate, .depot/ copy, separate secrets-and-vars import, Developer plan $20/month with 2,000 shared sandbox minutes."
+    },
+    {
+      "url": "https://depot.dev/docs/ci/quickstart",
+      "checked_utc": "2026-12-19",
+      "method": "Sponsored listing for Depot CI. Copy checked by Claude 2026-12-19 against this page: depot ci migrate, .depot/ copy, separate secrets-and-vars import, Developer plan $20/month with 2,000 shared sandbox minutes."
     }
   ],
   "statistics": [],
