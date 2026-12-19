@@ -100,6 +100,11 @@
       "url": "https://depot.dev/docs/ci/quickstart",
       "checked_utc": "2026-12-19",
       "method": "Sponsored listing for Depot CI. Copy checked by Claude 2026-12-19 against this page: depot ci migrate, .depot/ copy, separate secrets-and-vars import, Developer plan $20/month with 2,000 shared sandbox minutes."
+    },
+    {
+      "url": "https://depot.dev/docs/ci/compatibility",
+      "checked_utc": "2026-12-19",
+      "method": "Checked by Claude 2026-12-19: unsupported GitHub-specific triggers (release, issues, check_run and others), environments matched by name only, non-Depot runs-on labels treated as depot-ubuntu-latest. Overage rate $0.00005/vCPU-second from https://depot.dev/docs/ci/overview; 2-vCPU hourly figure is a Stack Row calculation."
     }
   ],
   "statistics": [],
