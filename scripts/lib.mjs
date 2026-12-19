@@ -37,6 +37,7 @@ function inline(value) {
   return escapeHtml(value)
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)\{sponsored\}/g, '<a href="$2" rel="sponsored">$1</a>')
     .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*|#[\w-]+|mailto:[^\s)]+)\)/g, '<a href="$2">$1</a>');
 }
 
