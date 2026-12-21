@@ -48,6 +48,8 @@ for (const item of plan) {
   if (metadata.primary_keyword !== item.primary_keyword) fail(`${postFile}: primary keyword does not match plan`);
   if (research.content_id !== item.id || research.slug !== item.slug) fail(`${researchFile}: relationship does not match plan`);
   if (research.required_seo_tool !== 'Ubersuggest') fail(`${researchFile}: Ubersuggest must be the required SEO tool`);
+  // FAQ sections render as accordions with FAQPage data only under this exact heading.
+  for (const [, heading] of body.matchAll(/^## (FAQs?|Common Questions|Questions About .+)$/gm)) fail(`${postFile}: rename FAQ heading "${heading}" to "Frequently Asked Questions"`);
   if (metadata.published && !PUBLISHED_PATTERN.test(String(metadata.published))) fail(`${postFile}: published must be YYYY-MM-DD or YYYY-MM-DDTHH:MMZ`);
   if (metadata.draft !== true) {
     if (!metadata.published) fail(`${postFile}: published content requires a published date`);
