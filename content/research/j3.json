@@ -70,6 +70,76 @@
       "url": "https://zight.com/pricing/",
       "checked_utc": "2026-11-20",
       "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/use-looms-privacy-settings/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/share-your-recording-with-specific-people/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/download-your-loom-video/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/edit-your-video-settings-disable-comments-emoji-reactions-downloads-and-more/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/react-to-videos-with-emojis-and-in-video-comments/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/correct-your-transcript/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/loom-video-transcription-and-closed-captions/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/how-to-leave-and-deactivate-users-from-a-workspace/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.atlassian.com/loom/docs/understand-permanent-video-deletion/",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://support.loom.com/hc/en-us/articles/360002235698-How-to-protect-your-videos-with-a-password",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://zight.com/file-sharing",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://knowledge.vidyard.com/hc/en-us/articles/360052340974-How-to-change-who-has-access-to-watch-your-video",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://knowledge.vidyard.com/hc/en-us/articles/360053175473-How-to-protect-your-video-with-a-password",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://knowledge.vidyard.com/hc/en-us/articles/360009869514-Set-up-a-sharing-page-for-your-videos",
+      "checked_utc": "2026-12-21",
+      "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
     }
   ],
   "statistics": [],
