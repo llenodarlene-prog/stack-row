@@ -122,6 +122,12 @@ In most systems, yes. MFA adds a second check on top of the password, so a stron
 
 Stack Row compares options in its guide to the [best password manager](/cybersecurity/best-password-manager/).
 
+### What Is an Authenticator App?
+
+An authenticator app is a phone app that generates a new sign-in code every 30 seconds, as [CISA explains](https://www.cisa.gov/secure-our-world/turn-mfa). You enter the code after your password, so a stolen password alone is not enough. NIST calls this kind of code a one-time password from an application held by the user. Checked December 21, 2026.
+
+Stack Row compares backup and recovery options in its guide to the [best authenticator app](/cybersecurity/best-authenticator-app/).
+
 ## Security Operations
 
 Security operations is the day-to-day work of finding and fixing threats. These answers cover the core practices.
@@ -164,3 +170,5 @@ A useful checklist covers each stage of a response, from first contact to lesson
 - [NIST SP 800-61 Rev. 3: Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 - [FBI: Ransomware](https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-scams-and-crimes/ransomware)
 - [CISA: Known Exploited Vulnerabilities catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+- [CISA: Turn on multifactor authentication](https://www.cisa.gov/secure-our-world/turn-mfa)
+- [NIST SP 800-63B: Authentication and authenticator management](https://pages.nist.gov/800-63-4/sp800-63b.html)
