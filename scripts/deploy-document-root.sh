@@ -58,8 +58,25 @@ chmod 600 "$key_file"
 
 ssh_opts=(-p "$deploy_port" -i "$key_file" -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$known_hosts")
 
-ssh "${ssh_opts[@]}" "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$DEPLOY_ROOT'"
-rsync "${rsync_opts[@]}" -e "ssh ${ssh_opts[*]}" dist/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_ROOT/"
-ssh "${ssh_opts[@]}" "$DEPLOY_USER@$DEPLOY_HOST" "test -f '$DEPLOY_ROOT/index.html'"
+ssh_opts+=(-o ConnectTimeout=30 -o ServerAliveInterval=15 -o ServerAliveCountMax=4)
+
+# The host's SSH port sometimes times out (exit 255). Each step is safe to repeat,
+# so retry connection failures with a short backoff; other exit codes fail at once.
+attempts="${DEPLOY_RETRIES:-4}"
+retry(){
+  local n=1 code
+  while true; do
+    "$@" && return 0
+    code=$?
+    if (( code != 255 && code != 12 && code != 30 && code != 35 )) || (( n >= attempts )); then return "$code"; fi
+    echo "Connection failed (exit $code), retrying in $((n * 15))s (attempt $((n + 1)) of $attempts)" >&2
+    sleep $((n * 15))
+    n=$((n + 1))
+  done
+}
+
+retry ssh "${ssh_opts[@]}" "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p '$DEPLOY_ROOT'"
+retry rsync "${rsync_opts[@]}" -e "ssh ${ssh_opts[*]}" dist/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_ROOT/"
+retry ssh "${ssh_opts[@]}" "$DEPLOY_USER@$DEPLOY_HOST" "test -f '$DEPLOY_ROOT/index.html'"
 
 echo "Published dist/ to $DEPLOY_ROOT"
