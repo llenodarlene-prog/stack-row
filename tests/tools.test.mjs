@@ -288,3 +288,16 @@ test('cloud cost planner: worked example, tiered egress and scheduled hours', as
   close(Cloud.egress(20000, P.egressTiers, 0), 1751.2);
   close(Cloud.estimate({ instances: 2, hourly: 1, hours: 100, commitPct: 50 }).compute, 100);
 });
+
+test('cicd: worked example matches the calculator page', async () => {
+  const c = {};
+  vm.runInNewContext((await readFile('src/scripts/tool-formulas.js', 'utf8')) + (await readFile('src/scripts/cicd-prices.js', 'utf8')), c);
+  const r = c.StackRowFormulas.Cicd.estimate(c.StackRowCicdPrices, { minutes: 10000, os: 'linux', vcpu: 2, concurrency: 10, cacheGb: 5 });
+  const by = Object.fromEntries(r.providers.map(p => [p.id, p]));
+  close(by.github.total, 42); close(by.gitlab.total, 0); close(by.circleci.total, 60); close(by.depot.total, 68);
+  const win = c.StackRowFormulas.Cicd.estimate(c.StackRowCicdPrices, { minutes: 100, os: 'windows', vcpu: 2 });
+  assert.equal(win.providers.find(p => p.id === 'depot').available, false);
+  const big = c.StackRowFormulas.Cicd.estimate(c.StackRowCicdPrices, { minutes: 100, os: 'linux', vcpu: 8, githubPlan: 'free', gitlabTier: 'free' });
+  assert.equal(big.providers.find(p => p.id === 'github').available, false);
+  assert.equal(big.providers.find(p => p.id === 'gitlab').available, false);
+});
