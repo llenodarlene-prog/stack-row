@@ -82,6 +82,12 @@ Start with tasks that tick these boxes.
 
 Stack Row's list of [AI tools for marketing](/ai/ai-tools-for-marketing/) shows how marketing teams apply these tasks in practice.
 
+### Is ChatGPT Free?
+
+Yes. ChatGPT has a Free plan at $0 a month, with unlimited text chats subject to abuse guardrails. Uploads, image creation, voice, deep research, and memory are limited on that plan. Paid individual plans are Go at $8, Plus at $20, and Pro from $100 a month, per [OpenAI's pricing page](https://chatgpt.com/pricing), checked December 21, 2026.
+
+Stack Row compares no-cost options in its guide to [free AI tools](/ai/free-ai-tools/).
+
 ## AI Agents
 
 AI agents go a step past chatbots. They plan, use tools, and take actions. These answers cover how they work, why they fail, and how to keep them safe.
@@ -274,3 +280,4 @@ Ask every vendor these questions before signing.
 - [Model Context Protocol: introduction](https://modelcontextprotocol.io/introduction)
 - [Google: understand and count tokens](https://ai.google.dev/gemini-api/docs/tokens)
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [OpenAI: ChatGPT pricing](https://chatgpt.com/pricing)

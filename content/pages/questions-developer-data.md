@@ -201,6 +201,12 @@ To estimate a managed gateway bill, gather these numbers first.
 
 Stack Row's comparison of [API gateways](/developer-data/api-gateways/) looks at the main options side by side.
 
+### What Is API Testing?
+
+API testing confirms that an API works as expected, in [Postman's definition](https://www.postman.com/api-platform/api-testing/). Common types include contract, unit, integration, functional, end-to-end, load, and security testing. Teams usually run these checks automatically in their build pipeline. Checked December 21, 2026.
+
+Stack Row compares tools for this work in its guide to [API testing tools](/developer-data/api-testing-tools/).
+
 ## Development Operations
 
 These answers cover how code moves safely from a laptop to production. They also cover how teams watch the network after release.
@@ -267,3 +273,4 @@ The [cloud and infrastructure questions](/questions/cloud-infrastructure/) have 
 - [Microsoft: gateway pattern for microservices](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway)
 - [Amazon API Gateway developer guide](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
 - [Martin Fowler: continuous integration](https://martinfowler.com/articles/continuousIntegration.html)
+- [Postman: What is API testing?](https://www.postman.com/api-platform/api-testing/)
