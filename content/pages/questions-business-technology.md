@@ -149,9 +149,16 @@ Total cost of ownership (TCO) includes everything you spend over the life of a t
 
 Write down the problems the software must solve before seeing demos. Score each vendor against the same criteria: features, ease of use, integrations, security, support, and total cost. Ask for references from similar companies. Run a trial with real data and real users before signing.
 
+### Is Loom Free?
+
+Yes. Loom's free Starter plan allows up to 25 videos per person, screen recordings up to 5 minutes, and video quality up to 720p. The Business plan lists $18 per user a month, and annual billing saves up to 17%, per [Loom's pricing page](https://www.loom.com/pricing), checked December 21, 2026.
+
+Stack Row compares Loom with nine alternatives in its guide to [screen recording software](/business-technology/best-screen-recording-software/).
+
 ## Sources
 
 - [Zylo: 2026 SaaS Management Index](https://zylo.com/2026-saas-management-index)
 - [Gartner: Business intelligence definition](https://www.gartner.com/en/information-technology/glossary/business-intelligence-bi)
 - [Corporate Finance Institute: Return on investment](https://corporatefinanceinstitute.com/resources/accounting/return-on-investment-roi-formula/)
 - [US SBA: Manage your finances](https://www.sba.gov/business-guide/manage-your-business/manage-your-finances)
+- [Loom: Pricing](https://www.loom.com/pricing)
