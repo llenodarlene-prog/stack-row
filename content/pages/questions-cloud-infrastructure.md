@@ -7,7 +7,7 @@ type: page
 template: questions
 icon: server
 category: Cloud and Infrastructure
-reviewed: 2026-10-31
+reviewed: 2026-12-26
 author: Darlene Aberin
 author_url: /about/darlene-aberin/
 sections: cloud, box, database, chart-dots-3
@@ -114,7 +114,7 @@ Containers package software so it runs the same everywhere. Kubernetes runs many
 
 ### What Is Kubernetes?
 
-Kubernetes is open-source software that runs and manages containers across a group of machines. It decides where each container runs, restarts ones that crash, and adds copies when traffic grows. Google originally built it, and the Cloud Native Computing Foundation (CNCF) now maintains it.
+Kubernetes is open-source software that runs and manages containers across a group of machines. It decides where each container runs, restarts ones that crash, and adds copies when traffic grows. Google open-sourced the project in 2014, and it is now developed in the open by the Kubernetes community.
 
 The [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/) describes it as a portable platform for containerized workloads and services. In practice, you tell Kubernetes what you want, like three copies of an app. It keeps the cluster matching that request.
 
@@ -208,7 +208,7 @@ For local and on-premises storage, Stack Row's [RAID calculator](/tools/raid-cal
 
 ### What Is Serverless Computing?
 
-Serverless computing lets you run code without managing servers. You upload a function, and the provider runs it when something triggers it, like a web request. You're billed only for the time it runs. AWS Lambda, Azure Functions, and Google Cloud Functions are common examples.
+Serverless computing lets you run code without managing servers. You upload a function, and the provider runs it when something triggers it, like a web request. You're billed only for the time it runs. AWS Lambda, Azure Functions, and Google Cloud Run functions are common examples.
 
 ### Does Serverless Mean There Are No Servers?
 
