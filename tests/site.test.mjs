@@ -86,6 +86,17 @@ test('production build excludes drafts and never links to them', async () => {
       assert.ok(!built.has(page.slug), `draft ${page.slug} was built for production`);
       assert.ok(!sitemap.includes(page.url), `draft ${page.slug} is in the production sitemap`);
     }
+    // A draft's downloadable datasets stay out of production with the draft.
+    for (const name of await readdir('content/pages')) {
+      const text = await readFile(path.join('content/pages', name), 'utf8');
+      const front = text.split('\n---')[0];
+      const files = [...(front.match(/^datasets: (.+)$/m)?.[1].matchAll(/"([^"]+)"/g) || [])].map(m => m[1]);
+      for (const file of files) {
+        const shipped = await readFile(path.join(out, file)).then(() => true, () => false);
+        assert.equal(shipped, !/^draft: true$/m.test(front), `${file} production presence should follow its page`);
+        assert.ok(await readFile(path.join('dist', file)).then(() => true, () => false), `${file} missing from the local build`);
+      }
+    }
   } finally {
     await rm(out, { recursive: true, force: true });
   }
