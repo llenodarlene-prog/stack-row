@@ -182,6 +182,14 @@ const isPost = item => ['article', 'blog'].includes(item.type);
 const planById = new Map(plan.map((item, index) => [item.id, { ...item, index }]));
 const visible = all.filter(item => !(buildEnv === 'production' && (item.draft === true || item.scheduled)));
 const bySlug = new Map(visible.map(item => [item.slug, item]));
+// Downloadable datasets ship only with the page that lists them, so a draft's
+// data stays out of production with the draft.
+for (const item of visible) for (const file of [].concat(item.datasets || [])) {
+  if (!/^\/assets\/data\/[\w.-]+\.csv$/.test(file)) throw new Error(`${item.source}: dataset ${file} must be a CSV under /assets/data/`);
+  const target = path.join(dist, file.slice(1));
+  await mkdir(path.dirname(target), { recursive: true });
+  await cp(file.slice(1), target);
+}
 const posts = visible.filter(isPost).sort((a, b) => (planById.get(a.content_id)?.index ?? 99) - (planById.get(b.content_id)?.index ?? 99));
 const publishedPosts = posts.filter(item => item.draft !== true && !item.scheduled);
 const hubs = visible.filter(item => item.type === 'hub');
