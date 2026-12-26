@@ -140,6 +140,31 @@
       "url": "https://knowledge.vidyard.com/hc/en-us/articles/360009869514-Set-up-a-sharing-page-for-your-videos",
       "checked_utc": "2026-12-21",
       "method": "Vendor help or pricing page read 2026-12-21 for the client sharing controls section and FAQ. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://supercut.ai/",
+      "checked_utc": "2026-12-26",
+      "method": "Official Supercut page read 2026-12-26 for the sponsored #5 entry. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://supercut.ai/pricing",
+      "checked_utc": "2026-12-26",
+      "method": "Official Supercut page read 2026-12-26 for the sponsored #5 entry. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://help.supercut.ai/en/articles/11767305-pricing",
+      "checked_utc": "2026-12-26",
+      "method": "Official Supercut page read 2026-12-26 for the sponsored #5 entry. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://help.supercut.ai/en/articles/11893112-auto-generated-chapters",
+      "checked_utc": "2026-12-26",
+      "method": "Official Supercut page read 2026-12-26 for the sponsored #5 entry. Documented behavior only; no hands-on test."
+    },
+    {
+      "url": "https://supercut.ai/share/float/WzN3h1Dxkza2oNEcHUWbrB",
+      "checked_utc": "2026-12-26",
+      "method": "Client-provided public walkthrough watched 2026-12-26; source of the recording flow description and both captures. Vendor demonstration, not a Stack Row test."
     }
   ],
   "statistics": [],
@@ -156,7 +181,8 @@
     "date_utc": "2026-11-20"
   },
   "corrections": [
-    "Loom Business corrected from about $15 to $18 per user monthly on annual billing (loom.com/pricing, 2026-11-20)."
+    "Loom Business corrected from about $15 to $18 per user monthly on annual billing (loom.com/pricing, 2026-11-20).",
+    "2026-12-26: Added Supercut as sponsored #5 (paid placement, one year); Vidyard through Clipchamp renumbered 6 to 11. Other assessments unchanged. Pricing sources disagree on whether downloads pause after the trial, so the article states only that sharing stops."
   ],
   "approval_note": "Owner gives final approval before publication."
 }
