@@ -684,5 +684,49 @@
     }
   };
 
-  root.StackRowFormulas = { Cloud, Rfp, Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
+  // CI/CD cost estimate for one monthly workload across hosted providers.
+  // os: linux | windows | macos; vcpu: 2 | 4 | 8 (macOS uses each provider's standard machine).
+  const Cicd = {
+    estimate(P, { minutes, os, vcpu, concurrency = 1, cacheGb = 0, githubPlan = 'team', gitlabTier = 'premium' }) {
+      const key = os === 'macos' ? 'std' : vcpu;
+      const out = [];
+      const gh = P.github, ghRate = gh.rates[os]?.[key];
+      if (ghRate === undefined) out.push({ id: 'github', name: 'GitHub Actions', available: false, reason: 'No GitHub-hosted runner of this size' });
+      else if (os !== 'macos' && vcpu > 2 && !gh.larger.includes(githubPlan)) out.push({ id: 'github', name: 'GitHub Actions', available: false, reason: 'Larger runners need GitHub Team or Enterprise' });
+      else {
+        const usage = minutes * ghRate, included = gh.included[githubPlan], compute = Math.max(0, usage - included);
+        const storage = Math.max(0, cacheGb - gh.cacheFreeGb) * gh.cachePerGb;
+        const limit = os === 'macos' ? gh.macConcurrency[githubPlan] : gh.concurrency[githubPlan];
+        out.push({ id: 'github', name: 'GitHub Actions', available: true, base: 0, usage, included, compute, storage, total: compute + storage, limit, overLimit: concurrency > limit });
+      }
+      const gl = P.gitlab, factor = gl.factors[os]?.[key];
+      if (factor === undefined) out.push({ id: 'gitlab', name: 'GitLab CI/CD', available: false, reason: 'No GitLab-hosted runner of this size' });
+      else if (gitlabTier === 'free' && (gl.paidOnly[os] || []).includes(key)) out.push({ id: 'gitlab', name: 'GitLab CI/CD', available: false, reason: 'This runner needs GitLab Premium or Ultimate' });
+      else {
+        const used = minutes * factor, included = gl.included[gitlabTier], extra = Math.max(0, used - included);
+        const packs = Math.ceil(extra / gl.packMinutes), compute = packs * gl.packPrice;
+        out.push({ id: 'gitlab', name: 'GitLab CI/CD', available: true, base: 0, computeMinutes: used, included, packs, compute, storage: 0, storageModeled: false, total: compute, limit: null, overLimit: false });
+      }
+      const cc = P.circleci, cpm = cc.credits[os]?.[key];
+      if (cpm === undefined) out.push({ id: 'circleci', name: 'CircleCI', available: false, reason: 'No CircleCI resource class of this size' });
+      else {
+        const storageCredits = Math.max(0, cacheGb - cc.storageFreeGb) * cc.storageCreditsPerGb;
+        const credits = minutes * cpm + storageCredits, blocks = Math.ceil(Math.max(0, credits - cc.includedCredits) / cc.blockCredits);
+        const extra = blocks * cc.blockPrice, limit = os === 'macos' ? cc.macConcurrency : cc.concurrency;
+        out.push({ id: 'circleci', name: 'CircleCI', available: true, base: cc.base, credits, blocks, compute: extra, storage: 0, total: cc.base + extra, limit, overLimit: concurrency > limit, freeEligible: credits <= cc.includedCredits && concurrency <= cc.freeConcurrency && os !== 'macos' });
+      }
+      const d = P.depot;
+      if (os === 'windows' || (os === 'linux' && !d.linux.includes(vcpu))) out.push({ id: 'depot', name: 'Depot CI', available: false, reason: os === 'windows' ? 'Depot CI has no Windows sandboxes' : 'No Depot sandbox of this size' });
+      else {
+        const perVcpuMinute = d.perVcpuSecond * 60, usage = os === 'macos' ? minutes * d.macPerMinute : minutes * vcpu * perVcpuMinute;
+        const included = d.includedMinutes * d.includedVcpu * perVcpuMinute, compute = Math.max(0, usage - included);
+        out.push({ id: 'depot', name: 'Depot CI', available: true, base: d.base, usage, included, compute, storage: 0, storageModeled: false, total: d.base + compute, limit: null, overLimit: false });
+      }
+      const priced = out.filter(r => r.available);
+      const cheapest = priced.length ? priced.reduce((a, b) => (b.total < a.total ? b : a)) : null;
+      return { providers: out, cheapest };
+    }
+  };
+
+  root.StackRowFormulas = { Cicd, Cloud, Rfp, Tco, ApiGateway, AiRoi, Automation, Markup, Base, Raid, Transfer, Bandwidth, Roi, Cpm, Roas, Significance, Valuation, Tokens, Subnet, Margin, Employee, Runway, Billable };
 })(typeof window !== 'undefined' ? window : globalThis);
