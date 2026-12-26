@@ -105,6 +105,26 @@
       "url": "https://depot.dev/docs/ci/compatibility",
       "checked_utc": "2026-12-19",
       "method": "Checked by Claude 2026-12-19: unsupported GitHub-specific triggers (release, issues, check_run and others), environments matched by name only, non-Depot runs-on labels treated as depot-ubuntu-latest. Overage rate $0.00005/vCPU-second from https://depot.dev/docs/ci/overview; 2-vCPU hourly figure is a Stack Row calculation."
+    },
+    {
+      "url": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+      "checked_utc": "2026-12-26",
+      "method": "Official pricing or documentation page read 2026-12-26 for the migration checklist section. Documented figures only; no hands-on test."
+    },
+    {
+      "url": "https://docs.github.com/en/actions/reference/limits",
+      "checked_utc": "2026-12-26",
+      "method": "Official pricing or documentation page read 2026-12-26 for the migration checklist section. Documented figures only; no hands-on test."
+    },
+    {
+      "url": "https://docs.gitlab.com/ci/pipelines/compute_minutes/",
+      "checked_utc": "2026-12-26",
+      "method": "Official pricing or documentation page read 2026-12-26 for the migration checklist section. Documented figures only; no hands-on test."
+    },
+    {
+      "url": "https://circleci.com/product/features/resource-classes/",
+      "checked_utc": "2026-12-26",
+      "method": "Official pricing or documentation page read 2026-12-26 for the migration checklist section. Documented figures only; no hands-on test."
     }
   ],
   "statistics": [],
@@ -127,7 +147,8 @@
     {
       "date_utc": "2026-11-07",
       "change": "Drone noted as owned by Harness per drone.io banner."
-    }
+    },
+    "2026-12-26: Added migration checklist section with dated pricing comparison and worked scenario. Existing tool assessments unchanged."
   ],
   "approval_note": "Owner approved in chat on 2026-11-08, conditional on Claude final QA (links, kill list, em dashes, silo links, screenshots). Claude QA completed 2026-11-08."
 }
