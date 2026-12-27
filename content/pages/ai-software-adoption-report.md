@@ -7,7 +7,7 @@ type: page
 primary_keyword: ai adoption by company size
 reviewed: 2026-12-26
 datasets: ["/assets/data/us-business-ai-adoption-2026.csv"]
-draft: true
+complete: true
 ---
 
 # AI Software Adoption Report 2026
