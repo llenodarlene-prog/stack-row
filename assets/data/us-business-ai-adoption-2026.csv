@@ -1,0 +1,25 @@
+measure,group,share_current_pct,share_expected_6mo_pct,weighting,reference_period,source
+AI use in any business function,All U.S. employer firms,18,22,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Abstract
+AI use in any business function,All U.S. employer firms,32,,employment,Nov 2025 to Jan 2026,Census CES-WP-26-25R Abstract
+AI use in any business function,1 to 4 employees,18,21,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.3
+AI use in any business function,100 to 249 employees,25,34,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.3
+AI use in any business function,250 or more employees,31,40,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.3
+AI use in any business function,Information (NAICS 51),38,43,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.2
+AI use in any business function,"Professional, Scientific, and Technical Services (NAICS 54)",34,37,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.2
+AI use in any business function,Educational Services (NAICS 61),31,35,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.2
+AI use in any business function,Finance and Insurance (NAICS 52),30,34,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.2
+AI use in any business function,Real Estate (NAICS 53),24,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 3.2
+Function using AI (share of AI-using firms),Sales and marketing,52,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 4.2
+Function using AI (share of AI-using firms),Strategy and business development,45,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 4.2
+Function using AI (share of AI-using firms),Information technology,41,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 4.2
+Function using AI (share of AI-using firms),Research and development,40,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 4.2
+Barrier (share of firms not planning AI use),AI not applicable to the business,65,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 6
+Barrier (share of firms not planning AI use),Lack of knowledge of AI capabilities,22,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 6
+Barrier (share of firms not planning AI use),Privacy or security concerns,20,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 6
+AI-driven employment change (share of AI-using firms),Increased,2.3,,firm,Last six months to Jan 2026,Census CES-WP-26-25R Table 4
+AI-driven employment change (share of AI-using firms),Decreased,2.0,,firm,Last six months to Jan 2026,Census CES-WP-26-25R Table 4
+AI-driven employment change (share of AI-using firms),No change,95.7,,firm,Last six months to Jan 2026,Census CES-WP-26-25R Table 4
+Organizational adjustment (share of AI-using firms),No adjustments reported,64,,firm,Nov 2025 to Jan 2026,Census CES-WP-26-25R Section 6
+AI use in any business function,All U.S. employer firms,19.8,,firm,Two weeks ending May 3 2026,Census story AI Use at U.S. Businesses (May 26 2026)
+AI use in any business function,Information (NAICS 51),39.7,,firm,Two weeks ending May 3 2026,Census story AI Use at U.S. Businesses (May 26 2026)
+AI use in any business function,Finance and Insurance (NAICS 52),33.9,,firm,Two weeks ending May 3 2026,Census story AI Use at U.S. Businesses (May 26 2026)
