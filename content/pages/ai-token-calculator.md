@@ -1,6 +1,6 @@
 ---
 title: AI Token Counter and Cost Calculator
-seo_title: AI Token Counter and LLM Cost Calculator | Stack Row
+seo_title: "AI Token Calculator: Count Tokens and LLM Costs | Stack Row"
 description: Estimate tokens from pasted text or a file and compare API costs across Claude, GPT and Gemini models per request and per month, with a dated price table.
 slug: /tools/ai-token-calculator/
 type: page
