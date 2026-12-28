@@ -1,6 +1,6 @@
 ---
 title: Business Valuation Calculator
-seo_title: Business Valuation Calculator With Multiples and DCF | Stack Row
+seo_title: "Business Valuation Calculator: Value a Company With Multiples and DCF | Stack Row"
 description: Estimate a business value range using revenue multiples, SDE or EBITDA multiples, or a discounted cash flow model, with every assumption shown.
 slug: /tools/business-valuation-calculator/
 type: page
