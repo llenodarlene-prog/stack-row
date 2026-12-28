@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T07",
   "slug": "/business-technology/healthcare-it-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,68 +23,72 @@
   "sources": [
     {
       "url": "https://fhir.hl7.org/fhir/http.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://fhir.hl7.org/fhir/overview.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://healthit.gov/regulations/hti-rules/hti-5-final-rule",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://healthit.gov/resources/hti-5-final-rule-removals-or-revisions-of-certification-criteria/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://healthit.gov/resources/information-blocking-exceptions/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://healthit.gov/wp-content/uploads/2025/09/Data-Brief-80-Hospital-Trends-in-the-Use-Evaluation-and-Governance-of-Predictive-AI-2023-2024_508.pdf#page=2",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/improving-prior-authorization-processes",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/clinical-decision-support-software-frequently-asked-questions-faqs",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.healthit.gov/wp-content/uploads/2025/06/SAFER-Guide-2.-Contingency-Planning-Final.pdf",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "ASTP Data Brief 80 verified (71% in 2024 vs 66% in 2023 EHR-integrated predictive AI).",
+    "CMS-0057-F January 1, 2027 API requirements, HTI-5 final rule and January 1, 2027 removals, SAFER contingency guide verified.",
+    "Rewrote templated prior-authorization example; added pillar link."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }
