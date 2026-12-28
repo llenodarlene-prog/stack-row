@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T15",
   "slug": "/business-technology/logistics-technology-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,53 +23,56 @@
   "sources": [
     {
       "url": "https://rosap.ntl.bts.gov/view/dot/88515/dot_88515_DS1.pdf#page=39",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://support.gs1.org/support/solutions/articles/43000755325-what-is-electronic-product-code-information-services-epcis-",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.bts.gov/faf/faf5",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.bts.gov/flow",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.fmcsa.dot.gov/hours-service/elds/electronic-logging-device-eld-exemptions-and-waivers",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.fmcsa.dot.gov/hours-service/elds/electronic-logging-devices",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.fmcsa.dot.gov/hours-service/elds/general-information-about-eld-rule",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "BTS TSAR 2025 freight figures (20.0B tons, $25.0T, 2024) verified.",
+    "Rewrote templated worked example; added pillar link where applicable; expanded FAQs from owner's final QA package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }

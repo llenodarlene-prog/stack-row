@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T21",
   "slug": "/business-technology/telecom-technology-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,53 +23,56 @@
   "sources": [
     {
       "url": "https://camaraproject.org/api-overview/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://camaraproject.org/scope/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://docs.fcc.gov/public/attachments/DA-21-355A1_Rcd.pdf#page=37",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://docs.fcc.gov/public/attachments/FCC-24-86A1.pdf",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.gsma.com/newsroom/wp-content/uploads/NG.116-v3.0.pdf#page=9",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/02/The-Mobile-Economy-2026.pdf#page=7",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.gsma.com/solutions-and-impact/technologies/internet-of-things/wp-content/uploads/2023/06/GSMA-Private-5G-Industrial-Networks-Report-June-2023#page=17",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "GSMA Mobile Economy 2026 figures (57%, 79 operators, 77%) removed: source returned 403.",
+    "Rewrote templated worked example; added pillar link where applicable; expanded FAQs from owner's final QA package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }
