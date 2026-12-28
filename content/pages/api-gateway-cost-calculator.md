@@ -76,6 +76,14 @@ WebSocket APIs charge for messages and for connection minutes. Messages are mete
 
 It can. Choose Apply under Free tier to subtract the monthly free allowance that new AWS accounts receive for 12 months.
 
+### Why Is My HTTP API Request Counted Twice?
+
+AWS meters HTTP API requests in 512 KB steps. A 600 KB request is billed as two requests, so large payloads raise the bill even when call volume stays the same.
+
+### How Much Does an API Gateway Cache Cost?
+
+REST API caches are billed by the hour from $0.02 for 0.5 GB up to $3.80 for 237 GB. The cache charges every hour it exists, so a 6.1 GB cache costs about $146 a month regardless of traffic.
+
 ## Resources
 
 - [Amazon API Gateway pricing](https://aws.amazon.com/api-gateway/pricing/)

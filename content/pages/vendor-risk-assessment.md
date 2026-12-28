@@ -82,6 +82,14 @@ It is strong evidence, but check its scope, date and exceptions, and still revie
 
 Ask the vendor to fix or explain each gap, add contract terms that cover the risk, limit the data or access you share, or choose another vendor.
 
+### How Is Inherent Risk Scored?
+
+Data handled scores 0 to 3, system access 0 to 3 and business criticality 0 to 2. A total of 6 or more is high, 3 to 5 is medium, and below 3 is low.
+
+### Can One Weak Domain Change the Result?
+
+Yes. A score of 0 in data protection, identity or incident response raises a medium- or high-risk vendor to high priority, whatever its average control score.
+
 ## Resources
 
 - [NIST SP 800-161 Rev. 1: Cybersecurity supply chain risk management practices](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final)

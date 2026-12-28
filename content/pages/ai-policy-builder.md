@@ -79,6 +79,14 @@ At least once a year. AI tools and laws change quickly, so many teams review eve
 
 Yes, through vendor approval and account security. The policy bans connecting AI tools to company systems, email or files without approval.
 
+### When Is the Next Review Date?
+
+The builder adds your review cycle, 6 or 12 months, to the effective date. A policy effective January 4, 2027 on a 12-month cycle is due for review on January 4, 2028. Review it sooner when you add a tool or a law changes.
+
+### Is the AI Policy Template Legal Advice?
+
+No. It is a starting template. Have your legal and security teams review it, and check the AI, privacy and employment rules where you operate before adopting it.
+
 ## Resources
 
 - [U.S. Copyright Office: Copyright and Artificial Intelligence](https://www.copyright.gov/ai/)

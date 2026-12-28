@@ -1,7 +1,7 @@
 ---
 title: CI/CD Cost Calculator
-seo_title: CI/CD Cost Calculator for GitHub Actions, GitLab, CircleCI and Depot | Stack Row
-description: Compare monthly CI/CD costs for the same build workload on GitHub Actions, GitLab CI/CD, CircleCI and Depot CI, with runner sizes, allowances and dated list prices.
+seo_title: CI/CD Cost Calculator: GitHub Actions vs GitLab, CircleCI, Depot
+description: Compare monthly CI/CD costs for one build workload on GitHub Actions, GitLab CI/CD, CircleCI and Depot CI, with runner sizes, allowances and dated prices.
 slug: /tools/cicd-cost-calculator/
 type: page
 template: calculator
@@ -54,7 +54,7 @@ Move the same work to 4 vCPU runners and GitLab doubles the compute minutes used
 
 Runner size and operating system matter most. A GitHub macOS minute costs about ten times a Linux 2-core minute, and a GitLab macOS minute uses six compute minutes. Concurrency limits decide how long jobs queue: GitHub Team runs up to 60 standard jobs at once but only 5 macOS jobs, and CircleCI Performance runs up to 80. Seats can outweigh minutes on per-user plans.
 
-Teams comparing the services themselves can read Stack Row's guide to [CI/CD tools](/developer-data/ci-cd-tools/). The [cloud cost planner](/tools/cloud-cost-calculator/) covers the hosting bill once builds ship.
+Teams comparing the services themselves can read Stack Row's guide to [CI/CD tools](/developer-data/ci-cd-tools/). The [cloud cost planner](/tools/cloud-computing-cost-calculator/) covers the hosting bill once builds ship.
 
 ## Methodology and Limitations
 
@@ -81,6 +81,22 @@ Each resource class uses a fixed number of credits per minute. Performance inclu
 ### Why Do Prices Change?
 
 Vendors revise rates and allowances. Every rate here shows its check date, and Stack Row reviews pricing monthly.
+
+### How Do I Find My Monthly Build Minutes?
+
+Use last month's billable minutes from your CI provider's usage or billing page. On GitHub, enter minutes after each job is rounded up to the next whole minute, because that is how GitHub bills.
+
+### Does a Bigger Runner Cost More?
+
+Per minute, yes. Moving from 2 to 4 vCPU doubles the GitHub Linux rate, GitLab's cost factor and Depot's vCPU-seconds. A bigger runner only lowers the bill when it cuts job time by more than the price rises.
+
+### Are Self-Hosted Runners Included?
+
+No. The calculator covers hosted runners only. Self-hosted runners move the cost to your own servers or cloud account, which the [cloud computing cost calculator](/tools/cloud-computing-cost-calculator/) can estimate.
+
+### Why Do Apple Runners Cost More?
+
+macOS runners use dedicated Apple hardware. In this calculator's pricing table, a GitHub macOS minute costs $0.062 against $0.006 for Linux 2-core, and a GitLab macOS M1 minute uses six compute minutes.
 
 ## Resources
 
