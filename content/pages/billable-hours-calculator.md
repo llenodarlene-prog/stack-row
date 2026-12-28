@@ -75,6 +75,14 @@ Add your target income and business expenses, divide by one minus your tax rate,
 
 Usually not directly. Build admin into your rate by using a realistic utilization figure, so the hours you do bill cover the time you cannot.
 
+### What Is Utilization Rate?
+
+Utilization rate is the share of working hours spent on billable client work. If you work 40 hours and bill 28 of them, your utilization is 70%.
+
+### Why Does a Lower Utilization Rate Raise My Rate?
+
+The same revenue has to come from fewer billable hours. In the worked example, dropping from 70% to 60% utilization lifts the minimum rate from about $111 to about $129 an hour.
+
 ## Resources
 
 - [IRS: Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)

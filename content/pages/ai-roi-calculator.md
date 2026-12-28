@@ -75,6 +75,14 @@ Costs, low adoption, rework and review time can outweigh the time saved. Some st
 
 It is the smallest time saving at which the value of hours saved covers running costs and review time. Below it, the tool loses money each year.
 
+### What Are Rework and Review Hours?
+
+Rework is the share of saved time lost to fixing AI output. Review hours cover checking output and running the program. The calculator subtracts both from gross time saved before valuing the result.
+
+### Are Saved Hours the Same as Cash Savings?
+
+No. Saved hours are capacity. They become cash only when the time moves to revenue work or replaces paid hours, such as overtime or contractor spend.
+
 ## Resources
 
 - [Google Cloud: How to measure the business value of generative AI](https://cloud.google.com/transform/how-to-measure-the-business-value-of-generative-ai)

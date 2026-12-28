@@ -77,6 +77,14 @@ A loaded labor rate is the total employment cost divided by paid hours. It inclu
 
 No. State income tax is withheld from the employee's pay, so it is not an employer cost. State unemployment tax is an employer cost, and you can enter your rate.
 
+### What Is the Social Security Wage Base for 2026?
+
+The 2026 wage base is $184,500. Employers pay 6.2% Social Security tax on wages up to that amount and nothing on wages above it. Medicare has no wage cap.
+
+### How Do I Turn Total Employee Cost Into an Hourly Cost?
+
+Divide the total yearly cost by paid hours. In the worked example, about $106,534 over 2,080 hours gives a loaded cost of about $51.22 an hour.
+
 ## Resources
 
 - [SSA: Contribution and benefit base](https://www.ssa.gov/oact/cola/cbb.html)
