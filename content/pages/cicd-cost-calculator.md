@@ -13,7 +13,7 @@ card: Price one month of build minutes on four hosted CI services and see which 
 reviewed: 2026-12-26
 image: cicd-cost-calculator-laptop
 primary_keyword: ci/cd cost calculator
-draft: true
+complete: true
 ---
 
 # CI/CD Cost Calculator
