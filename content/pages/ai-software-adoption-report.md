@@ -6,6 +6,7 @@ slug: /ai/ai-software-adoption-report/
 type: page
 primary_keyword: ai adoption by company size
 reviewed: 2026-12-26
+image: ai-adoption-report-review
 datasets: ["/assets/data/us-business-ai-adoption-2026.csv"]
 complete: true
 ---
