@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T05",
   "slug": "/saas/saas-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,48 +23,52 @@
   "sources": [
     {
       "url": "https://data.finops.org/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://framework.finops.org/framework/capabilities/licensing-saas/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://stackrow.org/saas/saas-statistics-revenue-adoption/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.finops.org/framework/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.stackrow.org/saas/saas-management-platforms/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://zylo.com/2026-saas-management-index",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "Zylo $100B+ figure corrected to AI, SaaS and cloud spend (not SaaS alone); 40M+ licenses and 108% AI-native rise verified.",
+    "FinOps 90% SaaS figure and Licensing & SaaS capability verified.",
+    "Rewrote templated renewal example; removed repeated boilerplate."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }
