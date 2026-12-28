@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "content_id": "T22",
+  "slug": "/business-technology/agriculture-technology-trends/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-28",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-28",
+      "keyword": "agriculture technology trends",
+      "search_volume": 10,
+      "seo_difficulty": 13,
+      "cpc_usd": 0.0,
+      "source": "Ubersuggest keyword data in the owner research package (StackRow January 2027, 2026-12-28)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner research package (StackRow January 2027 Editorial Fact-Check Revision, 2026-12-28), five competitor URLs per topic in its dossier.",
+  "sources": [
+    {
+      "url": "https://ers.usda.gov/data-products/charts-of-note/110550",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nass.usda.gov/Publications/Methodology_and_Data_Quality/Computer_Usage/08_2025/fcuoqm25.pdf#page=1",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/fmpc0825.pdf#page=5",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/8023_Agronomy%20Technical%20Note%201.pdf",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/8023_Agronomy%20Technical%20Note%201.pdf#page=5",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "qa": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "corrections": [],
+  "approval_note": "Owner gives final approval before publication."
+}

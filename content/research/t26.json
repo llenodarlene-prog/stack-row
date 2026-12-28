@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "content_id": "T26",
+  "slug": "/business-technology/accounting-technology-trends/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-28",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-28",
+      "keyword": "accounting technology trends",
+      "search_volume": 30,
+      "seo_difficulty": 39,
+      "cpc_usd": 0.0,
+      "source": "Ubersuggest keyword data in the owner research package (StackRow January 2027, 2026-12-28)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner research package (StackRow January 2027 Editorial Fact-Check Revision, 2026-12-28), five competitor URLs per topic in its dossier.",
+  "sources": [
+    {
+      "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/staff-guidance---insights-for-auditors-auditing-considerations-regarding-companies-use-of-super-intelligence-in-financial-reporting-dec-2026.pdf#page=3",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://docs.oracle.com/en/cloud/saas/account-reconcile-cloud/adarc/admin_trans_match_transaction_status_about.html",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-staff-update-on-2025-inspections-of-public-company-audits-shows-continued-audit-quality-improvement",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/as1105",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://pcaobus.org/oversight/standards/implementation-resources-PCAOB-standards-rules/amendments-related-to-aspects-of-designing-and-performing-audit-procedures-that-involve-technology-assisted-analysis-of-information-in-electronic-form",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.gao.gov/assets/gao-25-107705.pdf#page=232",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-should-i-record-my-business-transactions",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "qa": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "corrections": [],
+  "approval_note": "Owner gives final approval before publication."
+}
