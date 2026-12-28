@@ -5864,5 +5864,96 @@
     "tool": "Supercut",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/servicenow-now-assist-incident-summary-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "ServiceNow incident record with a Now Assist summary of the issue, actions taken, and next steps",
+    "tool": "ServiceNow Now Assist",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/informatica-product-360-view-2026-12.webp",
+    "width": 1600,
+    "height": 935,
+    "alt": "Informatica Product 360 catalog list with a relationship map of workflows, references, and components",
+    "tool": "Informatica",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/servicedesk-plus-requests-board-2026-12.webp",
+    "width": 1600,
+    "height": 1000,
+    "alt": "ServiceDesk Plus requests board grouped by status into Closed, On Hold, Resolved, and Open columns",
+    "tool": "ManageEngine ServiceDesk Plus",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/google-password-manager-view-2026-12.webp",
+    "width": 1200,
+    "height": 746,
+    "alt": "Google Password Manager in Chrome listing saved passwords with Checkup and Settings in the sidebar",
+    "tool": "Google Password Manager",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/continue-vs-code-panel-2026-12.webp",
+    "width": 800,
+    "height": 544,
+    "alt": "Continue assistant panel open in VS Code beside a Python file, with a local Gemma 3 model selected",
+    "tool": "Continue",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/looker-studio-report-2026-12.webp",
+    "width": 1201,
+    "height": 896,
+    "alt": "Looker Studio report with impressions and click trends, country and device charts, and page and query tables",
+    "tool": "Looker",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/azure-container-apps-architecture-2026-12.webp",
+    "width": 1044,
+    "height": 675,
+    "alt": "Azure Container Apps environment inside a virtual network, linked to Cosmos DB, Key Vault, and Container Registry",
+    "tool": "Azure Container Apps",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/images/ai-adoption-report-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two colleagues reviewing printed charts beside a laptop at an office desk"
+  },
+  {
+    "path": "/assets/images/ai-adoption-report-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two colleagues reviewing printed charts beside a laptop at an office desk"
+  },
+  {
+    "path": "/assets/images/cicd-cost-calculator-laptop-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Laptop showing a CI/CD cost calculator with build inputs and an estimated monthly cost"
+  },
+  {
+    "path": "/assets/images/cicd-cost-calculator-laptop-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Laptop showing a CI/CD cost calculator with build inputs and an estimated monthly cost"
   }
 ]
