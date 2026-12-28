@@ -1,6 +1,6 @@
 ---
 title: RAID Calculator
-seo_title: RAID Calculator for Usable Capacity and Fault Tolerance | Stack Row
+seo_title: "RAID Calculator: Disk Space, Speed and Fault Tolerance | Stack Row"
 description: Calculate usable capacity, storage efficiency, fault tolerance, and theoretical performance for RAID 0, 1, 5, 6, 10, 50, 60, and JBOD arrays.
 slug: /tools/raid-calculator/
 type: page
@@ -86,6 +86,14 @@ RAID 5 gives the capacity of all disks except one. Four 4 TB disks provide 12 TB
 ### What Is the Difference Between RAID 5 and RAID 6?
 
 RAID 6 stores two sets of parity, so it survives two disk failures and needs at least four disks. RAID 5 survives one failure and needs at least three.
+
+### How Many Disks Do I Need for RAID 5 or RAID 6?
+
+RAID 5 needs at least three disks and RAID 6 at least four. Usable space is one disk less than the total for RAID 5 and two disks less for RAID 6, measured by the smallest drive.
+
+### Does the Calculator Estimate RAID Speed?
+
+Yes, as a theoretical comparison. It scales read speed by the disks that hold data and applies the write penalty: four operations per random write for RAID 5, six for RAID 6, and two for mirrors. Real speed depends on the controller, cache, drives, and workload.
 
 ### Is RAID 10 Better Than RAID 5?
 
