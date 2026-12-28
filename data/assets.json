@@ -5955,5 +5955,145 @@
     "height": 450,
     "role": "page image, small",
     "alt": "Laptop showing a CI/CD cost calculator with build inputs and an estimated monthly cost"
+  },
+  {
+    "path": "/assets/images/data-lineage-team-pipeline-screen-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Engineer pointing at a data pipeline map on a wall screen while teammates follow along"
+  },
+  {
+    "path": "/assets/images/data-lineage-team-pipeline-screen-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Engineer pointing at a data pipeline map on a wall screen while teammates follow along"
+  },
+  {
+    "path": "/assets/images/data-quality-failed-rows-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Analyst reviewing a data table with failed rows flagged red beside a charts dashboard"
+  },
+  {
+    "path": "/assets/images/data-quality-failed-rows-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Analyst reviewing a data table with failed rows flagged red beside a charts dashboard"
+  },
+  {
+    "path": "/assets/images/etl-elt-pipeline-cards-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two people arranging source, transform, warehouse and report cards into a pipeline on a desk"
+  },
+  {
+    "path": "/assets/images/etl-elt-pipeline-cards-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two people arranging source, transform, warehouse and report cards into a pipeline on a desk"
+  },
+  {
+    "path": "/assets/images/data-catalog-dataset-cards-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two colleagues browsing a grid of dataset cards in a data catalog on a monitor"
+  },
+  {
+    "path": "/assets/images/data-catalog-dataset-cards-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two colleagues browsing a grid of dataset cards in a data catalog on a monitor"
+  },
+  {
+    "path": "/assets/images/devops-pipeline-stages-review-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Engineer pointing at a code to deploy pipeline with each stage checked on a wide monitor"
+  },
+  {
+    "path": "/assets/images/devops-pipeline-stages-review-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Engineer pointing at a code to deploy pipeline with each stage checked on a wide monitor"
+  },
+  {
+    "path": "/assets/images/ci-cd-devops-loop-diagram-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two colleagues discussing a CI/CD loop drawn inside a wider DevOps loop on a glass wall"
+  },
+  {
+    "path": "/assets/images/ci-cd-devops-loop-diagram-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two colleagues discussing a CI/CD loop drawn inside a wider DevOps loop on a glass wall"
+  },
+  {
+    "path": "/assets/images/log-management-error-wall-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Engineer watching a wall of log streams with one error line highlighted in red"
+  },
+  {
+    "path": "/assets/images/log-management-error-wall-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Engineer watching a wall of log streams with one error line highlighted in red"
+  },
+  {
+    "path": "/assets/images/database-monitoring-latency-spike-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Engineer studying database charts with a red latency spike beside a server rack"
+  },
+  {
+    "path": "/assets/images/database-monitoring-latency-spike-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Engineer studying database charts with a red latency spike beside a server rack"
+  },
+  {
+    "path": "/assets/images/data-catalog-dictionary-binder-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Lineage map on a laptop beside a binder of field definitions being annotated"
+  },
+  {
+    "path": "/assets/images/data-catalog-dictionary-binder-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Lineage map on a laptop beside a binder of field definitions being annotated"
+  },
+  {
+    "path": "/assets/images/data-quality-observability-dashboard-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two colleagues reviewing failed data checks beside a pipeline health dashboard"
+  },
+  {
+    "path": "/assets/images/data-quality-observability-dashboard-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two colleagues reviewing failed data checks beside a pipeline health dashboard"
   }
 ]
