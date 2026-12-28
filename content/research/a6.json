@@ -93,7 +93,8 @@
     {
       "date_utc": "2026-10-12",
       "change": "Removed intro lines under the key-points and FAQ headings, replaced the template meta description, and added a third contextual primary-source link."
-    }
+    },
+    "2026-12-28: Datadog page now shows the November 2026 update; replaced 2025 figures (59%/55% keys older than one year, no longer published) with 2026 figures (43%/41%/66% keys created in past year; 37% console, down from 41% in 2025 and 45% in 2024). Three-year trend stated without percentages (only in chart alt text)."
   ],
   "fact_check_findings": [
     {

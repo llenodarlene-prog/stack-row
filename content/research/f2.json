@@ -102,7 +102,8 @@
     {
       "date_utc": "2026-11-07",
       "change": "Linked existing D7 business intelligence software post to separate the two pieces."
-    }
+    },
+    "2026-12-28: Power BI prices rechecked ($14 Pro, $24 PPU, paid yearly) and FAQ added on Power BI and free Power BI Desktop. Targets brief 'power bi' phrases."
   ],
   "approval_note": "Owner approved in chat on 2026-11-08, conditional on Claude final QA (links, kill list, em dashes, silo links, screenshots). Claude QA completed 2026-11-08."
 }
