@@ -77,6 +77,14 @@ Leaving a vendor often means exporting data, paying termination fees and rebuild
 
 Use one when costs are spread unevenly over several years and money has a clear cost of capital. For short comparisons, the plain total is usually enough.
 
+### Why Can a Higher Seat Price Cost Less Overall?
+
+Setup, admin time and exit costs can outweigh the license bill. In the worked example, Vendor B's seat price is almost 50% higher, yet it costs about $5,724 less over three years.
+
+### Does the Calculator Include Seat Growth and Price Increases?
+
+Yes. Enter yearly seat growth and each vendor's renewal increase. Both compound each year, which is why flat seat-price comparisons understate later years.
+
 ## Resources
 
 - [Investopedia: Total cost of ownership](https://www.investopedia.com/terms/t/totalcostofownership.asp)

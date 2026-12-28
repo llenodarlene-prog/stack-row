@@ -72,6 +72,14 @@ There is no single number. A good burn rate leaves enough runway to reach the ne
 
 A startup is default alive if, at current growth and spending, it reaches profitability before cash runs out. If not, it is default dead and needs to raise money or cut costs.
 
+### Should I Use Booked or Collected Revenue?
+
+Use collected revenue. Burn and runway measure cash, so invoices that have not been paid yet do not extend how long the money lasts.
+
+### How Does Revenue Growth Change Runway?
+
+Growing revenue shrinks net burn each month, so the cash lasts longer than the flat estimate. Open Growth assumptions to project burn month by month and see when, or whether, revenue overtakes spending.
+
 ## Resources
 
 - [Y Combinator: Default alive or default dead?](https://www.ycombinator.com/library/4i-default-alive-or-default-dead)

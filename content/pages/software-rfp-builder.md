@@ -80,6 +80,14 @@ Most teams send an RFP to three to six vendors after an initial shortlist. Fewer
 
 It is optional. Sharing a range can filter out options that do not fit, but some teams keep it private to avoid anchoring prices.
 
+### How Is the Weighted Score Calculated?
+
+Each 1 to 5 score is multiplied by its criterion's share of the total weight, then the results are added. A vendor scoring 4 on a criterion weighted 30% earns 1.2 points from it, and the maximum total is 5.
+
+### Is the RFP Template Legal Advice?
+
+No. It is a starting template. Edit the bracketed placeholders, remove questions that do not apply, and have your legal team review the contract and data protection terms.
+
 ## Resources
 
 - [FAR 15.305: Proposal evaluation](https://www.acquisition.gov/far/part-15#FAR_15_305)
