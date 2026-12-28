@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "content_id": "T19",
+  "slug": "/business-technology/automotive-technology-trends/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-28",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-28",
+      "keyword": "automotive technology trends",
+      "search_volume": 70,
+      "seo_difficulty": 30,
+      "cpc_usd": 0.0,
+      "source": "Ubersuggest keyword data in the owner research package (StackRow January 2027, 2026-12-28)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner research package (StackRow January 2027 Editorial Fact-Check Revision, 2026-12-28), five competitor URLs per topic in its dossier.",
+  "sources": [
+    {
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCONL-24V529-5423.pdf#page=1",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nhtsa.gov/research/vehicle-cybersecurity",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-06/ADAS-L2-SGO-Report-June-2022.pdf#page=3",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-03/2025-annual-recalls-report.pdf#page=5",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nhtsa.gov/speeches-and-presentations/Auto-ISAC-Cybersecurity-Summit-2026",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nhtsa.gov/technology-innovation/automated-vehicles-safety",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "qa": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "corrections": [],
+  "approval_note": "Owner gives final approval before publication."
+}

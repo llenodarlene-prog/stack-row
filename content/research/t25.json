@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "content_id": "T25",
+  "slug": "/business-technology/hr-technology-trends/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-28",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-28",
+      "keyword": "hr technology trends",
+      "search_volume": 50,
+      "seo_difficulty": 39,
+      "cpc_usd": 19.9,
+      "source": "Ubersuggest keyword data in the owner research package (StackRow January 2027, 2026-12-28)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner research package (StackRow January 2027 Editorial Fact-Check Revision, 2026-12-28), five competitor URLs per topic in its dossier.",
+  "sources": [
+    {
+      "url": "https://www.ada.gov/resources/ai-guidance/",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.bls.gov/emp/factsheets/ai-impacts.htm",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.bls.gov/ooh/Business-and-financial/Human-resources-specialists.htm",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.nyc.gov/site/dca/businesses/faq-automated-employment-decision-tools.page",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.onetcenter.org/dictionary/20.3/excel/skills.html",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "qa": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "corrections": [],
+  "approval_note": "Owner gives final approval before publication."
+}
