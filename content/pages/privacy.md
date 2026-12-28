@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-seo_title: Privacy Policy | Stack Row
+seo_title: "Privacy Policy: What Data Stack Row Collects and Why"
 description: Read how Stack Row handles personal information, including email inquiries, website data, service providers, retention, and privacy requests.
 slug: /privacy/
 type: page
