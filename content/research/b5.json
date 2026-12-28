@@ -92,7 +92,8 @@
     {
       "date_utc": "2026-10-12",
       "change": "Removed intro lines under the key-points and FAQ headings, replaced the template meta description, and added a third contextual primary-source link."
-    }
+    },
+    "2026-12-28: Added 'What HubSpot Enterprise Costs' section and FAQ from hubspot.com/pricing/marketing and /pricing/suite (Marketing Hub Enterprise $3,600/mo, 5 seats, $7,000 onboarding; Professional $800/mo, $3,000 onboarding; Customer Platform Enterprise $4,700/mo, 8 seats; seats from $75/mo). Targets brief keyword 'hubspot cost'."
   ],
   "fact_check_findings": [
     {
