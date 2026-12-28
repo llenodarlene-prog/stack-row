@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T12",
   "slug": "/business-technology/construction-technology-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,53 +23,56 @@
   "sources": [
     {
       "url": "https://www.census.gov/construction/c30/current/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.faa.gov/newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.faa.gov/uas/commercial_operators",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.gsa.gov/system/files/BIM_Guide_07_v_1.pdf",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.gsa.gov/system/files/BIM_Guide_07_v_1.pdf#page=33",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.gsa.gov/system/files/largedocs/BIM_Guide_Series_Facility_Management.pdf#page=78",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "Census October 2026 construction spending figures verified.",
+    "Rewrote templated coordination example; added pillar link; expanded FAQs from owner package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }

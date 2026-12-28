@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T09",
   "slug": "/business-technology/retail-technology-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,48 +23,51 @@
   "sources": [
     {
       "url": "https://docs.oracle.com/cd/F14158_13/books/ConSecSIA/inventory-and-order-management.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://ref.gs1.org/architecture/system-architecture/GS1-Architecture-a-i12-2024-10-18.pdf#page=29",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://support.google.com/google-ads/answer/12003020?hl=en",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://support.gs1.org/support/solutions/articles/43000734205-what-is-an-electronic-product-code-epc-",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.census.gov/retail/eCommerce.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.ftc.gov/legal-library/browse/rules/mail-internet-or-telephone-order-merchandise-rule",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "Census Q3 2026 e-commerce figures and FTC Mail Order Rule verified.",
+    "Rewrote templated fulfillment example; added pillar link; expanded FAQs from the owner's final QA package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }
