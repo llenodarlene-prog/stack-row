@@ -81,6 +81,14 @@ No. Margin divides profit by revenue, and profit cannot exceed revenue when cost
 
 Divide your cost by 0.6. A product that costs $60 needs a price of $100 to keep 40% of each sale as gross profit.
 
+### What Is Operating Margin?
+
+Operating margin is operating profit divided by revenue. Operating profit is gross profit minus operating expenses such as salaries, rent and marketing. In the worked example it is 24%.
+
+### How Is Margin Different From Markup?
+
+Margin divides profit by the selling price, while markup divides the same profit by cost. A product that costs $60 and sells for $100 has a 40% margin but a 66.67% markup.
+
 ## Resources
 
 - [Corporate Finance Institute: Profit margin](https://corporatefinanceinstitute.com/resources/accounting/profit-margin/)

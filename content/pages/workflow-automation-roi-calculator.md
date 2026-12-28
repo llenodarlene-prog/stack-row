@@ -74,6 +74,14 @@ Often not. The break-even volume shows the monthly volume needed for benefits to
 
 Not automatically. Hours saved are capacity until the time is redeployed or paid hours fall.
 
+### How Is Payback Calculated?
+
+Payback is the one-time implementation cost divided by steady monthly net benefit, plus half the ramp-up period, since benefits build gradually. In the worked example, payback takes about 3.8 months.
+
+### What Is Break-Even Volume?
+
+It is the monthly item volume at which the value of hours returned and errors avoided equals running costs. Below it, the automation costs more than it saves each year.
+
 ## Resources
 
 - [Zapier pricing and task limits](https://zapier.com/pricing)

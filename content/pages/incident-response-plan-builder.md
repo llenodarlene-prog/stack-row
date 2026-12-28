@@ -85,6 +85,14 @@ Name one incident lead with authority to make decisions, plus a deputy. In small
 
 Ransomware and account compromise can take down email, chat and file shares. A printed sheet keeps phone numbers available when systems are not.
 
+### How Are Incident Severity Levels Set?
+
+The plan uses four levels. Ransomware or a critical outage with exposed data or spreading activity is critical. A critical service down or 100 or more users affected is high, 10 to 99 users is medium, and a contained incident under 10 users is low.
+
+### Which Standard Is the Plan Based On?
+
+It follows NIST SP 800-61 Rev. 3, published in April 2025, which ties incident response to the NIST Cybersecurity Framework 2.0. Confirm breach notification deadlines with legal counsel, since they vary by location and sector.
+
 ## Resources
 
 - [NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
