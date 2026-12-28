@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T04",
   "slug": "/cloud-infrastructure/cloud-computing-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,63 +23,67 @@
   "sources": [
     {
       "url": "https://aws.amazon.com/ec2/pricing/on-demand/#Data_Transfer",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://data.finops.org/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost04-bp01.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://docs.nvidia.com/datacenter/dcgm/latest/learn/modules/profiling.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://focus.finops.org/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/data-controls",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://stackrow.org/cloud-infrastructure/cloud-computing-statistics/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.finops.org/assets/terminology/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     },
     {
       "url": "https://www.stackrow.org/cloud-infrastructure/cloud-cost-optimization-tools/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (key figures confirmed; see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "FinOps 2026 figures verified (1,192 respondents, $83bn+, 98% AI, 90% SaaS, 57% private cloud).",
+    "AWS COST04-BP01 confirmed as network and data transfer cost guidance.",
+    "Rewrote the templated workload example; descriptive anchors."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }
