@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "content_id": "T09",
+  "slug": "/business-technology/retail-technology-trends/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-28",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-28",
+      "keyword": "retail technology trends",
+      "search_volume": 40,
+      "seo_difficulty": 42,
+      "cpc_usd": 24.12,
+      "source": "Ubersuggest keyword data in the owner research package (StackRow January 2027, 2026-12-28)"
+    }
+  ],
+  "ranking_competitors": [],
+  "competitor_notes": "Owner research package (StackRow January 2027 Editorial Fact-Check Revision, 2026-12-28), five competitor URLs per topic in its dossier.",
+  "sources": [
+    {
+      "url": "https://docs.oracle.com/cd/F14158_13/books/ConSecSIA/inventory-and-order-management.html",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://ref.gs1.org/architecture/system-architecture/GS1-Architecture-a-i12-2024-10-18.pdf#page=29",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://support.gs1.org/support/solutions/articles/43000734205-what-is-an-electronic-product-code-epc-",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.census.gov/retail/eCommerce.html",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    },
+    {
+      "url": "https://www.ftc.gov/legal-library/browse/rules/mail-internet-or-telephone-order-merchandise-rule",
+      "checked_utc": null,
+      "method": "Cited in owner draft; Claude QA recheck pending."
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [],
+  "fact_check": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "qa": {
+    "status": "pending",
+    "by": null,
+    "date_utc": null
+  },
+  "corrections": [],
+  "approval_note": "Owner gives final approval before publication."
+}
