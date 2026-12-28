@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T17",
   "slug": "/business-technology/insurtech-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,38 +23,41 @@
   "sources": [
     {
       "url": "https://content.naic.org/about/understanding-naic-governance-accountability",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://content.naic.org/insurance-topics/accelerated-underwriting",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://content.naic.org/insurance-topics/artificial-intelligence",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://content.naic.org/sites/default/files/jir-45-3.pdf#page=8",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "NAIC JIR 45-3 AI-use counts verified.",
+    "Rewrote templated worked example; added pillar link where applicable; expanded FAQs from owner's final QA package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }

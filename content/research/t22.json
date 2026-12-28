@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T22",
   "slug": "/business-technology/agriculture-technology-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,43 +23,46 @@
   "sources": [
     {
       "url": "https://ers.usda.gov/data-products/charts-of-note/110550",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.nass.usda.gov/Publications/Methodology_and_Data_Quality/Computer_Usage/08_2025/fcuoqm25.pdf#page=1",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
-      "url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/fmpc0825.pdf#page=5",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "url": "https://esmis.nal.usda.gov/concern/publications/h128nd689",
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/8023_Agronomy%20Technical%20Note%201.pdf",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/8023_Agronomy%20Technical%20Note%201.pdf#page=5",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "USDA NASS 2025 farm computer usage figures verified; broken link replaced with ESMIS report page.",
+    "Rewrote templated worked example; added pillar link where applicable; expanded FAQs from owner's final QA package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }

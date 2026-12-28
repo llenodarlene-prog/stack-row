@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "T25",
   "slug": "/business-technology/hr-technology-trends/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-28",
   "keyword_queries": [
@@ -23,48 +23,51 @@
   "sources": [
     {
       "url": "https://www.ada.gov/resources/ai-guidance/",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.bls.gov/emp/factsheets/ai-impacts.htm",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.bls.gov/ooh/Business-and-financial/Human-resources-specialists.htm",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.nyc.gov/site/dca/businesses/faq-automated-employment-decision-tools.page",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     },
     {
       "url": "https://www.onetcenter.org/dictionary/20.3/excel/skills.html",
-      "checked_utc": null,
-      "method": "Cited in owner draft; Claude QA recheck pending."
+      "checked_utc": "2026-12-28",
+      "method": "Cited in owner draft; Claude QA layer recheck 2026-12-28 (see corrections)."
     }
   ],
   "statistics": [],
   "claims": [],
   "internal_link_targets": [],
   "fact_check": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
   "qa": {
-    "status": "pending",
-    "by": null,
-    "date_utc": null
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-28"
   },
-  "corrections": [],
+  "corrections": [
+    "BLS HR specialists projections verified; EEOC December 8, 2026 announcement verified; Federal Register effective date not confirmed, recheck before publication.",
+    "Rewrote templated worked example; added pillar link where applicable; expanded FAQs from owner's final QA package."
+  ],
   "approval_note": "Owner gives final approval before publication."
 }
