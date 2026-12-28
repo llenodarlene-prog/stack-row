@@ -1,6 +1,6 @@
 ---
 title: AI Software Adoption Report 2026
-seo_title: AI Software Adoption Report 2026 by Company Size, Industry and Function | Stack Row
+seo_title: "AI Software Adoption Report 2026: Use by Size and Industry | Stack Row"
 description: How many U.S. businesses use AI, by company size, industry and business function, with barriers and outcomes from Census Bureau survey data. Includes a downloadable dataset.
 slug: /ai/ai-software-adoption-report/
 type: page
