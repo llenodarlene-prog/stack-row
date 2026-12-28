@@ -5846,7 +5846,7 @@
     "tool": "Azure Data Factory",
     "source": "own-capture",
     "captured": "2026-12"
-    },
+  },
   {
     "path": "/assets/screenshots/supercut-viewer-page-2026-12.webp",
     "width": 1600,
@@ -6095,5 +6095,439 @@
     "height": 450,
     "role": "page image, small",
     "alt": "Two colleagues reviewing failed data checks beside a pipeline health dashboard"
+  },
+  {
+    "path": "/assets/images/business-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two business professionals reviewing technology plans at a laptop and printed documents"
+  },
+  {
+    "path": "/assets/images/business-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two business professionals reviewing technology plans at a laptop and printed documents"
+  },
+  {
+    "path": "/assets/images/artificial-intelligence-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Engineer at a laptop reviewing a machine learning evaluation graph on a monitor"
+  },
+  {
+    "path": "/assets/images/artificial-intelligence-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Engineer at a laptop reviewing a machine learning evaluation graph on a monitor"
+  },
+  {
+    "path": "/assets/images/cybersecurity-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Cybersecurity analyst monitoring computer displays in a security operations center"
+  },
+  {
+    "path": "/assets/images/cybersecurity-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Cybersecurity analyst monitoring computer displays in a security operations center"
+  },
+  {
+    "path": "/assets/images/cloud-computing-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Rows of physical server racks in a well-lit data center aisle"
+  },
+  {
+    "path": "/assets/images/cloud-computing-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Rows of physical server racks in a well-lit data center aisle"
+  },
+  {
+    "path": "/assets/images/saas-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Laptop displaying an illustrative software spending dashboard beside a notebook"
+  },
+  {
+    "path": "/assets/images/saas-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Laptop displaying an illustrative software spending dashboard beside a notebook"
+  },
+  {
+    "path": "/assets/images/manufacturing-it-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Manufacturing technician checking a tablet beside an enclosed robotic production line"
+  },
+  {
+    "path": "/assets/images/manufacturing-it-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Manufacturing technician checking a tablet beside an enclosed robotic production line"
+  },
+  {
+    "path": "/assets/images/healthcare-it-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Health care professional using a clinical workstation in a hospital corridor"
+  },
+  {
+    "path": "/assets/images/healthcare-it-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Health care professional using a clinical workstation in a hospital corridor"
+  },
+  {
+    "path": "/assets/images/fintech-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Customer using a contactless payment card at a payment terminal"
+  },
+  {
+    "path": "/assets/images/fintech-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Customer using a contactless payment card at a payment terminal"
+  },
+  {
+    "path": "/assets/images/retail-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Retail associate scanning an item on a store shelf with a handheld scanner"
+  },
+  {
+    "path": "/assets/images/retail-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Retail associate scanning an item on a store shelf with a handheld scanner"
+  },
+  {
+    "path": "/assets/images/edtech-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Instructor assisting adult learners working with laptops and a tablet"
+  },
+  {
+    "path": "/assets/images/edtech-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Instructor assisting adult learners working with laptops and a tablet"
+  },
+  {
+    "path": "/assets/images/legal-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Legal professional reviewing case documents beside a laptop in an office"
+  },
+  {
+    "path": "/assets/images/legal-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Legal professional reviewing case documents beside a laptop in an office"
+  },
+  {
+    "path": "/assets/images/construction-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Construction engineer reviewing a tablet and rolled plans at a steel-framed site"
+  },
+  {
+    "path": "/assets/images/construction-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Construction engineer reviewing a tablet and rolled plans at a steel-framed site"
+  },
+  {
+    "path": "/assets/images/restaurant-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Restaurant kitchen staff member checking a tablet beside a food preparation counter"
+  },
+  {
+    "path": "/assets/images/restaurant-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Restaurant kitchen staff member checking a tablet beside a food preparation counter"
+  },
+  {
+    "path": "/assets/images/hospitality-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Hotel receptionist using a tablet while assisting a guest at the front desk"
+  },
+  {
+    "path": "/assets/images/hospitality-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Hotel receptionist using a tablet while assisting a guest at the front desk"
+  },
+  {
+    "path": "/assets/images/logistics-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Logistics worker scanning palletized shipments at a truck loading dock"
+  },
+  {
+    "path": "/assets/images/logistics-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Logistics worker scanning palletized shipments at a truck loading dock"
+  },
+  {
+    "path": "/assets/images/supply-chain-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Warehouse inventory worker checking pallet information with a tablet"
+  },
+  {
+    "path": "/assets/images/supply-chain-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Warehouse inventory worker checking pallet information with a tablet"
+  },
+  {
+    "path": "/assets/images/insurtech-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Insurance specialist reviewing information on a laptop at an office desk"
+  },
+  {
+    "path": "/assets/images/insurtech-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Insurance specialist reviewing information on a laptop at an office desk"
+  },
+  {
+    "path": "/assets/images/real-estate-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Real estate professional holding a tablet outside a modern building"
+  },
+  {
+    "path": "/assets/images/real-estate-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Real estate professional holding a tablet outside a modern building"
+  },
+  {
+    "path": "/assets/images/automotive-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Automotive technician checking a diagnostic tablet beside an open vehicle hood"
+  },
+  {
+    "path": "/assets/images/automotive-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Automotive technician checking a diagnostic tablet beside an open vehicle hood"
+  },
+  {
+    "path": "/assets/images/energy-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Solar panels, wind turbines and electrical infrastructure in a sunny landscape"
+  },
+  {
+    "path": "/assets/images/energy-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Solar panels, wind turbines and electrical infrastructure in a sunny landscape"
+  },
+  {
+    "path": "/assets/images/telecom-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Telecommunications technician inspecting rooftop antenna equipment with a tablet"
+  },
+  {
+    "path": "/assets/images/telecom-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Telecommunications technician inspecting rooftop antenna equipment with a tablet"
+  },
+  {
+    "path": "/assets/images/agriculture-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Farmer checking a rugged tablet next to crop rows and a small soil sensor"
+  },
+  {
+    "path": "/assets/images/agriculture-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Farmer checking a rugged tablet next to crop rows and a small soil sensor"
+  },
+  {
+    "path": "/assets/images/government-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Civic service employee assisting a visitor at a computer workstation"
+  },
+  {
+    "path": "/assets/images/government-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Civic service employee assisting a visitor at a computer workstation"
+  },
+  {
+    "path": "/assets/images/ecommerce-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Online retail worker packing an order beside a laptop and label printer"
+  },
+  {
+    "path": "/assets/images/ecommerce-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Online retail worker packing an order beside a laptop and label printer"
+  },
+  {
+    "path": "/assets/images/hr-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Human resources professional participating in a virtual interview on a laptop"
+  },
+  {
+    "path": "/assets/images/hr-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Human resources professional participating in a virtual interview on a laptop"
+  },
+  {
+    "path": "/assets/images/accounting-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Accounting professional reviewing a spreadsheet on a desktop monitor"
+  },
+  {
+    "path": "/assets/images/accounting-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Accounting professional reviewing a spreadsheet on a desktop monitor"
+  },
+  {
+    "path": "/assets/images/marketing-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Marketing analyst examining illustrative campaign charts on a monitor"
+  },
+  {
+    "path": "/assets/images/marketing-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Marketing analyst examining illustrative campaign charts on a monitor"
+  },
+  {
+    "path": "/assets/images/sales-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two sales professionals discussing information on a laptop in a meeting room"
+  },
+  {
+    "path": "/assets/images/sales-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two sales professionals discussing information on a laptop in a meeting room"
+  },
+  {
+    "path": "/assets/images/customer-service-technology-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Customer support representative wearing a headset at a workstation"
+  },
+  {
+    "path": "/assets/images/customer-service-technology-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Customer support representative wearing a headset at a workstation"
+  },
+  {
+    "path": "/assets/images/data-engineering-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Data engineer inspecting connections at a server rack beside a workstation"
+  },
+  {
+    "path": "/assets/images/data-engineering-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Data engineer inspecting connections at a server rack beside a workstation"
+  },
+  {
+    "path": "/assets/images/devops-trends-2027-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two infrastructure engineers reviewing deployment information near server equipment"
+  },
+  {
+    "path": "/assets/images/devops-trends-2027-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two infrastructure engineers reviewing deployment information near server equipment"
   }
 ]
