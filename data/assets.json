@@ -6700,5 +6700,50 @@
     "tool": "Teamwork.com",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/gainsight-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Gainsight pricing page comparing Essentials and Enterprise customer success plans",
+    "tool": "Gainsight",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/churnzero-2026-12.webp",
+    "width": 1440,
+    "height": 800,
+    "alt": "ChurnZero home page headed Your AI platform and partner for customer growth",
+    "tool": "ChurnZero",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/vitally-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Vitally pricing page showing Tech-Touch, Hybrid-Touch and High-Touch plans",
+    "tool": "Vitally",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/planhat-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Planhat home page describing one customer agent across every commercial process",
+    "tool": "Planhat",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/hubspot-service-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "HubSpot Service Hub pricing page showing Free, Starter, Professional and Enterprise plans",
+    "tool": "HubSpot Service Hub",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]

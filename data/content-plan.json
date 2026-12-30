@@ -1869,5 +1869,16 @@
     "cluster": "Business Technology",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J07",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Customer Success Software for B2B SaaS Teams",
+    "primary_keyword": "customer success software",
+    "slug": "/saas/customer-success-software/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
