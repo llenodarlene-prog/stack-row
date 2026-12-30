@@ -6529,5 +6529,50 @@
     "height": 450,
     "role": "page image, small",
     "alt": "Two infrastructure engineers reviewing deployment information near server equipment"
+  },
+  {
+    "path": "/assets/screenshots/proxmox-ve-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Proxmox Virtual Environment product page with an overview of compute, network and storage features",
+    "tool": "Proxmox VE",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/hyper-v-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Microsoft Learn article headed \"Hyper-V virtualization in Windows Server and Windows\"",
+    "tool": "Microsoft Hyper-V",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/nutanix-ahv-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Nutanix AHV page headed \"Modern Virtualization, No Boundaries\" with a VM list from the console",
+    "tool": "Nutanix AHV",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/openshift-virtualization-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Red Hat OpenShift Virtualization product page with Try it, Buy it and Learn it buttons",
+    "tool": "Red Hat OpenShift Virtualization",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/xcp-ng-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "XCP-ng home page with a rocket illustration, Download button and community download counts",
+    "tool": "XCP-ng",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]
