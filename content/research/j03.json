@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "J03",
   "slug": "/cloud-infrastructure/vmware-alternatives/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-30",
   "keyword_queries": [
@@ -112,11 +112,15 @@
     "/cloud-infrastructure/cloud-computing-statistics/"
   ],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
   },
   "corrections": [],
-  "approval_note": "Draft. Blocked for scheduling until captioned screenshots of the five featured tools are registered. No hands-on testing claimed."
+  "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public product pages. No hands-on testing claimed."
 }
