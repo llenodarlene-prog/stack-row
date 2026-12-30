@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "J05",
   "slug": "/cybersecurity/edr-vs-xdr/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-30",
   "keyword_queries": [
@@ -79,11 +79,15 @@
     "/cybersecurity/cybersecurity-statistics/"
   ],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
   },
   "corrections": [],
-  "approval_note": "Draft awaiting owner approval. No hands-on testing claimed."
+  "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public pages. No hands-on testing claimed."
 }
