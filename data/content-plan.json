@@ -1847,5 +1847,16 @@
     "cluster": "AI",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J05",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "EDR vs. XDR: Coverage, Deployment and Cost",
+    "primary_keyword": "edr vs xdr",
+    "slug": "/cybersecurity/edr-vs-xdr/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]

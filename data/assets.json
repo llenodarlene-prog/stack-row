@@ -6619,5 +6619,23 @@
     "tool": "Microsoft Purview",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/defender-xdr-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Microsoft Learn article headed \"What is Microsoft Defender XDR?\" listing the Defender products it coordinates",
+    "tool": "Microsoft Defender XDR",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/crowdstrike-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "CrowdStrike pricing page showing Falcon Go, Pro and Enterprise annual per-device prices",
+    "tool": "CrowdStrike Falcon",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]
