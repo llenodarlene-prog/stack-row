@@ -6637,5 +6637,68 @@
     "tool": "CrowdStrike Falcon",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/asana-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Asana pricing page showing Personal, Starter, Advanced and Enterprise plans with annual prices",
+    "tool": "Asana",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/clickup-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "ClickUp pricing page showing Free Forever, Core, Business and Enterprise plans billed yearly",
+    "tool": "ClickUp",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/wrike-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Wrike pricing page showing Free, Team, Business, Pinnacle and Apex plans",
+    "tool": "Wrike",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/smartsheet-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Smartsheet pricing page showing Pro, Business, Enterprise and Advanced Work Management plans",
+    "tool": "Smartsheet",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/notion-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Notion pricing page showing Free, Plus, Business and Enterprise plans billed yearly",
+    "tool": "Notion",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/jira-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Jira pricing page showing Free, Standard, Premium and Enterprise plans",
+    "tool": "Jira",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/teamwork-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Teamwork.com pricing page showing Basics, Accelerate, Optimize and Enterprise plans billed yearly",
+    "tool": "Teamwork.com",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]

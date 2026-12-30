@@ -1858,5 +1858,16 @@
     "cluster": "Cybersecurity",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J06",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Asana Alternatives for Cross-Team Work Management",
+    "primary_keyword": "asana alternatives",
+    "slug": "/business-technology/asana-alternatives/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
