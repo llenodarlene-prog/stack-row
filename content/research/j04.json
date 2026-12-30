@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "content_id": "J04",
+  "slug": "/ai/ai-governance-tools/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "ai governance tools",
+      "search_volume": 1000,
+      "seo_difficulty": 35,
+      "cpc_usd": 79.92,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.splunk.com/en_us/blog/learn/ai-governance-platforms.html",
+      "position": 2,
+      "notes": "Dated Aug 20 2025 despite 2026 title; no vendors, no framework mapping, no pricing"
+    },
+    {
+      "url": "https://konghq.com/blog/enterprise/ai-governance-tools-and-platforms-guide",
+      "position": 3,
+      "notes": "Vendor guide; not read in full"
+    },
+    {
+      "url": "https://www.ibm.com/solutions/ai-governance",
+      "position": 5,
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.reco.ai/compare/ai-governance-tools",
+      "position": 6,
+      "notes": "Dec 16 2026; vendor lists itself first; no per-framework evidence section"
+    },
+    {
+      "url": "https://www.onetrust.com/solutions/ai-governance/",
+      "position": 8,
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "SERP 2026-11-15. Gap filled: requirement-to-capability matrix by NIST function and EU AI Act duty, dated EU timeline after the AI Omnibus, Purview scope limit, inventory worked example. ISO/IEC 42001 page blocked (403); only vendor-listed support is stated. ServiceNow page blocked; not included. Reco's third-party price claims not used.",
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "checked_utc": "2026-12-30",
+      "method": "PDF text extracted: January 2023; four functions quote"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "checked_utc": "2026-12-30",
+      "method": "PDF text extracted: July 2024"
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "checked_utc": "2026-12-30",
+      "method": "Commission page updated 2026-11-27; dates and AI Omnibus"
+    },
+    {
+      "url": "https://artificialintelligenceact.eu/implementation-timeline/",
+      "checked_utc": "2026-12-30",
+      "method": "FLI timeline updated 2026-08-31; Annex I 2028-08-02"
+    },
+    {
+      "url": "https://www.ibm.com/products/watsonx-governance",
+      "checked_utc": "2026-12-30",
+      "method": "Feature list"
+    },
+    {
+      "url": "https://www.onetrust.com/solutions/ai-governance/",
+      "checked_utc": "2026-12-30",
+      "method": "Feature list"
+    },
+    {
+      "url": "https://www.credo.ai/",
+      "checked_utc": "2026-12-30",
+      "method": "Feature and framework list"
+    },
+    {
+      "url": "https://holisticai.com/",
+      "checked_utc": "2026-12-30",
+      "method": "Identify/Protect/Enforce; 40+ tests"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview",
+      "checked_utc": "2026-12-30",
+      "method": "Updated 2026-12-08; scope"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Worked example inventory is illustrative; 2 of 6 high tier",
+      "source": "Illustrative",
+      "checked_utc": "2026-12-30"
+    }
+  ],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/rogue-ai-agent/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval. Screenshots are own captures of public pages. No hands-on testing claimed."
+}

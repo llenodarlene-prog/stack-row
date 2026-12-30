@@ -6574,5 +6574,50 @@
     "tool": "XCP-ng",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/watsonx-governance-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "IBM watsonx.governance product page with a dashboard of use cases, risk assessments and tasks",
+    "tool": "IBM watsonx.governance",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/onetrust-ai-governance-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "OneTrust AI Governance page headed \"Ship AI Faster With Risk Control Where AI Runs\" beside a project risk dashboard",
+    "tool": "OneTrust AI Governance",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/credo-ai-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Credo AI home page headed \"AI Governance, Built for the Agentic Era\" with a discover, assess and govern diagram",
+    "tool": "Credo AI",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/holistic-ai-2026-12.webp",
+    "width": 1440,
+    "height": 650,
+    "alt": "Holistic AI home page headed \"Govern AI across your enterprise\" with identify, protect and enforce layers",
+    "tool": "Holistic AI",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/purview-ai-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Microsoft Learn article on Microsoft Purview data security and compliance protections for generative AI apps",
+    "tool": "Microsoft Purview",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]
