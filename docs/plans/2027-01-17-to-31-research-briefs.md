@@ -1,6 +1,6 @@
 # January 17–31, 2027 research briefs (content-mapping SOP upgrade)
 
-Prepared December 30, 2026 under `docs/CONTENT-MAPPING-SOP.md`. For owner review before any further drafting. Supersedes the approval column of `2027-01-17-to-31-topic-map.md`; slots there remain the proposed schedule.
+Owner approved the 19 briefs and J02 on December 30, 2026. Prepared December 30, 2026 under `docs/CONTENT-MAPPING-SOP.md`. For owner review before any further drafting. Supersedes the approval column of `2027-01-17-to-31-topic-map.md`; slots there remain the proposed schedule.
 
 ## Method and limits
 
@@ -15,28 +15,28 @@ Prepared December 30, 2026 under `docs/CONTENT-MAPPING-SOP.md`. For owner review
 | Slot | ID | Topic | Score /85 | Queue | Status |
 |---|---|---|---|---|---|
 | Jan 17 02:00 | SR-14 | ERP vs CRM | 72 | 3 | Approved and scheduled (J01) |
-| Jan 17 14:00 | SR-11 | AWS vs Azure | 74 | 3 | Drafted (J02), awaiting approval |
-| Jan 18 02:00 | SR-17 | VMware alternatives | 70 | 3 | Brief ready |
-| Jan 18 14:00 | SR-07 | AI governance tools | 69 | 3 | Brief ready |
-| Jan 19 02:00 | SR-13 | EDR vs XDR | 71 | 3 | Brief ready |
+| Jan 17 14:00 | SR-11 | AWS vs Azure | 74 | 3 | Approved and scheduled (J02) |
+| Jan 18 02:00 | SR-17 | VMware alternatives | 70 | 3 | Brief approved 2026-12-30 |
+| Jan 18 14:00 | SR-07 | AI governance tools | 69 | 3 | Brief approved 2026-12-30 |
+| Jan 19 02:00 | SR-13 | EDR vs XDR | 71 | 3 | Brief approved 2026-12-30 |
 | Jan 19 14:00 | SR-B04 | HRIS for small business | 52 | 3 | HOLD: no SERP data, no HR cluster pillar |
-| Jan 20 02:00 | SR-19 | Asana alternatives | 62 | 3 | Brief ready; screenshots needed |
-| Jan 20 14:00 | SR-02 | Customer success software | 60 | 3 | Brief ready; screenshots needed |
-| Jan 21 02:00 | SR-15 | Monday.com alternatives | 58 | 3 | Brief ready; tool overlap with SR-19 capped |
-| Jan 21 14:00 | SR-01 | Subscription billing software | 63 | 3 | Brief ready; screenshots needed |
-| Jan 22 02:00 | SR-10 | Zendesk vs Freshdesk | 68 | 3 | Brief ready |
-| Jan 22 14:00 | SR-16 | Perplexity alternatives | 60 | 3 | Brief ready |
-| Jan 23 02:00 | SR-09 | Usage-based vs seat-based pricing | 64 | 2 | Brief ready |
-| Jan 23 14:00 | SR-05 | Cloud backup for small business | 61 | 3 | Brief ready; screenshots needed |
-| Jan 24 02:00 | SR-B03 | Terraform vs Pulumi | 63 | 3 | Brief ready |
-| Jan 24 14:00 | SR-18 | CrowdStrike alternatives | 64 | 3 | Brief ready |
-| Jan 25 02:00 | SR-03 | Product analytics tools | 57 | 3 | Brief ready; screenshots needed |
-| Jan 25 14:00 | SR-B05 | LLM evaluation tools | 59 | 3 | Brief ready |
-| Jan 26 02:00 | SR-08 | Feature flag tools | 58 | 3 | Brief ready |
-| Jan 26 14:00 | SR-12 | GitHub Actions vs GitLab CI | 60 | 3 | Brief ready; SERP not collected |
+| Jan 20 02:00 | SR-19 | Asana alternatives | 62 | 3 | Brief approved 2026-12-30; screenshots needed |
+| Jan 20 14:00 | SR-02 | Customer success software | 60 | 3 | Brief approved 2026-12-30; screenshots needed |
+| Jan 21 02:00 | SR-15 | Monday.com alternatives | 58 | 3 | Brief approved 2026-12-30; tool overlap with SR-19 capped |
+| Jan 21 14:00 | SR-01 | Subscription billing software | 63 | 3 | Brief approved 2026-12-30; screenshots needed |
+| Jan 22 02:00 | SR-10 | Zendesk vs Freshdesk | 68 | 3 | Brief approved 2026-12-30 |
+| Jan 22 14:00 | SR-16 | Perplexity alternatives | 60 | 3 | Brief approved 2026-12-30 |
+| Jan 23 02:00 | SR-09 | Usage-based vs seat-based pricing | 64 | 2 | Brief approved 2026-12-30 |
+| Jan 23 14:00 | SR-05 | Cloud backup for small business | 61 | 3 | Brief approved 2026-12-30; screenshots needed |
+| Jan 24 02:00 | SR-B03 | Terraform vs Pulumi | 63 | 3 | Brief approved 2026-12-30 |
+| Jan 24 14:00 | SR-18 | CrowdStrike alternatives | 64 | 3 | Brief approved 2026-12-30 |
+| Jan 25 02:00 | SR-03 | Product analytics tools | 57 | 3 | Brief approved 2026-12-30; screenshots needed |
+| Jan 25 14:00 | SR-B05 | LLM evaluation tools | 59 | 3 | Brief approved 2026-12-30 |
+| Jan 26 02:00 | SR-08 | Feature flag tools | 58 | 3 | Brief approved 2026-12-30 |
+| Jan 26 14:00 | SR-12 | GitHub Actions vs GitLab CI | 60 | 3 | Brief approved 2026-12-30; SERP not collected |
 | Jan 27 02:00 | SR-23 | Software RFP evaluation | 50 | 2 | HOLD: no SERP data; overlaps RFP builder tool |
-| Jan 27 14:00 | SR-B02 | Okta alternatives | 62 | 3 | Brief ready |
-| Jan 28 02:00 | SR-21 | Enterprise AI training on company data | 58 | 2 | Brief ready; SERP not collected |
+| Jan 27 14:00 | SR-B02 | Okta alternatives | 62 | 3 | Brief approved 2026-12-30 |
+| Jan 28 02:00 | SR-21 | Enterprise AI training on company data | 58 | 2 | Brief approved 2026-12-30; SERP not collected |
 
 Recommendation: approve the 19 "Brief ready" topics for drafting in slot order. Hold SR-B04 and SR-23, and fill their slots with the two strongest buffers below unless the owner prefers to leave them empty.
 
