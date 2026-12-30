@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "content_id": "J02",
+  "slug": "/cloud-infrastructure/aws-vs-azure/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "aws vs azure",
+      "search_volume": 2400,
+      "seo_difficulty": 23,
+      "cpc_usd": 15.54,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://learn.microsoft.com/en-us/answers/questions/2280200/which-one-is-better-azure-vs-aws-vs-gcp-and-why",
+      "position": 2,
+      "notes": "Q&A thread"
+    },
+    {
+      "url": "https://thinkadnet.com/resources/comparing-cloud-services-microsoft-azure-vs-amazon-web-services/",
+      "position": 4,
+      "notes": "MSP overview"
+    },
+    {
+      "url": "https://www.datacamp.com/blog/aws-vs-azure-certifications",
+      "position": 7,
+      "notes": "Certification intent"
+    },
+    {
+      "url": "https://www.analytix.com/blog/aws-vs-azure-key-differences",
+      "position": 8,
+      "notes": "Short differences list"
+    },
+    {
+      "url": "https://www.reddit.com/r/AZURE/comments/1p11pp5/azure_vs_aws/",
+      "position": 9,
+      "notes": "Forum"
+    }
+  ],
+  "competitor_notes": "Ubersuggest SERP collected 2026-11-10. Gap: service mapping table, account/subscription and zone-portability differences, dated discount ceilings with caveats, licensing effect and a commitment worked example. Per-instance prices were not readable from either vendor page, so no instance price is claimed.",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/",
+      "checked_utc": "2026-12-30",
+      "method": "Official guide, updated 2026-12-23"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/compute",
+      "checked_utc": "2026-12-30",
+      "method": "Official, updated 2026-12-21"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/storage",
+      "checked_utc": "2026-12-30",
+      "method": "Official, updated 2026-12-26"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/databases",
+      "checked_utc": "2026-12-30",
+      "method": "Official, updated 2026-12-21"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/regions-zones",
+      "checked_utc": "2026-12-30",
+      "method": "Official, updated 2026-10-22"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/global-infrastructure/",
+      "checked_utc": "2026-12-30",
+      "method": "127 AZs, 40 regions"
+    },
+    {
+      "url": "https://aws.amazon.com/savingsplans/compute-pricing/",
+      "checked_utc": "2026-12-30",
+      "method": "up to 66% / 72%"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/pricing/reserved-vm-instances/",
+      "checked_utc": "2026-12-30",
+      "method": "up to 72%, footnote 36-72%; savings plan up to 65%, 11-65%"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/pricing/hybrid-benefit/",
+      "checked_utc": "2026-12-30",
+      "method": "eligibility and scope"
+    },
+    {
+      "url": "https://aws.amazon.com/free/",
+      "checked_utc": "2026-12-30",
+      "method": "$100 + up to $100 credits, 6 months, 30+ always free"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/pricing/free-services/",
+      "checked_utc": "2026-12-30",
+      "method": "12 months free, 65+ always free, 30-day move rule"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
+      "checked_utc": "2026-12-30",
+      "method": "$200 credit for 30 days; standard egress charges apply"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Worked example: 7,000x0.7=4,900; +3,000=7,900; saving 2,100 = 21% of 10,000. Inputs illustrative and labelled.",
+      "source": "Calculation",
+      "checked_utc": "2026-12-30"
+    }
+  ],
+  "internal_link_targets": [
+    "/cloud-infrastructure/cloud-computing-service-providers/",
+    "/cloud-infrastructure/cloud-cost-optimization-tools/",
+    "/cloud-infrastructure/cloud-computing-statistics/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval. No hands-on testing claimed."
+}

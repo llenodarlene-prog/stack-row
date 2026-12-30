@@ -1814,5 +1814,16 @@
     "cluster": "Business Technology",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J02",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "AWS vs. Azure: Cost, Services and Workload Fit",
+    "primary_keyword": "aws vs azure",
+    "slug": "/cloud-infrastructure/aws-vs-azure/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
