@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "content_id": "J01",
+  "slug": "/business-technology/erp-vs-crm/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "erp vs crm",
+      "search_volume": 1900,
+      "seo_difficulty": 49,
+      "cpc_usd": 28.11,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.gestisoft.com/en/blog/what-is-the-difference-between-an-erp-and-a-crm",
+      "position": 3,
+      "notes": "Nov 5 2026; definitions and a five-row comparison table; one sentence on data flow; no cost example; Microsoft partner"
+    },
+    {
+      "url": "https://technologyadvice.com/blog/sales/erp-vs-crm-for-smb/",
+      "position": 4,
+      "notes": "Blocked automated fetch (403); not reviewed"
+    }
+  ],
+  "competitor_notes": "Ubersuggest SERP last collected 2026-11-10 shows an AI Overview, images, two organic results and PAA. Oracle, SAP and NetSuite pages refused automated fetch and are not cited. Gap filled: process ownership table, a real vendor sync mapping, a priced seat-mix example and integration questions.",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/welcome",
+      "checked_utc": "2026-12-30",
+      "method": "Official documentation, updated 2026-12-10; definition and process list"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dynamics365/sales/overview",
+      "checked_utc": "2026-12-30",
+      "method": "Official documentation, updated 2026-09-22; CRM scope"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-prepare-dynamics-365-for-sales-for-integration",
+      "checked_utc": "2026-12-30",
+      "method": "Official documentation, updated 2026-04-09; standard table mapping and sync directions"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/crm",
+      "checked_utc": "2026-12-30",
+      "method": "IBM explainer; CRM definition quote and process list"
+    },
+    {
+      "url": "https://www.salesforce.com/editions-pricing/sales-cloud/",
+      "checked_utc": "2026-12-30",
+      "method": "Vendor pricing page; Pro Suite $100 and Core $195 per user per month billed annually"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/dynamics-365/products/business-central/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Vendor pricing page; Essentials $80 per user per month paid yearly; regional caveat quoted"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Salesforce Pro Suite $100/user/month billed annually; Core $195",
+      "source": "https://www.salesforce.com/editions-pricing/sales-cloud/",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Business Central Essentials $80/user/month paid yearly",
+      "source": "https://www.microsoft.com/en-us/dynamics-365/products/business-central/pricing",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Worked example totals: 4x100=400/mo, 3x80=240/mo, 640/mo, 7,680/yr; +1 BC user = 960/yr; 4 sellers to Core = 4x95x12 = 4,560/yr",
+      "source": "Calculation from the two pricing pages",
+      "checked_utc": "2026-12-30"
+    }
+  ],
+  "internal_link_targets": [
+    "/business-technology/what-is-erp/",
+    "/business-technology/crm-software-small-companies/",
+    "/business-technology/b2b-tech-statistics/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "corrections": [],
+  "approval_note": "Owner approved scheduling on 2026-12-30. No hands-on testing claimed."
+}
