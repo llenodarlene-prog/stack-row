@@ -1825,5 +1825,16 @@
     "cluster": "Cloud & Infrastructure",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J03",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "VMware Alternatives for Virtualization and Private Cloud",
+    "primary_keyword": "vmware alternatives",
+    "slug": "/cloud-infrastructure/vmware-alternatives/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
