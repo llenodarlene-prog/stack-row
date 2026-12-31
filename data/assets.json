@@ -6745,5 +6745,59 @@
     "tool": "HubSpot Service Hub",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/monday-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "monday.com pricing page with the team size menu open showing seat options from 3 to 50",
+    "tool": "monday.com",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/trello-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Trello pricing page showing Free, Standard, Premium and Enterprise plans",
+    "tool": "Trello",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/zoho-projects-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 760,
+    "alt": "Zoho Projects pricing page showing Free, Premium, Enterprise and Ultimate plans billed yearly",
+    "tool": "Zoho Projects",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/airtable-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Airtable pricing page showing Free, Team, Business and Enterprise Scale plans",
+    "tool": "Airtable",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/basecamp-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Basecamp pricing page showing Free, Freelancer, Pro, Pro Plus and Pro Unlimited packages",
+    "tool": "Basecamp",
+    "source": "own-capture",
+    "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/openproject-pricing-2026-12.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "OpenProject pricing page with the number of users slider set to 25",
+    "tool": "OpenProject",
+    "source": "own-capture",
+    "captured": "2026-12"
   }
 ]

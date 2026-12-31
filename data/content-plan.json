@@ -1880,5 +1880,16 @@
     "cluster": "SaaS",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J08",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Monday.com Alternatives for Project Teams",
+    "primary_keyword": "monday.com alternatives",
+    "slug": "/business-technology/monday-alternatives/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
