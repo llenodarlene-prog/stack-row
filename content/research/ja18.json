@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "content_id": "JA18",
+  "slug": "/developer-data/feature-flag-tools/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-15",
+      "keyword": "best feature flag tools",
+      "search_volume": 90,
+      "seo_difficulty": 35,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.harness.io",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.flagsmith.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://openfeature.dev",
+      "notes": "Standard"
+    },
+    {
+      "url": "https://octopus.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://launchdarkly.com",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: pricing-unit table, LaunchDarkly example decoded, OpenFeature provider table, release strategies (absorbs SR-22). Harness pricing not on product page; Unleash licence and OpenFeature Unleash providers (truncated) not confirmed, so not detailed.",
+  "sources": [
+    {
+      "url": "https://launchdarkly.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free 5 SC/1K MAU; $10/SC, $8.33/1K MAU yearly; example 58.33"
+    },
+    {
+      "url": "https://www.getunleash.io/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "OSS free; $75/seat; 53M requests then $5/M"
+    },
+    {
+      "url": "https://www.flagsmith.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 50k; Start-Up 40/45; Scale-Up 250/300"
+    },
+    {
+      "url": "https://configcat.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free 5M; Pro 110; Smart 325"
+    },
+    {
+      "url": "https://openfeature.dev/",
+      "checked_utc": "2027-01-01",
+      "method": "CNCF incubating Apache 2"
+    },
+    {
+      "url": "https://openfeature.dev/ecosystem",
+      "checked_utc": "2027-01-01",
+      "method": "Providers"
+    },
+    {
+      "url": "https://www.harness.io/products/feature-flags",
+      "checked_utc": "2027-01-01",
+      "method": "Free plan listed"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "5x10+8.33=58.33; 99x8.33=824.67",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/ci-cd-vs-devops/",
+    "/developer-data/ci-cd-tools/",
+    "/developer-data/devops-tools-for-automation/"
+  ],
+  "screenshots_needed": [
+    "https://launchdarkly.com/pricing/",
+    "https://www.getunleash.io/pricing",
+    "https://www.flagsmith.com/pricing",
+    "https://configcat.com/pricing/",
+    "https://openfeature.dev/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval and screenshots. Documentation-based; no hands-on testing claimed."
+}

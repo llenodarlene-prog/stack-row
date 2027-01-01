@@ -1979,5 +1979,27 @@
     "cluster": "Developer & Data",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "JA17",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best LLM Evaluation Tools for Testing Accuracy and Reliability",
+    "primary_keyword": "llm evaluation tools",
+    "slug": "/ai/llm-evaluation-tools/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA18",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Feature Flag Tools for Safer Software Releases",
+    "primary_keyword": "best feature flag tools",
+    "slug": "/developer-data/feature-flag-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "content_id": "JA17",
+  "slug": "/ai/llm-evaluation-tools/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-11",
+      "keyword": "llm evaluation tools",
+      "search_volume": 110,
+      "seo_difficulty": 36,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://github.com/confident-ai/deepeval",
+      "notes": "Vendor OSS"
+    },
+    {
+      "url": "https://www.confident-ai.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.databricks.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.evidentlyai.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.datadoghq.com",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: metric-type and workflow table; documented CI regression example labelled not run. MLflow docs page empty; excluded. Ragas metric names not confirmed; only described generally. Confident AI and Promptfoo hosted pricing not read.",
+  "sources": [
+    {
+      "url": "https://github.com/confident-ai/deepeval",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0; install; test run; metrics"
+    },
+    {
+      "url": "https://docs.ragas.io/en/stable/",
+      "checked_utc": "2027-01-01",
+      "method": "LLM-driven metrics"
+    },
+    {
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0"
+    },
+    {
+      "url": "https://github.com/promptfoo/promptfoo",
+      "checked_utc": "2027-01-01",
+      "method": "MIT; part of OpenAI"
+    },
+    {
+      "url": "https://www.evidentlyai.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0; 100+ metrics"
+    },
+    {
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "checked_utc": "2027-01-01",
+      "method": "Evaluator types; CI"
+    },
+    {
+      "url": "https://www.langchain.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Developer free 5k traces; Plus $39"
+    },
+    {
+      "url": "https://www.braintrust.dev/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Starter free; Pro $249"
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/ai-governance-tools/",
+    "/ai/best-ai-agent-platform/"
+  ],
+  "screenshots_needed": [
+    "https://github.com/confident-ai/deepeval",
+    "https://docs.ragas.io/en/stable/",
+    "https://github.com/promptfoo/promptfoo",
+    "https://www.langchain.com/langsmith",
+    "https://www.braintrust.dev/pricing",
+    "https://www.evidentlyai.com/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval and screenshots. Documentation-based; no hands-on testing claimed."
+}
