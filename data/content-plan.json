@@ -1935,5 +1935,27 @@
     "cluster": "SaaS",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "JA13",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Cloud Backup Services for Small Businesses",
+    "primary_keyword": "cloud backup for small business",
+    "slug": "/cybersecurity/cloud-backup-small-business/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA14",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Terraform vs Pulumi: State, Licensing and Team Workflows",
+    "primary_keyword": "terraform vs pulumi",
+    "slug": "/developer-data/terraform-vs-pulumi/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
