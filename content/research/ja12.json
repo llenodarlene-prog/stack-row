@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "JA12",
   "slug": "/saas/usage-based-vs-seat-based-pricing/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2027-01-01",
   "keyword_queries": [
@@ -81,11 +81,15 @@
     "/saas/saas-management-platforms/"
   ],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
   },
   "corrections": [],
-  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed."
+  "approval_note": "Owner approved scheduling on 2027-01-01. No hands-on testing claimed; seller example labelled hypothetical."
 }
