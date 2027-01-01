@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "J08",
   "slug": "/business-technology/monday-alternatives/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2026-12-31",
   "keyword_queries": [
@@ -86,11 +86,15 @@
     "/business-technology/b2b-tech-statistics/"
   ],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
   },
   "corrections": [],
-  "approval_note": "Draft awaiting owner approval. Screenshots are own captures of public pricing pages. No hands-on testing claimed."
+  "approval_note": "Owner approved scheduling on 2027-01-01. Screenshots are own captures of public pricing pages. No hands-on testing claimed."
 }
