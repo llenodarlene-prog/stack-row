@@ -96,6 +96,11 @@
     "by": "Claude QA layer",
     "date_utc": "2026-12-30"
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date_utc": "2027-01-01",
+      "change": "Owner-requested re-review: prices (Salesforce Pro Suite $100, Core $195; Business Central Essentials $80) and Microsoft integration mapping reconfirmed on 2027-01-01; British spellings changed to US (license, catalog, fulfillment)."
+    }
+  ],
   "approval_note": "Owner approved scheduling on 2026-12-30. No hands-on testing claimed."
 }
