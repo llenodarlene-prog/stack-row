@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "content_id": "JA19",
+  "slug": "/developer-data/github-actions-vs-gitlab-ci/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-11",
+      "keyword": "github actions vs gitlab ci",
+      "search_volume": 50,
+      "seo_difficulty": 26,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "notes": "Primary"
+    },
+    {
+      "url": "https://docs.gitlab.com/ci/pipelines/compute_minutes/",
+      "notes": "Primary"
+    }
+  ],
+  "competitor_notes": "Ubersuggest had no SERP collection; SERP refresh (2 credits) not authorized, so competitors NOT COLLECTED and primary docs reviewed instead. Gap filled: same-workload cost, cost factors, self-hosted, migration map. GitLab Premium price partly from model summary; reconfirm at screenshot.",
+  "sources": [
+    {
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "checked_utc": "2027-01-01",
+      "method": "Rates; included USD; cache"
+    },
+    {
+      "url": "https://github.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Team 4, Enterprise 21; minutes; SAML/SCIM Enterprise"
+    },
+    {
+      "url": "https://about.gitlab.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Premium 29; minutes; $10/1,000"
+    },
+    {
+      "url": "https://docs.gitlab.com/ci/pipelines/compute_minutes/",
+      "checked_utc": "2027-01-01",
+      "method": "Formula; cost factors"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "40+17,000x0.006=142; 290+100=390",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/tools/cicd-cost-calculator/",
+    "/developer-data/ci-cd-tools/",
+    "/developer-data/ci-cd-vs-devops/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed.",
+  "screenshots_needed": [
+    "https://github.com/pricing",
+    "https://about.gitlab.com/pricing/"
+  ]
+}

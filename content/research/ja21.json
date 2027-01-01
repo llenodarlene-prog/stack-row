@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "content_id": "JA21",
+  "slug": "/ai/enterprise-ai-data-training/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12",
+      "keyword": "does chatgpt enterprise train on your data",
+      "search_volume": 20,
+      "seo_difficulty": 9,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://openai.com/enterprise-privacy/",
+      "notes": "Primary"
+    },
+    {
+      "url": "https://privacy.claude.com",
+      "notes": "Primary"
+    }
+  ],
+  "competitor_notes": "No SERP collection; primary terms pages used. Atlassian trust page returned no content; stated and linked to existing Atlassian post. Salesforce page undated and general. Refresh monthly.",
+  "sources": [
+    {
+      "url": "https://openai.com/enterprise-privacy/",
+      "checked_utc": "2027-01-01",
+      "method": "Updated 2026-01-08"
+    },
+    {
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "checked_utc": "2027-01-01",
+      "method": "Effective 2025-06-17, Section B"
+    },
+    {
+      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "checked_utc": "2027-01-01",
+      "method": "2026-08-18"
+    },
+    {
+      "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+      "checked_utc": "2027-01-01",
+      "method": "2026-07-01"
+    },
+    {
+      "url": "https://privacy.claude.com/en/articles/8956058-i-have-a-zero-data-retention-agreement-with-anthropic-what-products-does-it-apply-to",
+      "checked_utc": "2027-01-01",
+      "method": "2026-10-15"
+    },
+    {
+      "url": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub",
+      "checked_utc": "2027-01-01",
+      "method": "Updated 2026-12-10"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "checked_utc": "2027-01-01",
+      "method": "Updated 2026-12-09"
+    },
+    {
+      "url": "https://www.salesforce.com/artificial-intelligence/trusted-ai/",
+      "checked_utc": "2027-01-01",
+      "method": "No date"
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/salesforce-ai-data-access/",
+    "/ai/atlassian-ai-knowledge-permissions/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed."
+}

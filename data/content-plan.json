@@ -2001,5 +2001,38 @@
     "cluster": "Developer & Data",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "JA19",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "GitHub Actions vs GitLab CI: Build Costs and Runner Control",
+    "primary_keyword": "github actions vs gitlab ci",
+    "slug": "/developer-data/github-actions-vs-gitlab-ci/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA20",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Okta Alternatives for Workforce Identity and Single Sign-On",
+    "primary_keyword": "okta alternatives",
+    "slug": "/cybersecurity/okta-alternatives/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA21",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Can Enterprise AI Tools Use Private Company Data for Training?",
+    "primary_keyword": "does chatgpt enterprise train on your data",
+    "slug": "/ai/enterprise-ai-data-training/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]

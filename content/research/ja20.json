@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "content_id": "JA20",
+  "slug": "/cybersecurity/okta-alternatives/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-05",
+      "keyword": "okta alternatives",
+      "search_volume": 210,
+      "seo_difficulty": 13,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.lumos.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://www.gartner.com",
+      "notes": "Reviews"
+    },
+    {
+      "url": "https://www.osohq.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://www.yeshid.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://supertokens.com",
+      "notes": "Mixes customer identity"
+    }
+  ],
+  "competitor_notes": "Gap filled: workforce-only pricing table with plan for SSO and provisioning, minimums, 100-user cost, SSO tax. OneLogin 404; excluded. SCIM not named on any pricing page; stated. Customer identity table from brief deferred: out of scope note in intro.",
+  "sources": [
+    {
+      "url": "https://www.okta.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Starter 6, Essentials 17; $1,500 min"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free; P1 7; P2 10; Governance 7"
+    },
+    {
+      "url": "https://duo.com/editions-and-pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 10 users; 3/6/9"
+    },
+    {
+      "url": "https://jumpcloud.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "9/11/13; a la carte 3"
+    },
+    {
+      "url": "https://www.pingidentity.com/en/platform/pricing.html",
+      "checked_utc": "2027-01-01",
+      "method": "8.60/9.50/5.50; 50k/25k min"
+    },
+    {
+      "url": "https://github.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "SAML and SCIM Enterprise only"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "100-user annual costs 3,600/7,200/8,400/13,200/20,400/10,320",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cybersecurity/okta-identity-security/",
+    "/cybersecurity/what-is-mfa/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed.",
+  "screenshots_needed": [
+    "https://www.okta.com/pricing/",
+    "https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing",
+    "https://jumpcloud.com/pricing",
+    "https://duo.com/editions-and-pricing",
+    "https://www.pingidentity.com/en/platform/pricing.html"
+  ]
+}
