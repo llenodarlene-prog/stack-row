@@ -1891,5 +1891,16 @@
     "cluster": "Business Technology",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J09",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Subscription Billing Software for SaaS Companies",
+    "primary_keyword": "subscription billing software",
+    "slug": "/saas/subscription-billing-software/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]

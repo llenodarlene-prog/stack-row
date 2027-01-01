@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "content_id": "J09",
+  "slug": "/saas/subscription-billing-software/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-12",
+      "keyword": "subscription billing software",
+      "search_volume": 320,
+      "seo_difficulty": 44,
+      "source": "Ubersuggest, US English (brief SR-01)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://traffictail.com",
+      "notes": "2024, stale"
+    },
+    {
+      "url": "https://www.saashub.com",
+      "notes": "Directory"
+    },
+    {
+      "url": "https://attrock.com",
+      "notes": "List, no fee model"
+    },
+    {
+      "url": "https://www.chargebee.com/pricing/",
+      "notes": "Primary"
+    },
+    {
+      "url": "https://recurly.com/pricing/",
+      "notes": "Primary"
+    }
+  ],
+  "competitor_notes": "Gap filled: fee table at three volumes from published formulas, MoR distinction, usage billing and RevRec handoff. Stripe monthly plan and Chargebee tier labels ambiguous in page text; not used in calculations. Stripe Tax and RevRec fees on separate pages not read; not stated. PENDING: reconfirm figures against screenshots at capture.",
+  "sources": [
+    {
+      "url": "https://stripe.com/billing/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "0.7% pay as you go; Smart Retries"
+    },
+    {
+      "url": "https://docs.stripe.com/billing/subscriptions/usage-based",
+      "checked_utc": "2027-01-01",
+      "method": "Metronome quote"
+    },
+    {
+      "url": "https://docs.stripe.com/revenue-recognition",
+      "checked_utc": "2027-01-01",
+      "method": "Quote"
+    },
+    {
+      "url": "https://www.chargebee.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Flow 100M events; dunning; tax"
+    },
+    {
+      "url": "https://recurly.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Starter 249 + 0.9%, first 40K included; All-Access 1M min; RevRec from 850"
+    },
+    {
+      "url": "https://www.maxio.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Grow 599 up to 100k; ASC 606/IFRS 15"
+    },
+    {
+      "url": "https://www.zuora.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "No prices; usage models"
+    },
+    {
+      "url": "https://www.paddle.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "5% + 50c"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Fee table; Paddle 1,000 tx example = 2,500+500 = 3,000; Maxio 599/100k=0.6%",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/saas/saas-statistics-revenue-adoption/",
+    "/tools/arr-mrr-calculator/",
+    "/saas/saas-management-platforms/"
+  ],
+  "screenshots_needed": [
+    "https://stripe.com/billing/pricing",
+    "https://www.chargebee.com/pricing/",
+    "https://recurly.com/pricing/",
+    "https://www.maxio.com/pricing",
+    "https://www.zuora.com/pricing/",
+    "https://www.paddle.com/pricing"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting screenshots and owner approval. No hands-on testing claimed."
+}
