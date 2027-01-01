@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "content_id": "JA10",
+  "slug": "/saas/zendesk-vs-freshdesk/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-01",
+      "keyword": "zendesk vs freshdesk",
+      "search_volume": 320,
+      "seo_difficulty": 40,
+      "cpc_usd": 205.04,
+      "source": "Ubersuggest, US English (brief SR-10)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.zendesk.com/service/comparison/zendesk-vs-freshdesk/",
+      "notes": "Vendor, 2026-11-04; alternate pricing structure"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/zendesk-alternative/",
+      "notes": "Vendor; unverified performance claims"
+    },
+    {
+      "url": "https://zapier.com",
+      "notes": "General comparison"
+    },
+    {
+      "url": "https://www.pcmag.com",
+      "notes": "Review"
+    },
+    {
+      "url": "https://getmacha.com",
+      "notes": "AI cost angle"
+    }
+  ],
+  "competitor_notes": "Gap filled: same-team cost model with AI units, unit definitions, reconciliation of vendor pages. Zendesk AR help article 403; Freddy sessions article 404; Freshdesk import doc not read. PENDING: reconfirm figures against screenshots at capture.",
+  "sources": [
+    {
+      "url": "https://www.zendesk.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Support Team 19/25, Suite Team 55/69, Pro 115/149; ARs 5/5/10; 1.50/2.00; Copilot 50 yearly"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Growth 19, Pro 55, Enterprise 89 annual; 500 sessions once; 49/100; Copilot 29"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/omni/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Omni 29/79/119; voice 15/39/69; session definitions"
+    },
+    {
+      "url": "https://www.zendesk.com/service/comparison/zendesk-vs-freshdesk/",
+      "checked_utc": "2027-01-01",
+      "method": "Vendor claims; migration FAQ"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/zendesk-alternative/",
+      "checked_utc": "2027-01-01",
+      "method": "Vendor claims"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Cost model 13,800+6,000+3,600=23,400; 9,480+3,480+1,519=14,479",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/saas/saas-statistics-revenue-adoption/",
+    "/saas/best-help-desk-software/",
+    "/saas/customer-success-software/"
+  ],
+  "screenshots_needed": [
+    "https://www.zendesk.com/pricing/",
+    "https://www.freshworks.com/freshdesk/omni/pricing/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting screenshots and owner approval. No hands-on testing claimed."
+}

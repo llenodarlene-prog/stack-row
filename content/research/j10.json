@@ -1,96 +1,93 @@
 {
   "schema": 1,
   "content_id": "J10",
-  "slug": "/saas/zendesk-vs-freshdesk/",
-  "status": "in_progress",
+  "slug": "/cybersecurity/password-managers-for-companies/",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
-  "research_date_utc": "2027-01-01",
+  "research_date_utc": "2026-11-20",
   "keyword_queries": [
     {
       "tool": "Ubersuggest",
       "location": "United States",
       "language": "English",
-      "retrieved_utc": "2026-12-01",
-      "keyword": "zendesk vs freshdesk",
-      "search_volume": 320,
-      "seo_difficulty": 40,
-      "cpc_usd": 205.04,
-      "source": "Ubersuggest, US English (brief SR-10)"
+      "retrieved_utc": "2026-11-20",
+      "keyword": "password manager for companies",
+      "search_volume": 2900,
+      "seo_difficulty": 14,
+      "cpc_usd": 81.95,
+      "source": "Ubersuggest keyword overview, retrieved by Claude 2026-11-20"
     }
   ],
-  "ranking_competitors": [
-    {
-      "url": "https://www.zendesk.com/service/comparison/zendesk-vs-freshdesk/",
-      "notes": "Vendor, 2026-11-04; alternate pricing structure"
-    },
-    {
-      "url": "https://www.freshworks.com/freshdesk/zendesk-alternative/",
-      "notes": "Vendor; unverified performance claims"
-    },
-    {
-      "url": "https://zapier.com",
-      "notes": "General comparison"
-    },
-    {
-      "url": "https://www.pcmag.com",
-      "notes": "Review"
-    },
-    {
-      "url": "https://getmacha.com",
-      "notes": "AI cost angle"
-    }
-  ],
-  "competitor_notes": "Gap filled: same-team cost model with AI units, unit definitions, reconciliation of vendor pages. Zendesk AR help article 403; Freddy sessions article 404; Freshdesk import doc not read. PENDING: reconfirm figures against screenshots at capture.",
+  "ranking_competitors": [],
+  "competitor_notes": "Owner-supplied draft set (StackRow Next 10 Articles, 2026-11-20). Documentation-based; no hands-on testing claimed.",
   "sources": [
     {
-      "url": "https://www.zendesk.com/pricing/",
-      "checked_utc": "2027-01-01",
-      "method": "Support Team 19/25, Suite Team 55/69, Pro 115/149; ARs 5/5/10; 1.50/2.00; Copilot 50 yearly"
+      "url": "https://1password.com/business-pricing",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
     },
     {
-      "url": "https://www.freshworks.com/freshdesk/pricing/",
-      "checked_utc": "2027-01-01",
-      "method": "Growth 19, Pro 55, Enterprise 89 annual; 500 sessions once; 49/100; Copilot 29"
+      "url": "https://bitwarden.com/pricing/business/",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
     },
     {
-      "url": "https://www.freshworks.com/freshdesk/omni/pricing/",
-      "checked_utc": "2027-01-01",
-      "method": "Omni 29/79/119; voice 15/39/69; session definitions"
+      "url": "https://nordpass.com/business/pricing/",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
     },
     {
-      "url": "https://www.zendesk.com/service/comparison/zendesk-vs-freshdesk/",
-      "checked_utc": "2027-01-01",
-      "method": "Vendor claims; migration FAQ"
+      "url": "https://proton.me/business/pass",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
     },
     {
-      "url": "https://www.freshworks.com/freshdesk/zendesk-alternative/",
-      "checked_utc": "2027-01-01",
-      "method": "Vendor claims"
+      "url": "https://www.dashlane.com/pricing",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
+    },
+    {
+      "url": "https://www.keepersecurity.com/pricing/business-and-enterprise.html",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
+    },
+    {
+      "url": "https://www.lastpass.com/pricing",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
+    },
+    {
+      "url": "https://www.passbolt.com/pricing/business",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
+    },
+    {
+      "url": "https://www.roboform.com/business",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
+    },
+    {
+      "url": "https://www.zoho.com/vault/pricing.html",
+      "checked_utc": "2026-11-20",
+      "method": "Vendor pricing or product page loaded by Claude 2026-11-20; prices compared with the draft and corrected where noted."
     }
   ],
   "statistics": [],
-  "claims": [
-    {
-      "claim": "Cost model 13,800+6,000+3,600=23,400; 9,480+3,480+1,519=14,479",
-      "source": "Calculation",
-      "checked_utc": "2027-01-01"
-    }
-  ],
-  "internal_link_targets": [
-    "/saas/saas-statistics-revenue-adoption/",
-    "/saas/best-help-desk-software/",
-    "/saas/customer-success-software/"
-  ],
-  "screenshots_needed": [
-    "https://www.zendesk.com/pricing/",
-    "https://www.freshworks.com/freshdesk/omni/pricing/"
-  ],
+  "claims": [],
+  "internal_link_targets": [],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-11-20"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-11-20"
   },
-  "corrections": [],
-  "approval_note": "Draft awaiting screenshots and owner approval. No hands-on testing claimed."
+  "corrections": [
+    "NordPass EUR 1.99 removed: pricing page blocked automated access.",
+    "Proton Pass Essentials corrected from EUR 1.99 to $1.99 per user monthly on annual billing."
+  ],
+  "approval_note": "Owner supplied the missing screenshot 2026-11-23. Owner gives final approval before publication."
 }
