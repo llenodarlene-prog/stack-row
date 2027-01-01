@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "JA21",
   "slug": "/ai/enterprise-ai-data-training/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2027-01-01",
   "keyword_queries": [
@@ -78,11 +78,15 @@
     "/ai/atlassian-ai-knowledge-permissions/"
   ],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
   },
   "corrections": [],
-  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed."
+  "approval_note": "Owner approved scheduling on 2027-01-01. Terms-based comparison; recheck monthly. No hands-on testing claimed."
 }
