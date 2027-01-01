@@ -1902,5 +1902,16 @@
     "cluster": "SaaS",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "J10",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Zendesk vs Freshdesk: Pricing and Support Workflows",
+    "primary_keyword": "zendesk vs freshdesk",
+    "slug": "/saas/zendesk-vs-freshdesk/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
