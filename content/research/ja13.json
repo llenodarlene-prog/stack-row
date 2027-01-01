@@ -102,7 +102,7 @@
     "status": "pending"
   },
   "corrections": [],
-  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed.",
+  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
   "screenshots_needed": [
     "https://www.backblaze.com/cloud-backup/pricing",
     "https://www.idrive.com/pricing",
