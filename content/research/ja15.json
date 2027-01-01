@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "content_id": "JA15",
+  "slug": "/cybersecurity/crowdstrike-alternatives/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-10",
+      "keyword": "crowdstrike alternatives",
+      "search_volume": 140,
+      "seo_difficulty": 23,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.gartner.com",
+      "notes": "Peer reviews"
+    },
+    {
+      "url": "https://orca.security",
+      "notes": "Competitor vendor"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com",
+      "notes": "Competitor vendor"
+    },
+    {
+      "url": "https://www.wiz.io",
+      "notes": "Competitor vendor"
+    },
+    {
+      "url": "https://www.huntress.com",
+      "notes": "Competitor vendor"
+    }
+  ],
+  "competitor_notes": "Top results are competitor vendors; disclosed in intro. Gap filled: neutral criteria table, price units, 100-device cost, update and rollback questions. SentinelOne 429; not priced. ESET billing unit unclear; stated as such. Bitdefender price not rendered. CrowdStrike PIR not located; Microsoft estimate used.",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+      "checked_utc": "2027-01-01",
+      "method": "$3/user/mo yearly; 300 users, 5 devices"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
+      "checked_utc": "2027-01-01",
+      "method": "Suite $12; requires E3; OS list"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/defender-endpoint/manage-gradual-rollout",
+      "checked_utc": "2027-01-01",
+      "method": "Updated 2026-12-10; channels; N-1"
+    },
+    {
+      "url": "https://www.sophos.com/en-us/products/endpoint-antivirus",
+      "checked_utc": "2027-01-01",
+      "method": "OS quote; per-user quote"
+    },
+    {
+      "url": "https://www.huntress.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "EDR 8.99; ITDR 4.80; reseller 50 min"
+    },
+    {
+      "url": "https://www.bitdefender.com/en-us/business/products/gravityzone-business-security",
+      "checked_utc": "2027-01-01",
+      "method": "1-100 devices; OS"
+    },
+    {
+      "url": "https://www.eset.com/us/business/subscription-plans/",
+      "checked_utc": "2027-01-01",
+      "method": "Premium $216 with selector; MDR onboarding"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/",
+      "checked_utc": "2027-01-01",
+      "method": "8.5 million estimate"
+    },
+    {
+      "url": "https://www.crowdstrike.com/en-us/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Pro 99.99 (checked 2026-12-30 for J05)"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "100x3x12=3,600; 100x99.99=9,999; 100x8.99x12=10,788",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cybersecurity/crowdstrike-platform-costs/",
+    "/cybersecurity/edr-vs-xdr/"
+  ],
+  "screenshots_needed": [
+    "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+    "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
+    "https://www.sophos.com/en-us/products/endpoint-antivirus",
+    "https://www.huntress.com/pricing",
+    "https://www.bitdefender.com/en-us/business/products/gravityzone-business-security",
+    "https://www.eset.com/us/business/subscription-plans/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval and screenshots. Documentation-based; no hands-on testing claimed."
+}

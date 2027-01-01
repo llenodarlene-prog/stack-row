@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "content_id": "JA16",
+  "slug": "/developer-data/product-analytics-tools/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-12",
+      "keyword": "best product analytics tools",
+      "search_volume": 110,
+      "seo_difficulty": 37,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://visionlabs.com",
+      "notes": "List"
+    },
+    {
+      "url": "https://www.gartner.com",
+      "notes": "Reviews"
+    },
+    {
+      "url": "https://www.pendo.io",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://learn.g2.com",
+      "notes": "List"
+    },
+    {
+      "url": "https://posthog.com",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: normalized cost at 1M/10M/50M from published tiers, warehouse and open-source table, GA4 limits. Amplitude warehouse page 404; Amplitude, Heap, Pendo paid prices not published.",
+  "sources": [
+    {
+      "url": "https://posthog.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Tiers; identified events rate"
+    },
+    {
+      "url": "https://posthog.com/docs/self-host",
+      "checked_utc": "2027-01-01",
+      "method": "MIT; unsupported"
+    },
+    {
+      "url": "https://mixpanel.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "10M 720/576; 50M 3,892/3,114; 70M cap"
+    },
+    {
+      "url": "https://amplitude.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 2M; Plus to 70M/700K MTU"
+    },
+    {
+      "url": "https://heap.io/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 10k sessions"
+    },
+    {
+      "url": "https://www.pendo.io/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free 500 MAU"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/9358801",
+      "checked_utc": "2027-01-01",
+      "method": "1M/day export limit"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "PostHog 10M=50+8Mx0.0000343=324.40; 50M=50+13Mx0.0000343+35Mx0.0000295=1,528.40",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/business-intelligence-software/",
+    "/developer-data/best-data-integration-tools/",
+    "/developer-data/developer-productivity-statistics/"
+  ],
+  "screenshots_needed": [
+    "https://posthog.com/pricing",
+    "https://mixpanel.com/pricing/",
+    "https://amplitude.com/pricing",
+    "https://heap.io/pricing",
+    "https://www.pendo.io/pricing/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval and screenshots. Documentation-based; no hands-on testing claimed."
+}

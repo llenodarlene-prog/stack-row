@@ -1957,5 +1957,27 @@
     "cluster": "Developer & Data",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "JA15",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "CrowdStrike Alternatives for Endpoint Security",
+    "primary_keyword": "crowdstrike alternatives",
+    "slug": "/cybersecurity/crowdstrike-alternatives/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA16",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Product Analytics Tools for SaaS Teams",
+    "primary_keyword": "best product analytics tools",
+    "slug": "/developer-data/product-analytics-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]
