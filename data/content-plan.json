@@ -1913,5 +1913,27 @@
     "cluster": "SaaS",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "JA11",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Perplexity Alternatives for Research and Source Verification",
+    "primary_keyword": "perplexity alternatives",
+    "slug": "/ai/perplexity-alternatives/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA12",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Usage-Based vs Seat-Based SaaS Pricing",
+    "primary_keyword": "usage based pricing",
+    "slug": "/saas/usage-based-vs-seat-based-pricing/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]

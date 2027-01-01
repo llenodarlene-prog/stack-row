@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "content_id": "JA11",
+  "slug": "/ai/perplexity-alternatives/",
+  "status": "in_progress",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-03",
+      "keyword": "perplexity alternatives",
+      "search_volume": 260,
+      "seo_difficulty": 19,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.simular.ai",
+      "notes": "Computer-use intent"
+    },
+    {
+      "url": "https://www.digitalocean.com",
+      "notes": "General list"
+    },
+    {
+      "url": "https://www.vellum.ai",
+      "notes": "Computer-use intent"
+    },
+    {
+      "url": "https://aymo.ai",
+      "notes": "List"
+    },
+    {
+      "url": "https://textcortex.com",
+      "notes": "List"
+    }
+  ],
+  "competitor_notes": "Gap filled: documented citation, filter and export table; verification checklist. Owner question test NOT RUN (no authorization); page states documentation-based. Overlap with /ai/chatgpt-alternatives/ limited to Perplexity. Phind 403; Consensus feature pages 403; Consensus prices not rendered; Perplexity individual Pro price not in help articles.",
+  "sources": [
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "checked_utc": "2027-01-01",
+      "method": "10x citations; free tier limits; Enterprise Pro $40"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+      "checked_utc": "2027-01-01",
+      "method": "Plans and citation quotes"
+    },
+    {
+      "url": "https://kagi.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "5/10/25; 10% annual"
+    },
+    {
+      "url": "https://help.kagi.com/kagi/ai/assistant.html",
+      "checked_utc": "2027-01-01",
+      "method": "Export MD/JSON"
+    },
+    {
+      "url": "https://support.elicit.com/en/articles/14758171-filtering-in-elicit",
+      "checked_utc": "2027-01-01",
+      "method": "Filters"
+    },
+    {
+      "url": "https://support.elicit.com/en/articles/14758189-export-your-data-from-elicit",
+      "checked_utc": "2027-01-01",
+      "method": "Export"
+    },
+    {
+      "url": "https://elicit.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Basic free, Pro 49, Scale 229"
+    },
+    {
+      "url": "https://consensus.app/home/blog/how-to-use-consensus-for-research/",
+      "checked_utc": "2027-01-01",
+      "method": "2026-12-29"
+    },
+    {
+      "url": "https://www.scite.ai/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Basic 12, Pro 40 yearly"
+    }
+  ],
+  "statistics": [],
+  "claims": [],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/chatgpt-alternatives/",
+    "/ai/free-ai-tools/"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": [],
+  "approval_note": "Draft awaiting owner approval. Documentation-based; no hands-on testing claimed.",
+  "screenshots_needed": [
+    "https://www.perplexity.ai/",
+    "https://chatgpt.com/",
+    "https://elicit.com/pricing",
+    "https://consensus.app/",
+    "https://www.scite.ai/pricing",
+    "https://kagi.com/pricing"
+  ]
+}
