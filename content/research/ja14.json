@@ -121,5 +121,10 @@
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
     }
   ],
-  "approval_note": "Owner approved scheduling on 2027-01-01. Code samples illustrative, not executed. No hands-on testing claimed."
+  "approval_note": "Owner approved scheduling on 2027-01-01. Code samples illustrative, not executed. No hands-on testing claimed.",
+  "screenshots_needed": [
+    "https://www.pulumi.com/pricing/ (captured 2027-01-02)",
+    "https://developer.hashicorp.com/terraform (captured 2027-01-02)",
+    "https://www.hashicorp.com/en/pricing (owner capture needed; price check)"
+  ]
 }

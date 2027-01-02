@@ -6799,5 +6799,41 @@
     "tool": "OpenProject",
     "source": "own-capture",
     "captured": "2026-12"
+  },
+  {
+    "path": "/assets/screenshots/aws-savings-plans-2027-01.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "AWS Savings Plans page stating Compute Savings Plans save up to 66% and EC2 Instance Savings Plans up to 72%",
+    "tool": "AWS",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/azure-reserved-vm-2027-01.webp",
+    "width": 1440,
+    "height": 460,
+    "alt": "Azure Reserved VM Instances page stating savings of up to 72% compared with pay-as-you-go pricing",
+    "tool": "Microsoft Azure",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/pulumi-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Pulumi pricing page showing Free, Essentials at $40 a month, Pro at $400 a month and Enterprise custom plans",
+    "tool": "Pulumi",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/terraform-docs-2027-01.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "HashiCorp Developer Terraform page describing Terraform as an infrastructure as code tool",
+    "tool": "Terraform",
+    "source": "own-capture",
+    "captured": "2027-01"
   }
 ]

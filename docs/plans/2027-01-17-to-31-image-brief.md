@@ -138,3 +138,11 @@ Notes for capture:
 - JA19 GitHub: capture the plan cards (Free, Team, Enterprise). GitLab: plan cards with Premium price; this also reconfirms the $29.
 - JA20 Okta: show Starter and Essentials cards with the annual minimum note if visible.
 - If a page blocks you or shows a different price than the post, tell me the price shown and I will correct the copy before scheduling.
+
+### Added 2027-01-02: AWS vs Azure and Terraform vs Pulumi
+
+AWS Savings Plans, Azure Reserved VM Instances, Pulumi pricing and the HashiCorp Developer Terraform page were captured on January 2, 2027 and are in both posts. One page is still needed:
+
+| File key | Page to capture |
+|---|---|
+| `hcp-terraform-pricing` | https://www.hashicorp.com/en/pricing (Terraform tab; blocked automated capture). Confirms the $0.10 / $0.47 / $0.99 per-resource prices in Terraform vs Pulumi. |
