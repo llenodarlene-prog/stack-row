@@ -43,8 +43,8 @@
   "sources": [
     {
       "url": "https://www.twilio.com/en-us/sms/pricing/us",
-      "checked_utc": "2027-01-01",
-      "method": "0.0083/segment; AT&T 0.0035; current as of Nov 2026"
+      "checked_utc": "2027-01-02",
+      "method": "0.0093/segment (rechecked 2027-01-02; was 0.0083); AT&T 0.0035"
     },
     {
       "url": "https://www.salesforce.com/sales/pricing/",
@@ -70,7 +70,7 @@
   "statistics": [],
   "claims": [
     {
-      "claim": "50,000 x (0.0083+0.0035)=590; 30/0.10=300",
+      "claim": "50,000 x (0.0093+0.0035)=640; 30/0.10=300",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
     }
@@ -90,6 +90,11 @@
     "by": "Claude QA layer",
     "date_utc": "2027-01-01"
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA pass: Twilio US SMS rose to $0.0093; example total $590 to $640. ChatGPT Business row removed (no recorded source). Keyword set to usage-based pricing; title and H2 updated."
+    }
+  ],
   "approval_note": "Owner approved scheduling on 2027-01-01. No hands-on testing claimed; seller example labelled hypothetical."
 }

@@ -95,6 +95,11 @@
     "by": "Claude QA layer",
     "date_utc": "2027-01-01"
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    }
+  ],
   "approval_note": "Owner approved scheduling on 2027-01-01. Screenshots are own captures of public pricing pages. No hands-on testing claimed."
 }

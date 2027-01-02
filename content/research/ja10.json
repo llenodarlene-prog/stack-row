@@ -91,6 +91,11 @@
   "qa": {
     "status": "pending"
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    }
+  ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed."
 }
