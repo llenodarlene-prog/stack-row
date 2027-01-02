@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "content_id": "JA27",
+  "slug": "/business-technology/notion-alternatives/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "en",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "notion alternatives",
+      "search_volume": 1300,
+      "seo_difficulty": 35,
+      "cpc": 12.72
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://zapier.com/blog/best-notion-alternatives/",
+      "notes": "Mixes task tools with wikis; no export comparison"
+    },
+    {
+      "url": "https://clickup.com/blog/notion-alternatives/",
+      "notes": "Vendor listicle ranking itself"
+    },
+    {
+      "url": "https://www.capterra.com/p/186596/Notion/alternatives/",
+      "notes": "Directory; no pricing inputs"
+    },
+    {
+      "url": "https://www.nuclino.com/alternatives/notion-alternatives",
+      "notes": "Vendor-authored"
+    },
+    {
+      "url": "https://thedigitalprojectmanager.com/tools/best-notion-alternatives/",
+      "notes": "Project management focus; little on AI credit pricing"
+    },
+    {
+      "url": "https://www.cloudwards.net/best-notion-alternatives/",
+      "notes": "Consumer note-taking angle"
+    }
+  ],
+  "competitor_notes": "Gap: docs/wiki-only scope, per-user price, AI allowance, export formats and offline from vendor pages, with a 25 user cost example.",
+  "sources": [
+    {
+      "url": "https://www.notion.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Plus $10, Business $20 per seat/mo; yearly saves up to 20%; AI credits on Business (1,500 Standard + 500 Select), Plus trial; offline behavior; export HTML/Markdown/CSV/PDF"
+    },
+    {
+      "url": "https://www.atlassian.com/software/confluence/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Free 10 users; Standard $5.78; Premium $11.16; Rovo 25/70 credits; annual saves up to 17%"
+    },
+    {
+      "url": "https://support.atlassian.com/confluence-cloud/docs/export-content-to-word-pdf-html-and-xml/",
+      "checked_utc": "2027-01-02",
+      "method": "Pages Word/PDF; spaces PDF/CSV/HTML/XML"
+    },
+    {
+      "url": "https://slite.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Basic $10, Pro $20 per member/mo yearly; Enterprise custom; AI limits"
+    },
+    {
+      "url": "https://obsidian.md/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Free commercial use; Sync $4/$5; Publish $8/$10"
+    },
+    {
+      "url": "https://obsidian.md/",
+      "checked_utc": "2027-01-02",
+      "method": "Local plain text Markdown; offline"
+    },
+    {
+      "url": "https://nuclino.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Free 50 items, 3 canvases, 2GB; yearly saves up to 25%; Sidekick on Business; dollar amounts not rendered"
+    },
+    {
+      "url": "https://www.nuclino.com/alternatives/notion-alternatives",
+      "checked_utc": "2027-01-02",
+      "method": "'Paid plans start at $6 per user per month'"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/loop/loop-components-configuration",
+      "checked_utc": "2027-01-02",
+      "method": "Core service in SharePoint/M365; SharePoint quota; Loop components always shared editable"
+    },
+    {
+      "url": "https://workspace.google.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Gemini limited on Starter, in Docs on Standard/Plus; prices not rendered"
+    },
+    {
+      "url": "https://coda.io/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Redirects to superhuman.com/plans/docs; no prices rendered"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Notion $10/$20: unclear whether monthly or yearly figure",
+      "source": "https://www.notion.com/pricing; needs fact-check",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "25x5.78=144.50; 25x10=250; 25x4=100; 25x20=500",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Coda, Google Workspace, Microsoft 365 and Nuclino plan prices not verified",
+      "source": "Pages did not render prices",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/business-technology/b2b-tech-statistics/",
+    "/business-technology/asana-alternatives/",
+    "/business-technology/best-slack-alternatives/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "notion-pricing",
+      "url": "https://www.notion.com/pricing"
+    },
+    {
+      "key": "confluence-pricing",
+      "url": "https://www.atlassian.com/software/confluence/pricing"
+    },
+    {
+      "key": "slite-pricing",
+      "url": "https://slite.com/pricing"
+    },
+    {
+      "key": "obsidian-pricing",
+      "url": "https://obsidian.md/pricing"
+    },
+    {
+      "key": "nuclino-pricing",
+      "url": "https://nuclino.com/pricing"
+    },
+    {
+      "key": "coda-pricing",
+      "url": "https://coda.io/pricing"
+    },
+    {
+      "key": "microsoft-loop-pricing",
+      "url": "https://www.microsoft.com/en-us/microsoft-loop"
+    },
+    {
+      "key": "google-docs-pricing",
+      "url": "https://workspace.google.com/pricing"
+    }
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

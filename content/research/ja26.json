@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "content_id": "JA26",
+  "slug": "/cybersecurity/vanta-vs-drata/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "en",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "vanta vs drata",
+      "search_volume": 390,
+      "seo_difficulty": 26,
+      "cpc": 120.2
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.vanta.com/compare/drata",
+      "notes": "Vendor-authored; one-sided"
+    },
+    {
+      "url": "https://drata.com/why/drata-vs-vanta",
+      "notes": "Vendor-authored; one-sided"
+    },
+    {
+      "url": "https://www.g2.com/compare/vanta-vs-drata",
+      "notes": "Review scores only; no auditor-role explanation"
+    },
+    {
+      "url": "https://brightdefense.com/resources/drata-vs-vanta-a-comparison",
+      "notes": "Consultancy; no plan-by-plan framework limits"
+    },
+    {
+      "url": "https://sprinto.com/blog/vanta-vs-drata-vs-scrut/",
+      "notes": "Competitor vendor blog"
+    },
+    {
+      "url": "https://www.trustradius.com/compare-products/drata-vs-vanta",
+      "notes": "Review aggregator; no SOC 2 human task list"
+    }
+  ],
+  "competitor_notes": "Gap: neutral plan/framework/integration/auditor table from both pricing pages, AICPA grounding, and an explicit list of what people still do in Type II.",
+  "sources": [
+    {
+      "url": "https://www.vanta.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Plans Essentials/Plus/Professional/Enterprise; no prices; 400+ tools; frameworks named; auditor network and BYO auditor rows (plan checkmarks not readable)"
+    },
+    {
+      "url": "https://drata.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Foundation/Advanced/Enterprise; no prices; 1 pre-mapped framework on Foundation; Any Available Framework on higher; Find an Auditor, Audit Alliance"
+    },
+    {
+      "url": "https://drata.com/integrations",
+      "checked_utc": "2027-01-02",
+      "method": "'hundreds of tools', no count"
+    },
+    {
+      "url": "https://secureframe.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Fundamentals/Complete/Defense; 300+ Native Integrations; no dollar figures shown"
+    },
+    {
+      "url": "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2",
+      "checked_utc": "2027-01-02",
+      "method": "Five categories; CPAs perform; 2027 TSC exposure drafts"
+    },
+    {
+      "url": "https://www.vanta.com/collection/soc-2/soc-2-type-1-vs-type-2",
+      "checked_utc": "2027-01-02",
+      "method": "Type I point in time; Type II over a period, usually 3-12 months, minimum 3"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Type I vs Type II definitions and 3-12 month window come from a vendor guide, not AICPA (AICPA SOC page not found)",
+      "source": "https://www.vanta.com/collection/soc-2/soc-2-type-1-vs-type-2",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Worked Type II plan timeline is illustrative editorial, not vendor data",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "List of human Type II tasks is editorial synthesis of SOC 2 process",
+      "source": "Editorial; needs fact-check against AICPA guide",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cybersecurity/data-breach-statistics/",
+    "/cybersecurity/vulnerability-management-tools/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "vanta-pricing",
+      "url": "https://www.vanta.com/pricing"
+    },
+    {
+      "key": "drata-pricing",
+      "url": "https://drata.com/pricing"
+    },
+    {
+      "key": "secureframe-pricing",
+      "url": "https://secureframe.com/pricing"
+    }
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "content_id": "JA22",
+  "slug": "/cybersecurity/siem-tools/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "siem tools",
+      "search_volume": 3600,
+      "seo_difficulty": 23,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.fortinet.com/resources/articles/siem-tools",
+      "notes": "Vendor explainer; no pricing"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com/cyberpedia/what-are-siem-tools",
+      "notes": "Vendor definition page"
+    },
+    {
+      "url": "https://www.manageengine.com/log-management/siem/siem-tools.html",
+      "notes": "Vendor page favoring own product"
+    },
+    {
+      "url": "https://www.sentinelone.com/cybersecurity-101/data-and-ai/siem-monitoring-tools",
+      "notes": "Vendor list"
+    },
+    {
+      "url": "https://www.csoonline.com/article/3328783/12-top-siem-tools-rated-and-compared.html",
+      "notes": "Editorial list; no cost model"
+    },
+    {
+      "url": "https://geekflare.com/cybersecurity/best-siem-tools/",
+      "notes": "Listicle"
+    }
+  ],
+  "competitor_notes": "Ranking pages define SIEM or list vendors but none price one stated log volume across pricing models. Gap filled: 50 GB/day worked cost from published rates (Sentinel, Elastic) with quote-only vendors labelled.",
+  "sources": [
+    {
+      "url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Sentinel' and armRegionName eq 'eastus'",
+      "checked_utc": "2027-01-02",
+      "method": "Retail API: PAYG Analysis $4.30/GB; 50 GB tier $161.25/day; 100 GB tier $296/day; data lake storage $0.026/GB-month"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/pricing/microsoft-sentinel/",
+      "checked_utc": "2027-01-02",
+      "method": "Tiers 100 to 50,000 GB/day text, 'savings up to 52%', 50 GB promo, 5 MB/user/day free; no figures rendered"
+    },
+    {
+      "url": "https://www.elastic.co/pricing/serverless-security",
+      "checked_utc": "2027-01-02",
+      "method": "Essentials from $0.09/GB ingest, $0.017/GB-month; Complete $0.11/$0.019; egress 50 GB free then $0.05"
+    },
+    {
+      "url": "https://cloud.google.com/security/products/security-operations",
+      "checked_utc": "2027-01-02",
+      "method": "Packages, ingestion-based, 12 months hot retention, 700+ parsers, 300+ SOAR integrations, contact sales"
+    },
+    {
+      "url": "https://www.splunk.com/en_us/products/pricing.html",
+      "checked_utc": "2027-01-02",
+      "method": "ES: activity-based, workload or ingest; entity pricing in FAQ; no ES prices"
+    },
+    {
+      "url": "https://www.sumologic.com/pricing/",
+      "checked_utc": "2027-01-02",
+      "method": "Credits, Flex $0 ingest, scan profiles, no dollar figures, free trial"
+    },
+    {
+      "url": "https://documentation.wazuh.com/current/getting-started/index.html",
+      "checked_utc": "2027-01-02",
+      "method": "Free and open source; GPLv2, AGPLv3, Apache 2.0; components"
+    },
+    {
+      "url": "https://wazuh.com/cloud/",
+      "checked_utc": "2027-01-02",
+      "method": "Cloud 14-day trial; no published prices"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Sentinel PAYG 50x4.30=215/day, 6,450/30 days; 50 GB tier 161.25/day, 4,837.50/30 days",
+      "source": "Calculation from Azure retail API",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Elastic 50x0.09=4.50/day, 135/month; 1,500 GB x 0.017=25.50; total 160.50",
+      "source": "Calculation from Elastic pricing page",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Elastic rates are 'as low as' starting rates",
+      "source": "https://www.elastic.co/pricing/serverless-security",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Sentinel free 5 MB/user/day for key security logs",
+      "source": "https://www.microsoft.com/en-us/security/pricing/microsoft-sentinel/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Worked example is illustrative, list prices only",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cloud-infrastructure/best-log-management-tools/",
+    "/cybersecurity/edr-vs-xdr/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "microsoft-sentinel-pricing",
+      "url": "https://www.microsoft.com/en-us/security/pricing/microsoft-sentinel/"
+    },
+    {
+      "key": "splunk-pricing",
+      "url": "https://www.splunk.com/en_us/products/pricing.html"
+    },
+    {
+      "key": "google-security-operations-pricing",
+      "url": "https://cloud.google.com/security/products/security-operations"
+    },
+    {
+      "key": "elastic-security-pricing",
+      "url": "https://www.elastic.co/pricing/serverless-security"
+    },
+    {
+      "key": "sumo-logic-pricing",
+      "url": "https://www.sumologic.com/pricing/"
+    },
+    {
+      "key": "wazuh-pricing",
+      "url": "https://wazuh.com/cloud/"
+    }
+  ],
+  "unverified": [
+    "Sentinel PAYG $4.30 from retail API; pricing page did not render figures, confirm whether it bundles Log Analytics ingestion",
+    "Elastic EASE retention figure conflicts on page; not used"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

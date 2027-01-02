@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "content_id": "JA29",
+  "slug": "/developer-data/secrets-management-tools/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "en",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "secrets management tools",
+      "search_volume": 480,
+      "seo_difficulty": 45,
+      "cpc": 57.73
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://blog.gitguardian.com/top-secrets-management-tools",
+      "notes": "Vendor list; no priced workload"
+    },
+    {
+      "url": "https://www.pulumi.com/blog/secrets-management-tools-guide/",
+      "notes": "Vendor; no per-unit pricing"
+    },
+    {
+      "url": "https://www.g2.com/categories/secrets-management-tools",
+      "notes": "Review grid; no rotation detail"
+    },
+    {
+      "url": "https://infisical.com/blog/best-secret-management-tools",
+      "notes": "Vendor ranks itself"
+    },
+    {
+      "url": "https://cycode.com/blog/best-secrets-management-tools/",
+      "notes": "No pricing units"
+    },
+    {
+      "url": "https://www.strongdm.com/blog/secrets-management-tools",
+      "notes": "Vendor; no dynamic vs rotation split"
+    }
+  ],
+  "competitor_notes": "Gap filled: pricing-unit table, one priced five-developer workload, rotation mechanism per cloud, dynamic secrets by plan. Azure USD from Retail Prices API because page showed no values. 1Password business price not public.",
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/secrets-manager/pricing/",
+      "checked_utc": "2027-01-02",
+      "method": "$0.40/secret/mo, $0.05/10k calls; free tier credits from July 15 2025"
+    },
+    {
+      "url": "https://cloud.google.com/secret-manager/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "6 versions, 10k access free; $0.000082192/version-hour (~$0.06); $0.03/10k; rotation notif 3 free then $0.05"
+    },
+    {
+      "url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Key Vault' and armRegionName eq 'eastus'",
+      "checked_utc": "2027-01-02",
+      "method": "Standard Operations $0.03/10K; Secret Renewal $1; Automated Key Rotation $1"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/pricing/details/key-vault/",
+      "checked_utc": "2027-01-02",
+      "method": "Values not rendered; flat rate per 10k ops"
+    },
+    {
+      "url": "https://www.doppler.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Developer free 3 users then $8; Team $21/user; non-human identities free; rotation Team; dynamic Enterprise; 25-user table conflict"
+    },
+    {
+      "url": "https://infisical.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Free 5 identities; Pro $20/$23; Advanced $40/$46; MIT core"
+    },
+    {
+      "url": "https://www.ibm.com/products/hashicorp/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Vault Dedicated XS dev $0.61644/h; Essentials Small $1.57799/h; $72.92/client/mo"
+    },
+    {
+      "url": "https://developer.hashicorp.com/vault/docs/secrets/databases",
+      "checked_utc": "2027-01-02",
+      "method": "Dynamic DB credentials, lease revocation"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html",
+      "checked_utc": "2027-01-02",
+      "method": "Managed, external, Lambda rotation"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/secrets/tutorial-rotation",
+      "checked_utc": "2027-01-02",
+      "method": "Near-expiry event 30 days, Event Grid, function"
+    },
+    {
+      "url": "https://docs.cloud.google.com/secret-manager/docs/secret-rotation",
+      "checked_utc": "2027-01-02",
+      "method": "Notifications only"
+    },
+    {
+      "url": "https://www.1password.dev/service-accounts/rate-limits/",
+      "checked_utc": "2027-01-02",
+      "method": "Business 10k/1k hourly, 50k daily; Teams 1k/100, 5k"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Worked example: Azure 100x0.03=3.00; GCP 44x0.06=2.64 + 99x0.03=2.97 =5.61; AWS 50x0.40=20 + 100x0.05=5 =25; Doppler Dev 2x8=16; Team 5x21=105; Infisical 7x20=140; HCP 730x1.57799=1151.93",
+      "source": "Calculation, illustrative",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "1Password business plan price and rotation support not found on public pages",
+      "source": "Not verified; stated as by quote",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Self-managed Vault license terms not verified; post avoids calling it free",
+      "source": "Not verified",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/ci-cd-tools/",
+    "/developer-data/terraform-vs-pulumi/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "hashicorp-vault-pricing",
+      "url": "https://www.ibm.com/products/hashicorp/pricing"
+    },
+    {
+      "key": "aws-secrets-manager-pricing",
+      "url": "https://aws.amazon.com/secrets-manager/pricing/"
+    },
+    {
+      "key": "azure-key-vault-pricing",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/key-vault/"
+    },
+    {
+      "key": "google-secret-manager-pricing",
+      "url": "https://cloud.google.com/secret-manager/pricing"
+    },
+    {
+      "key": "doppler-pricing",
+      "url": "https://www.doppler.com/pricing"
+    },
+    {
+      "key": "infisical-pricing",
+      "url": "https://infisical.com/pricing"
+    },
+    {
+      "key": "1password-pricing",
+      "url": "https://1password.com/pricing"
+    }
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

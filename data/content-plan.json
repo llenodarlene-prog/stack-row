@@ -2059,5 +2059,106 @@
     "cluster": "AI",
     "role": "Commercial Support",
     "targets": []
+  },
+  {
+    "id": "JA22",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best SIEM Tools for Small and Mid-Size Security Teams",
+    "primary_keyword": "siem tools",
+    "slug": "/cybersecurity/siem-tools/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA23",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Snowflake vs Databricks: Pricing Units and Workload Fit",
+    "primary_keyword": "snowflake vs databricks",
+    "slug": "/developer-data/snowflake-vs-databricks/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [],
+    "silo": "data"
+  },
+  {
+    "id": "JA24",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "DocuSign Alternatives for Contracts and E-Signatures",
+    "primary_keyword": "docusign alternatives",
+    "slug": "/business-technology/docusign-alternatives/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA25",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Claude vs ChatGPT for Business Teams",
+    "primary_keyword": "claude vs chatgpt",
+    "slug": "/ai/claude-vs-chatgpt/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA26",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Vanta vs Drata: SOC 2 Automation Compared",
+    "primary_keyword": "vanta vs drata",
+    "slug": "/cybersecurity/vanta-vs-drata/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA27",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Notion Alternatives for Team Docs and Wikis",
+    "primary_keyword": "notion alternatives",
+    "slug": "/business-technology/notion-alternatives/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA28",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "What Is a DMARC Policy? None, Quarantine and Reject Explained",
+    "primary_keyword": "dmarc policy",
+    "slug": "/cybersecurity/dmarc-policy/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA29",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Secrets Management Tools for Dev Teams",
+    "primary_keyword": "secrets management tools",
+    "slug": "/developer-data/secrets-management-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [],
+    "silo": "developer"
+  },
+  {
+    "id": "JA30",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Heroku Alternatives for Deploying Web Apps",
+    "primary_keyword": "heroku alternatives",
+    "slug": "/cloud-infrastructure/heroku-alternatives/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": []
   }
 ]

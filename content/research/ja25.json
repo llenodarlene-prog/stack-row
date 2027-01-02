@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "content_id": "JA25",
+  "slug": "/ai/claude-vs-chatgpt/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "en",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "claude vs chatgpt",
+      "search_volume": 49500,
+      "seo_difficulty": 33,
+      "cpc": 2.31
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.techtarget.com/ai/feature/Claude-vs-ChatGPT-How-do-they-compare",
+      "notes": "Model and feature overview; little on SCIM, audit logs or seat ranges"
+    },
+    {
+      "url": "https://zapier.com/blog/claude-vs-chatgpt/",
+      "notes": "Consumer use-case review; no admin or retention comparison"
+    },
+    {
+      "url": "https://learn.g2.com/claude-vs-chatgpt",
+      "notes": "Hands-on consumer test; no business plan controls"
+    },
+    {
+      "url": "https://clickup.com/blog/claude-vs-chatgpt/",
+      "notes": "Vendor blog; benchmarks focus, no plan table from trust pages"
+    },
+    {
+      "url": "https://www.tomsguide.com/ai/claude-vs-chatgpt-5-differences-that-could-change-which-ai-you-use",
+      "notes": "Consumer differences; no enterprise terms"
+    },
+    {
+      "url": "https://www.digitalocean.com/resources/articles/claude-vs-chatgpt",
+      "notes": "Developer angle; dated pricing, no seat minimums"
+    }
+  ],
+  "competitor_notes": "Gap: side-by-side Team/Business vs Enterprise table for SSO, SCIM, audit logs, retention, training defaults, seat ranges and context windows from official pages, plus a seat cost worked example.",
+  "sources": [
+    {
+      "url": "https://claude.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Team Standard $20 yr/$25 mo, Premium $100/$125, 2-150 seats; Enterprise $20/seat/mo annual, 20 min, usage at API rates; SSO/SCIM/audit/retention matrix; up to 1M context"
+    },
+    {
+      "url": "https://openai.com/business/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Business Standard $20/$25, Premium $100/$125, 1-200 seats; API credits $20/$100 pooled to $500; Enterprise contact sales; SAML SSO both; SCIM Enterprise only; no training; context 54K/128K Instant, 256K Reasoning; ~40/250/320 pages"
+    },
+    {
+      "url": "https://openai.com/enterprise-privacy/",
+      "checked_utc": "2027-01-02",
+      "method": "No training by default; Enterprise retention control; Business admin retention, 30 day deletion; Compliance API audit log for Enterprise/Edu/Healthcare"
+    },
+    {
+      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "checked_utc": "2027-01-02",
+      "method": "No training on commercial product inputs/outputs by default; feedback/opt-in exception"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Claude and ChatGPT business seat prices as listed",
+      "source": "https://claude.com/pricing; https://openai.com/business/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "30x20+10x100=1,600; 40x20=800",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Neither page lists file size limits",
+      "source": "https://claude.com/pricing; https://openai.com/business/pricing",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/chatgpt-alternatives/",
+    "/ai/enterprise-ai-data-training/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "claude-pricing",
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "key": "chatgpt-pricing",
+      "url": "https://openai.com/business/pricing"
+    }
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

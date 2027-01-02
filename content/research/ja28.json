@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "content_id": "JA28",
+  "slug": "/cybersecurity/dmarc-policy/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "en",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "dmarc policy",
+      "search_volume": 1000,
+      "seo_difficulty": 63,
+      "cpc": 3.81
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.digicert.com/blog/dmarc-quarantine-reject-policy",
+      "notes": "Vendor blog; no RFC 9989 update"
+    },
+    {
+      "url": "https://support.google.com/a/answer/10032473",
+      "notes": "Google rollout; provider-specific, no report field guide"
+    },
+    {
+      "url": "https://wpmailsmtp.com/dmarc-policy-none-quarantine-and-reject/",
+      "notes": "Plugin vendor; relies on pct"
+    },
+    {
+      "url": "https://powerdmarc.com/dmarc-policy/",
+      "notes": "Vendor; no t/np tags"
+    },
+    {
+      "url": "https://www.fortra.com/blog/what-is-dmarc-policy-3-types-which-to-use-other-requirements",
+      "notes": "Vendor; no aggregate report field mapping"
+    },
+    {
+      "url": "https://www.valimail.com/blog/what-is-dmarc-enforcement-and-why-is-it-so-important/",
+      "notes": "Vendor; sells enforcement"
+    }
+  ],
+  "competitor_notes": "Gap filled: RFC 9989 (May 2026) pct removal and t/np tags, three-provider requirement table, staged records, RFC 9990 aggregate field table. Competitors still teach pct ramps.",
+  "sources": [
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9989.html",
+      "checked_utc": "2027-01-02",
+      "method": "RFC 9989 May 2026, obsoletes 7489/9091; t tag; adkim/aspf default r; A.6 pct removal; 7.4 staged; 10.1 mailbox controls; rua recommendation"
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-dmarc-dmarcbis/",
+      "checked_utc": "2027-01-02",
+      "method": "DMARCbis became RFC 9989; np, psd tags"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9990.html",
+      "checked_utc": "2027-01-02",
+      "method": "Aggregate report XML elements"
+    },
+    {
+      "url": "https://support.google.com/a/answer/81126",
+      "checked_utc": "2027-01-02",
+      "method": "Gmail >5,000/day; p=none allowed; spam <0.30%; Feb 1 2024"
+    },
+    {
+      "url": "https://senders.yahooinc.com/best-practices/",
+      "checked_utc": "2027-01-02",
+      "method": "Yahoo at least p=none; spam <0.3%; unsubscribe 2 days"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-defender-for-office-365-blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730",
+      "checked_utc": "2027-01-02",
+      "method": "Outlook >5,000/day; at least p=none; May 5 2025; Junk then later rejection"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "RFC 9989 published May 2026, Standards Track, obsoletes RFC 7489 and RFC 9091",
+      "source": "https://www.rfc-editor.org/rfc/rfc9989.html",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "'Operational experience showed that the \"pct\" tag was usually not accurately applied' (A.6); t=y/n roughly pct=0/100",
+      "source": "https://www.rfc-editor.org/rfc/rfc9989.html",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Section 7.4: 'publishing \"p=none\" for at least a month, followed by publishing \"p=quarantine\" for an equally long period'",
+      "source": "https://www.rfc-editor.org/rfc/rfc9989.html",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Microsoft enforcement stage: post body is inconsistent (Junk vs 550 5.7.515 reject); article says Junk first, rejection later; flagged for recheck",
+      "source": "Microsoft Tech Community post",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "RFC 7489 published 2015 as Informational (background knowledge, not re-fetched)",
+      "source": "Not re-fetched; verify at https://www.rfc-editor.org/rfc/rfc7489",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Worked report rows are illustrative, not real data",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cybersecurity/phishing-email-examples/"
+  ],
+  "screenshots_needed": [],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

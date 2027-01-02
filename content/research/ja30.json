@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "content_id": "JA30",
+  "slug": "/cloud-infrastructure/heroku-alternatives/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "en",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "heroku alternatives",
+      "search_volume": 210,
+      "seo_difficulty": 37,
+      "cpc": 30.91
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.digitalocean.com/resources/article/heroku-alternatives",
+      "notes": "Vendor; self-promoting, no same-app pricing"
+    },
+    {
+      "url": "https://www.hostinger.com/tutorials/?p=130598",
+      "notes": "Host vendor; generic list"
+    },
+    {
+      "url": "https://betterstack.com/community/comparisons/heroku-alternatives/",
+      "notes": "No shared workload"
+    },
+    {
+      "url": "https://railway.com/guides/top-five-heroku-alternatives",
+      "notes": "Vendor ranks itself"
+    },
+    {
+      "url": "https://northflank.com/blog/top-heroku-alternatives",
+      "notes": "Vendor; App Runner closure not covered"
+    },
+    {
+      "url": "https://fly.io/learn/heroku-alternatives.md",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: one app priced on each platform with inputs, 1 GB table, App Runner closure (April 30 2026). Cloud SQL not priced.",
+  "sources": [
+    {
+      "url": "https://www.heroku.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Eco $5, Basic $7 0.5GB, Std-1X $25, Std-2X $50 1GB; Essential-0 $5 1GB, -1 $9 10GB, -2 $20"
+    },
+    {
+      "url": "https://render.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Free 512MB; $7 512MB; $25 1CPU 2GB; Postgres $6 256MB, $19 1GB; storage $0.30/GB; Pro $25 flat"
+    },
+    {
+      "url": "https://railway.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Hobby $5 incl $5; Pro $20 incl $20; ~$10/GB RAM, ~$20/vCPU, $0.15/GB volume, $0.05/GB egress"
+    },
+    {
+      "url": "https://docs.fly.io/about/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "512MB $3.69, 1GB $6.70 iad; volume $0.15/GB; MPG Developer $4, Basic $38 + $0.28/GB"
+    },
+    {
+      "url": "https://www.digitalocean.com/pricing/app-platform",
+      "checked_utc": "2027-01-02",
+      "method": "512MiB $5; 1GiB $10 fixed / $12; dev DB $7; free 3 static sites"
+    },
+    {
+      "url": "https://www.digitalocean.com/pricing/managed-databases",
+      "checked_utc": "2027-01-02",
+      "method": "Postgres from $15.15, 1GiB RAM, 10-30GiB"
+    },
+    {
+      "url": "https://cloud.google.com/run/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Tier 1 request: $0.000024 vCPU-s, $0.0000025 GiB-s, $0.40/M; free 180k vCPU-s, 360k GiB-s, 2M req"
+    },
+    {
+      "url": "https://aws.amazon.com/apprunner/pricing/",
+      "checked_utc": "2027-01-02",
+      "method": "$0.007 GB-h provisioned; $0.064 vCPU-h active"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/apprunner/latest/dg/apprunner-availability-change.html",
+      "checked_utc": "2027-01-02",
+      "method": "Closed to new customers April 30 2026; ECS Express Mode recommended (read via search excerpt)"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Totals: Heroku 7+5=12; Render 7+6+0.30=13.30; Railway 5+2+2.50+0.15=9.65 (assumed 0.1 vCPU, 0.25GB DB); Fly 3.69+4=7.69; DO 5+7=12; Cloud Run 100h 1vCPU 0.5GiB: 180,000 billable vCPU-s x 0.000024 = 4.32",
+      "source": "Calculation, illustrative",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Fly.io Developer MPG $4 'includes storage' (limits not read)",
+      "source": "https://docs.fly.io/about/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Docker/buildpack support claims in FAQ and checklist are general knowledge, not re-verified per platform",
+      "source": "Not verified; fact-check needed",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "App Runner closure read from AWS doc search excerpt, not full page fetch",
+      "source": "Recheck",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cloud-infrastructure/cloud-computing-statistics/",
+    "/cloud-infrastructure/kubernetes-alternatives/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "heroku-pricing",
+      "url": "https://www.heroku.com/pricing"
+    },
+    {
+      "key": "render-pricing",
+      "url": "https://render.com/pricing"
+    },
+    {
+      "key": "railway-pricing",
+      "url": "https://railway.com/pricing"
+    },
+    {
+      "key": "flyio-pricing",
+      "url": "https://docs.fly.io/about/pricing"
+    },
+    {
+      "key": "digitalocean-app-platform-pricing",
+      "url": "https://www.digitalocean.com/pricing/app-platform"
+    },
+    {
+      "key": "google-cloud-run-pricing",
+      "url": "https://cloud.google.com/run/pricing"
+    },
+    {
+      "key": "aws-app-runner-pricing",
+      "url": "https://aws.amazon.com/apprunner/pricing/"
+    }
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

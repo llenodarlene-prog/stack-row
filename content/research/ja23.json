@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "content_id": "JA23",
+  "slug": "/developer-data/snowflake-vs-databricks/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "snowflake vs databricks",
+      "search_volume": 1900,
+      "seo_difficulty": 38,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.snowflake.com/en/snowflake-vs-databricks",
+      "notes": "Vendor page, favors Snowflake"
+    },
+    {
+      "url": "https://www.databricks.com/databricks-vs-snowflake",
+      "notes": "Vendor page, favors Databricks"
+    },
+    {
+      "url": "https://www.flexera.com/blog/finops/snowflake-vs-databricks/",
+      "notes": "Architecture focus; no same-job pricing"
+    },
+    {
+      "url": "https://datacamp.com/blog/databricks-vs-snowflake",
+      "notes": "Feature overview"
+    },
+    {
+      "url": "https://www.eweek.com/big-data-and-analytics/snowflake-vs-databricks",
+      "notes": "Feature comparison"
+    },
+    {
+      "url": "https://estuary.dev/blog/databricks-vs-snowflake/",
+      "notes": "Vendor blog overview"
+    }
+  ],
+  "competitor_notes": "None price one documented job on both platforms with inputs shown or flag VM exclusion on classic DBUs. Gap filled: nightly job in Azure East US 2 priced on credits vs serverless SQL DBUs, with sensitivity.",
+  "sources": [
+    {
+      "url": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked_utc": "2027-01-02",
+      "method": "Effective Dec 29, 2026; Table 2(a) on-demand credit AWS US East and Azure East US 2: $2/$3/$4/$6; 60-second minimum; cloud services 10% adjustment; AI Credits"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+      "checked_utc": "2027-01-02",
+      "method": "Gen1 XS 1, S 2, M 4, L 8 credits/hour; per-second, 60-second minimum"
+    },
+    {
+      "url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus2'",
+      "checked_utc": "2027-01-02",
+      "method": "Premium Jobs Compute $0.30/DBU; Premium Serverless SQL $0.70/DBU; All-purpose $0.55; Automated Serverless $0.45"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/resources/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Serverless SQL Medium 24 DBU/hour (2X-Small 4 ... 4X-Large 528)"
+    },
+    {
+      "url": "https://www.databricks.com/product/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Data engineering from $0.15/DBU; warehousing from $0.22; interactive from $0.40"
+    },
+    {
+      "url": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked_utc": "2027-01-02",
+      "method": "Classic: pay separately for instances; serverless inclusive of instance costs"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Snowflake 4 credits x 2 h x $3 = $24/night, $720/30 nights",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Databricks 24 DBU x 2 h x $0.70 = $33.60/night, $1,008/30; 80 min = $22.40; Snowflake Standard $16",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Example is illustrative; assumes equal run time; excludes storage and transfer",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/data-observability-tools/",
+    "/ai/snowflake-ai-compute-costs/",
+    "/developer-data/etl-vs-elt/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "snowflake-pricing",
+      "url": "https://www.snowflake.com/en/pricing-options/"
+    },
+    {
+      "key": "databricks-pricing",
+      "url": "https://www.databricks.com/product/pricing"
+    }
+  ],
+  "unverified": [
+    "snowflake.com/en/pricing-options returned 403; rates taken from the consumption table PDF",
+    "Databricks AWS per-SKU $/DBU not readable (JS table); Azure retail API used instead",
+    "Serverless SQL warehouse billing increment not confirmed",
+    "Databricks 'start larger and size down' sizing advice taken from search summary of Databricks warehouse sizing docs; confirm wording"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}

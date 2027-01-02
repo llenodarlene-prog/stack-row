@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "content_id": "JA24",
+  "slug": "/business-technology/docusign-alternatives/",
+  "status": "draft-ready",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-02",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2027-01-02",
+      "keyword": "docusign alternatives",
+      "search_volume": 1600,
+      "seo_difficulty": 31,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://zapier.com/blog/docusign-alternatives",
+      "notes": "Feature list; no team-size cost table"
+    },
+    {
+      "url": "https://www.jotform.com/blog/docusign-alternatives/",
+      "notes": "Vendor listicle favoring Jotform Sign"
+    },
+    {
+      "url": "https://www.capterra.com/p/121506/Docusign/alternatives/",
+      "notes": "Review aggregator"
+    },
+    {
+      "url": "https://clickup.com/blog/docusign-alternatives/",
+      "notes": "Vendor listicle"
+    },
+    {
+      "url": "https://juro.com/learn/docusign-alternatives",
+      "notes": "Vendor page favoring Juro"
+    },
+    {
+      "url": "https://signeasy.com/blog/business/docusign-alternatives",
+      "notes": "Vendor listicle"
+    }
+  ],
+  "competitor_notes": "Pages list tools and starting prices but do not compute cost and envelope allowance at fixed team sizes. Gap filled: 3/10/25 user table with envelope pools.",
+  "sources": [
+    {
+      "url": "https://ecom.docusign.com/plans-and-pricing/esignature",
+      "checked_utc": "2027-01-02",
+      "method": "Personal $11, Standard $30, Business Pro $45 per user/month annual billed monthly; 100 envelopes/user/year; up to 50 users; monthly 10/user/month"
+    },
+    {
+      "url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Essentials $15 monthly / $10.05 yearly; Standard $25 monthly / $17.50 yearly, 2+ users; Premium quote 5+; unlimited signature requests"
+    },
+    {
+      "url": "https://www.pandadoc.com/pricing/",
+      "checked_utc": "2027-01-02",
+      "method": "Starter $19/$35; Business $49/$65; Enterprise quote; free 5 docs/month; API docs need credits"
+    },
+    {
+      "url": "https://www.adobe.com/acrobat/pricing/business.html",
+      "checked_utc": "2027-01-02",
+      "method": "Acrobat Standard teams $16.99, Pro teams $23.99/license/month annual; no e-sign limits stated"
+    },
+    {
+      "url": "https://www.zoho.com/sign/pricing.html",
+      "checked_utc": "2027-01-02",
+      "method": "No prices rendered; Free 1 user 5/month; Standard 25/user/month; Professional, Enterprise unlimited"
+    },
+    {
+      "url": "https://www.signnow.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "Redirected to checkout page with no plan details"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Cost table = per-user annual price x 3/10/25; Docusign envelopes 100 x users; Zoho 25 x users x 12",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Dropbox 17.50/30 = 58.3% of Docusign Standard",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Example is illustrative, list prices, annual billing, before tax",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/business-technology/b2b-tech-statistics/",
+    "/business-technology/best-document-management-software/"
+  ],
+  "screenshots_needed": [
+    {
+      "key": "docusign-pricing",
+      "url": "https://ecom.docusign.com/plans-and-pricing/esignature"
+    },
+    {
+      "key": "dropbox-sign-pricing",
+      "url": "https://sign.dropbox.com/products/dropbox-sign/pricing"
+    },
+    {
+      "key": "pandadoc-pricing",
+      "url": "https://www.pandadoc.com/pricing/"
+    },
+    {
+      "key": "adobe-acrobat-sign-pricing",
+      "url": "https://www.adobe.com/acrobat/pricing/business.html"
+    },
+    {
+      "key": "zoho-sign-pricing",
+      "url": "https://www.zoho.com/sign/pricing.html"
+    },
+    {
+      "key": "signnow-pricing",
+      "url": "https://www.signnow.com/pricing"
+    }
+  ],
+  "unverified": [
+    "SignNow prices and limits",
+    "Zoho Sign US prices",
+    "Adobe Acrobat e-signature transaction limits",
+    "Docusign envelope definition (multi-document) not confirmed; removed from copy"
+  ],
+  "fact_check": {
+    "status": "pending"
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "corrections": []
+}
