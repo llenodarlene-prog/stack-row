@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "content_id": "J03",
+  "slug": "/cloud-infrastructure/vmware-alternatives/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "vmware alternatives",
+      "search_volume": 1300,
+      "seo_difficulty": 34,
+      "cpc_usd": 33.08,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://northflank.com/blog/best-vmware-alternatives-in-2026",
+      "position": 2,
+      "notes": "Apr 27 2026; generic migration; no licensing units; AHV described as per-node subscription, conflicts with Nutanix"
+    },
+    {
+      "url": "https://platform9.com/vmware-alternative/",
+      "position": 5,
+      "notes": "Vendor page"
+    },
+    {
+      "url": "https://www.sangfor.com/blog/cloud-and-infrastructure/best-vmware-alternatives-2026",
+      "position": 6,
+      "notes": "Vendor guide"
+    },
+    {
+      "url": "https://www.zmanda.com/blog/vmware-alternatives-comparison/",
+      "position": 8,
+      "notes": "Nov 27 2026; vague migration tooling; no licence math; backup vendor pitch"
+    },
+    {
+      "url": "https://www.scalecomputing.com/best-vmware-alternative-switch-to-scale-computing",
+      "position": 9,
+      "notes": "Vendor page"
+    }
+  ],
+  "competitor_notes": "SERP 2026-10-09. Gap filled: licensing unit per platform from vendor pages, documented import paths with stated limits, three-node licence worked example, pilot test list. Broadcom 16-core minimum not cited: KB 313548 not readable.",
+  "sources": [
+    {
+      "url": "https://blogs.vmware.com/cloud-foundation/2024/01/22/vmware-end-of-availability-of-perpetual-licensing-and-saas-services/",
+      "checked_utc": "2026-12-30",
+      "method": "VMware notice dated 2024-01-22"
+    },
+    {
+      "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Per-socket prices EUR 120/370/550/1100 net"
+    },
+    {
+      "url": "https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE",
+      "checked_utc": "2026-12-30",
+      "method": "Edited 2026-12-18; ESXi 6.5-8.0; limits"
+    },
+    {
+      "url": "https://pve.proxmox.com/wiki/High_Availability",
+      "checked_utc": "2026-12-30",
+      "method": "3 nodes, ~2 min failover, no lockstep FT"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview",
+      "checked_utc": "2026-12-30",
+      "method": "Updated 2026-02-24"
+    },
+    {
+      "url": "https://www.nutanix.com/products/ahv",
+      "checked_utc": "2026-12-30",
+      "method": "Licensing and HA wording; Move"
+    },
+    {
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization",
+      "checked_utc": "2026-12-30",
+      "method": "Operator included with OpenShift"
+    },
+    {
+      "url": "https://developers.redhat.com/products/mtv/overview",
+      "checked_utc": "2026-12-30",
+      "method": "VMware source; warm migration"
+    },
+    {
+      "url": "https://docs.xcp-ng.org/installation/migrate-to-xcp-ng/",
+      "checked_utc": "2026-12-30",
+      "method": "Updated 2026-10-11; V2V limits"
+    },
+    {
+      "url": "https://www.vates.tech/en/pricing-and-support/",
+      "checked_utc": "2026-12-30",
+      "method": "Plan prices; currency ambiguous"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Worked example: 6x370=2220; 6x550=3300; 6x1100=6600; Vates Pro 3x1000=3000; Essential flat 2000",
+      "source": "Calculation from pricing pages",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Scale Computing SC//HyperCore is KVM-based and combines compute, storage and virtualization; page states no licensing unit, price or VMware import tool",
+      "source": "https://www.scalecomputing.com/sc-hypercore",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Proxmox Community tier is for non-production use without enterprise support; prices EUR 120/370/550/1,100 per socket/yr (re-verified by QA pass)",
+      "source": "https://www.proxmox.com/en/products/proxmox-virtual-environment/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Vates Pro 1,000/host minimum 3 hosts; Enterprise 1,800/host minimum 4 hosts; Essential 2,000 and Essential+ 4,000 up to 3 hosts",
+      "source": "https://www.vates.tech/en/pricing-and-support/",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cloud-infrastructure/aws-vs-azure/",
+    "/cloud-infrastructure/private-cloud/",
+    "/cloud-infrastructure/cloud-computing-statistics/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "G2: meta description trimmed from 183 to 150 characters."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #2: added Scale Computing paragraph with external link; excluded from table because no licensing unit or price is published. Not added to featured_tools (no screenshot yet)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #4: labeled Proxmox Community as non-production use."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #5: stated Vates Pro minimum 3 hosts and Enterprise minimum 4; noted a 3-host cluster cannot buy Enterprise."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #3 skipped: adding kubernetes-alternatives would make 4 internal links; swapping private-cloud risks its inbound-link count. Owner decision."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #6 (per-platform migration effort row) not added: no verified effort data. QA2 #7 screenshots skipped."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public product pages. No hands-on testing claimed."
+}

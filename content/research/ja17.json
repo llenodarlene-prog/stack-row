@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "content_id": "JA17",
+  "slug": "/ai/llm-evaluation-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-11",
+      "keyword": "llm evaluation tools",
+      "search_volume": 110,
+      "seo_difficulty": 36,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://github.com/confident-ai/deepeval",
+      "notes": "Vendor OSS"
+    },
+    {
+      "url": "https://www.confident-ai.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.databricks.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.evidentlyai.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.datadoghq.com",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: metric-type and workflow table; documented CI regression example labelled not run. MLflow docs page empty; excluded. Ragas metric names not confirmed; only described generally. Confident AI and Promptfoo hosted pricing not read.",
+  "sources": [
+    {
+      "url": "https://github.com/confident-ai/deepeval",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0; install; test run; metrics"
+    },
+    {
+      "url": "https://docs.ragas.io/en/stable/",
+      "checked_utc": "2027-01-01",
+      "method": "LLM-driven metrics"
+    },
+    {
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0"
+    },
+    {
+      "url": "https://github.com/promptfoo/promptfoo",
+      "checked_utc": "2027-01-01",
+      "method": "MIT; part of OpenAI"
+    },
+    {
+      "url": "https://www.evidentlyai.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0; 100+ metrics"
+    },
+    {
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "checked_utc": "2027-01-01",
+      "method": "Evaluator types; CI"
+    },
+    {
+      "url": "https://www.langchain.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Developer free 5k traces; Plus $39"
+    },
+    {
+      "url": "https://www.braintrust.dev/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Starter free; Pro $249"
+    },
+    {
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/",
+      "checked_utc": "2027-01-02",
+      "method": "reference metrics"
+    },
+    {
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/model-graded/",
+      "checked_utc": "2027-01-02",
+      "method": "llm-rubric"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "DeepEval is Apache 2.0; QuickStart test_ai_agent.py (LLMTestCase, GEval Correctness threshold 0.5, assert_test) and 'deepeval test run test_ai_agent.py' reproduced verbatim from README; OPENAI_API_KEY needed only for default judge",
+      "source": "https://github.com/confident-ai/deepeval",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Ragas metrics list includes Factual Correctness, Exact Match, Context Recall",
+      "source": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Promptfoo model-graded assertions include llm-rubric and g-eval; quote 'send selected prompts, outputs, references, or context to a configured judge'",
+      "source": "https://www.promptfoo.dev/docs/configuration/expected-outputs/model-graded/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Promptfoo README: 'is now part of OpenAI' and 'remains open source and MIT licensed'",
+      "source": "https://github.com/promptfoo/promptfoo (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Braintrust Starter $0: 1 GB, 10K scores, 14 days, 1 human review score per project; Pro $249: 5 GB, 50K scores, 30 days, unlimited human review",
+      "source": "https://www.braintrust.dev/pricing (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "LangSmith Developer $0, 1 seat, up to 5k base traces/mo; Plus $39 per seat/mo, 10k base traces",
+      "source": "https://www.langchain.com/pricing",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/ai-governance-tools/",
+    "/ai/best-ai-agent-platform/"
+  ],
+  "screenshots_needed": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added verbatim DeepEval README test file and run command to the documented example; still labelled documented, not run. No CI YAML added because the README gives none (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Promptfoo LLM-as-judge cell updated from model-graded assertion docs (QA2 #2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Ragas reference-based cell updated from metrics page; human review and CI remain not stated (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Braintrust Starter '1 human review score per project' in KT, table and Braintrust section (QA2 #4)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added claim rows (QA2 #5). Meta description trimmed from 182 to 155 characters (G2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}

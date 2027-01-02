@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "content_id": "J06",
+  "slug": "/business-technology/asana-alternatives/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "asana alternatives",
+      "search_volume": 480,
+      "seo_difficulty": 33,
+      "cpc_usd": 29.56,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.teamwork.com/blog/asana-alternatives/",
+      "position": 2,
+      "notes": "Vendor list, client-work angle"
+    },
+    {
+      "url": "https://www.reddit.com/r/Asana/comments/1hw68fn/asana_alternatives/",
+      "position": 3,
+      "notes": "Forum; reasons for leaving"
+    },
+    {
+      "url": "https://zapier.com/blog/asana-alternatives/",
+      "position": 4,
+      "notes": "Updated 2026-10-05; 11 tools; no migration fidelity or seat steps"
+    },
+    {
+      "url": "https://thedigitalprojectmanager.com/tools/asana-alternative/",
+      "position": 5,
+      "notes": "Blocked (403); not reviewed"
+    },
+    {
+      "url": "https://www.notion.com/help/asana",
+      "notes": "Primary import documentation, supplementary review"
+    }
+  ],
+  "competitor_notes": "SERP 2026-11-29. Gap filled: dated price table from vendor pages confirmed by screenshots, seat-step effect, 15-user annual cost table, documented import scope and limits, migration checklist. ClickUp and Wrike import docs not readable; stated as unverified.",
+  "sources": [
+    {
+      "url": "https://asana.com/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Starter 10.99/13.49, Advanced 24.99/30.49; seat steps; no refunds"
+    },
+    {
+      "url": "https://clickup.com/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Core 9, Business 17 yearly; free caps"
+    },
+    {
+      "url": "https://www.wrike.com/price/",
+      "checked_utc": "2026-12-30",
+      "method": "Team 10 (2-15), Business 25 (5-200); seat groups"
+    },
+    {
+      "url": "https://www.smartsheet.com/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Pro 9, Business 19 yearly, screenshot confirmed"
+    },
+    {
+      "url": "https://www.notion.com/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Plus 10, Business 20 yearly, screenshot confirmed"
+    },
+    {
+      "url": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Free 10 users; price varies by team size; usage billing from 2026-12-03"
+    },
+    {
+      "url": "https://www.teamwork.com/pricing/",
+      "checked_utc": "2026-12-30",
+      "method": "Basics 9.99 min 3, Accelerate 24.99 min 5; free 5 users"
+    },
+    {
+      "url": "https://www.notion.com/help/asana",
+      "checked_utc": "2026-12-30",
+      "method": "Import scope and limits"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "15-user annual costs and 32-vs-40 seat example computed from listed prices",
+      "source": "Calculation",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Wrike Business and above only available as annual subscriptions",
+      "source": "https://www.wrike.com/price/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Wrike Team $10 (2-15 users), Business $25 (5-200 users), billed annually",
+      "source": "https://www.wrike.com/price/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Jira: 'Usage-based billing starts December 3, 2026.'",
+      "source": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/business-technology/cloud-based-project-management-software/",
+    "/saas/project-portfolio-management-software/",
+    "/business-technology/b2b-tech-statistics/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Wrike annual-only rule for Business and above (Wrike FAQ)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Reworded and verified Atlassian usage-based billing date (Jira pricing page); added claim row."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "ClickUp Asana import help returned 403; gap left as stated in copy."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public pricing pages. No hands-on testing claimed."
+}

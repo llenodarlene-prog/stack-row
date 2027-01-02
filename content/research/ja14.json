@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "content_id": "JA14",
+  "slug": "/developer-data/terraform-vs-pulumi/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-04",
+      "keyword": "terraform vs pulumi",
+      "search_volume": 210,
+      "seo_difficulty": 38,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.pulumi.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://platformengineering.org",
+      "notes": "Comparison"
+    },
+    {
+      "url": "https://spacelift.io",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://www.env0.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://blog.gitguardian.com",
+      "notes": "Comparison"
+    }
+  ],
+  "competitor_notes": "Gap filled: licence and state table from licence files, managed pricing worked example, same stack in HCL and TypeScript (illustrative code, not executed), migration. OpenTofu code licence not stated on pages read, so described as open source Linux Foundation project only. IBM acquisition date not found; only licensor named. HCP free tier unconfirmed; not stated.",
+  "sources": [
+    {
+      "url": "https://www.hashicorp.com/en/blog/hashicorp-adopts-business-source-license",
+      "checked_utc": "2027-01-01",
+      "method": "2023-08-10"
+    },
+    {
+      "url": "https://github.com/hashicorp/terraform/blob/main/LICENSE",
+      "checked_utc": "2027-01-01",
+      "method": "BSL 1.1, 1.6.0+, IBM, 4-year change"
+    },
+    {
+      "url": "https://opentofu.org/faq/",
+      "checked_utc": "2027-01-01",
+      "method": "Fork reason; state compat 1.5.x"
+    },
+    {
+      "url": "https://opentofu.org/",
+      "checked_utc": "2027-01-01",
+      "method": "Linux Foundation; state encryption 1.7"
+    },
+    {
+      "url": "https://github.com/pulumi/pulumi/blob/master/LICENSE",
+      "checked_utc": "2027-01-01",
+      "method": "Apache 2.0"
+    },
+    {
+      "url": "https://www.pulumi.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free, Essentials 40, Pro 400"
+    },
+    {
+      "url": "https://www.hashicorp.com/en/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "0.10/0.47/0.99 per resource"
+    },
+    {
+      "url": "https://www.pulumi.com/docs/iac/concepts/state-and-backends/",
+      "checked_utc": "2027-01-01",
+      "method": "Backends"
+    },
+    {
+      "url": "https://www.pulumi.com/docs/iac/adopting-pulumi/migrating-to-pulumi/from-terraform/",
+      "checked_utc": "2027-01-01",
+      "method": "convert/import; 90-95% claim"
+    },
+    {
+      "url": "https://developer.hashicorp.com/terraform/language/state/remote",
+      "checked_utc": "2027-01-01",
+      "method": "Backends, locking"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "500x0.10=50; 500x0.47=235; 2000x0.10=200; 2000x0.47=940",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Pulumi Essentials $40/month, 40 credits, 500 resources included; overage $0.00025/resource-hour ($0.1825/month)",
+      "source": "https://www.pulumi.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Pulumi Pro $400/month, 400 credits, 2,000 resources included; overage from $0.0005/resource-hour ($0.365/month)",
+      "source": "https://www.pulumi.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "HCP Terraform Essentials $0.10, Standard $0.47, Premium $0.99 per resource/month \"starting at\" (verified QA pass 2)",
+      "source": "https://www.hashicorp.com/en/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "\"s3.BucketV2 has been deprecated in favor of s3.Bucket\" (pulumi-aws v7.58.0)",
+      "source": "https://www.pulumi.com/registry/packages/aws/api-docs/s3/bucketv2/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "OpenTofu licensed under Mozilla Public License v2.0",
+      "source": "https://github.com/opentofu/opentofu",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Pulumi converter \"90-95% of the code without any TODOs\" (vendor claim, labelled)",
+      "source": "https://www.pulumi.com/docs/iac/adopting-pulumi/migrating-to-pulumi/from-terraform/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "40 + 1500 x 0.1825 = 313.75",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/ci-cd-tools/",
+    "/developer-data/devops-tools-for-automation/",
+    "/developer-data/developer-productivity-statistics/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: Pulumi included resources reworded with hourly overage rates; added Essentials-with-overage option at 2,000 resources ($313.75); Pulumi snippet updated from deprecated BucketV2/BucketVersioningV2 to Bucket/BucketVersioning per registry v7.58.0 and labelled illustrative, not run; OpenTofu license named MPL 2.0; meta trimmed. State backend cost line not added (no verified current S3 price fetched)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-01. Code samples illustrative, not executed. No hands-on testing claimed.",
+  "screenshots_needed": [],
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}
