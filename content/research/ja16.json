@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "JA16",
   "slug": "/developer-data/product-analytics-tools/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2027-01-01",
   "keyword_queries": [
@@ -147,10 +147,14 @@
   ],
   "screenshots_needed": [],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
   },
   "corrections": [
     {
@@ -186,6 +190,6 @@
       "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
   "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

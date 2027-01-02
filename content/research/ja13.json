@@ -2,7 +2,7 @@
   "schema": 1,
   "content_id": "JA13",
   "slug": "/cybersecurity/cloud-backup-small-business/",
-  "status": "in_progress",
+  "status": "verified",
   "required_seo_tool": "Ubersuggest",
   "research_date_utc": "2027-01-01",
   "keyword_queries": [
@@ -136,10 +136,14 @@
     "/cybersecurity/ransomware-statistics/"
   ],
   "fact_check": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
   },
   "qa": {
-    "status": "pending"
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
   },
   "corrections": [
     {
@@ -155,7 +159,7 @@
       "change": "Added captioned screenshots and featured image. Acronis annual starting prices $85/$109/$129 USD added from owner capture 2027-01-02."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
   "screenshots_needed": [],
   "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }
