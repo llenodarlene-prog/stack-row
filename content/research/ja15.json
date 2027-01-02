@@ -138,6 +138,10 @@
     {
       "date_utc": "2027-01-02",
       "change": "Added captioned screenshots and featured image. Bitdefender $269.49 for 10 devices/1 yr and ESET Core $233.32 (5 devices), Premium $1,030 (10 devices) added from owner captures 2027-01-02. Earlier removed ESET $216 was the guided onboarding add-on, not a plan price."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "SentinelOne Complete $179.99 and Commercial $229.99 per endpoint per year added, and Huntress OS coverage added from the Huntress supported OS KB, both from owner captures 2027-01-02."
     }
   ],
   "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",

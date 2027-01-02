@@ -140,6 +140,10 @@
     {
       "date_utc": "2027-01-02",
       "change": "Added vendor price claim rows; Zoho per-user prices not verifiable in page text this pass."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Zoho Projects ($4/$9/$14 annual, $5/$10/$15 monthly) and Basecamp ($29/$79/$99/$199) rechecked against owner captures 2027-01-02; no change needed."
     }
   ],
   "approval_note": "Owner approved scheduling on 2027-01-01. Screenshots are own captures of public pricing pages. No hands-on testing claimed."
