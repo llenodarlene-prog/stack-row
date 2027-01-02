@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "content_id": "JA13",
+  "slug": "/cybersecurity/cloud-backup-small-business/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-05",
+      "keyword": "cloud backup for small business",
+      "search_volume": 210,
+      "seo_difficulty": 29,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.experte.com",
+      "notes": "Consumer-style list"
+    },
+    {
+      "url": "https://www.pcmag.com",
+      "notes": "2027 picks"
+    },
+    {
+      "url": "https://www.veeam.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.zmanda.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://www.msp360.com",
+      "notes": "Vendor blog"
+    }
+  ],
+  "competitor_notes": "Gap filled: coverage table, immutability and retention from docs, 20-person cost table, restore checklist. Carbonite, Veeam, MSP360, Dropsuite pages failed (404/403); excluded. IDrive monthly tier prices shown as ambiguous pairs; not quoted, only add-on prices used. Acronis per-device prices not shown.",
+  "sources": [
+    {
+      "url": "https://www.backblaze.com/cloud-backup/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Business 99/yr; 1-year versions; restores"
+    },
+    {
+      "url": "https://www.backblaze.com/cloud-storage/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "6.95/TB/mo; egress"
+    },
+    {
+      "url": "https://www.backblaze.com/docs/cloud-storage-object-lock",
+      "checked_utc": "2027-01-01",
+      "method": "1-3,000 days; modes; no cost"
+    },
+    {
+      "url": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Server 5/mo; M365 and Workspace 20/seat/yr; overage 0.50/GB; BAA"
+    },
+    {
+      "url": "https://www.acronis.com/en-us/products/cyber-protect/purchasing/",
+      "checked_utc": "2027-01-01",
+      "method": "Editions, packs of 5, 250/50 GB"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-01",
+      "method": "0.15/GB; retention; not immutable deletion; updated 2026-12-16"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/servicesagreement",
+      "checked_utc": "2027-01-01",
+      "method": "Section 6b backup quote; effective 2026-09-30"
+    },
+    {
+      "url": "https://www.cisa.gov/stopransomware",
+      "checked_utc": "2027-01-01",
+      "method": "Offline encrypted backups quote"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "20x99=1,980; 2x6.95x12=166.80; 5x12=60; 20x20=400; 500x0.15x12=900",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "IDrive Business 2.5 TB: $55.99/month first year, $79.99/month standard (yearly plan)",
+      "source": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "IDrive server add-on $5/month/server \"Available as add-on with Mini, Personal and Team plans\"",
+      "source": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "IDrive Microsoft 365 and Google Workspace backup $20/seat/year; overage $0.50/GB (verified QA pass 2)",
+      "source": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Microsoft 365 Backup $0.15/GB/month, restores free; retention OneDrive/SharePoint 3 or 6 months or 1-10 years, Exchange 3/6 months, 1 or 2 years; \"follows that definition except for disallowing deletion\"",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Median restore \"up to 1-3 TB per hour\" for up to 1,000 average-sized accounts",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Entra Backup and Recovery Premium (public preview) $0.025 per protected object per month",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "CISA \"offline, encrypted backups\"",
+      "source": "https://www.cisa.gov/stopransomware",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "55.99x12=671.88; 79.99x12=959.88; A=1980+166.80+900=3046.80; B=671.88+400=1071.88 / 959.88+400=1359.88",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cybersecurity/windows-backup-software/",
+    "/cybersecurity/ransomware-statistics/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: removed incorrect IDrive server add-on row (add-on is for Mini, Personal and Team, not Business); added IDrive Business 2.5 TB base tier and two option totals (A $3,046.80 + software quote; B $1,071.88 yr1 / $1,359.88 yr2); added Entra preview coverage and Microsoft restore-speed attribution; CISA body link; meta trimmed."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Acronis annual starting prices $85/$109/$129 USD added from owner capture 2027-01-02."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
+  "screenshots_needed": [],
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}

@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "content_id": "JA12",
+  "slug": "/saas/usage-based-vs-seat-based-pricing/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-04",
+      "keyword": "usage based pricing",
+      "search_volume": 210,
+      "seo_difficulty": 31,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.m3ter.com/blog/saas-usage-based-pricing",
+      "notes": "2026-04-13; qualitative, no break-even"
+    },
+    {
+      "url": "https://stigg.io",
+      "notes": "Seller guide"
+    },
+    {
+      "url": "https://www.salesforce.com",
+      "notes": "Seller guide"
+    },
+    {
+      "url": "https://stripe.com",
+      "notes": "Seller guide"
+    },
+    {
+      "url": "https://www.getlago.com/blog/usage-based-pricing",
+      "notes": "Updated 2026-07-30; illustrative hybrids, no break-even"
+    }
+  ],
+  "competitor_notes": "Gap filled: dated public price units, buyer SMS cost, seller break-even, forecasting steps. Snowflake 403; Cursor redirected; OpenAI API token prices not on page read. Twilio toll-free carrier cells unverified, not used.",
+  "sources": [
+    {
+      "url": "https://www.twilio.com/en-us/sms/pricing/us",
+      "checked_utc": "2027-01-02",
+      "method": "0.0093/segment (rechecked 2027-01-02; was 0.0083); AT&T 0.0035"
+    },
+    {
+      "url": "https://www.salesforce.com/sales/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Pro Suite $100 annual"
+    },
+    {
+      "url": "https://github.com/features/copilot/plans",
+      "checked_utc": "2027-01-01",
+      "method": "Pro $10, $15 credits, 1 credit $0.01"
+    },
+    {
+      "url": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Usage billing from 2026-12-03; Standard 8.48"
+    },
+    {
+      "url": "https://openai.com/api/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Business Standard seat $20 annual; credits pooled to $500"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "50,000 x (0.0093+0.0035)=640; 30/0.10=300",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Jira Standard $8.48 per user/month",
+      "source": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "\"Usage-based billing starts December 3, 2026.\"",
+      "source": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Copilot Pro $10/user/month; $10 base + $5 flex credits; \"1 AI credit = $0.01 USD\"; extra credits $0.01 each",
+      "source": "https://github.com/features/copilot/plans",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Twilio US SMS $0.0093/segment; AT&T long code carrier fee $0.0035 (verified in QA pass 2)",
+      "source": "https://www.twilio.com/en-us/sms/pricing/us",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Salesforce Pro Suite $100/user/month billed annually (verified in QA pass 2 under j01)",
+      "source": "https://www.salesforce.com/sales/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Copilot example: 3,000-1,500=1,500 x 0.01=15; 10+15=25; 25/10=2.5",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/saas/saas-statistics-revenue-adoption/",
+    "/tools/arr-mrr-calculator/",
+    "/saas/saas-management-platforms/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-01"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA pass: Twilio US SMS rose to $0.0093; example total $590 to $640. ChatGPT Business row removed (no recorded source). Keyword set to usage-based pricing; title and H2 updated."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: body links added for Salesforce and Jira pricing; Jira $8.48 and Dec 3, 2026 usage billing verified; added Copilot light vs heavy user example ($10 vs $25); FAQ break-even answer corrected; KT credit wording matched to page; description hyphenated."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-01. No hands-on testing claimed; seller example labelled hypothetical.",
+  "ubersuggest_keyword_form": "usage based pricing (Ubersuggest form); prose and primary_keyword use the hyphenated \"usage-based pricing\""
+}

@@ -64,15 +64,17 @@ for (const item of plan) {
   }
 }
 
-// Hub-and-spoke silos. A silo is a top-level folder; its pillar is the plan
-// item with role Hub (or Bridge) in that folder. Body links are counted from
+// Hub-and-spoke silos. A silo is a top-level folder, or a named sub-silo when
+// a plan item sets "silo" (used to split a broad folder without moving URLs);
+// its pillar is the plan item with role Hub (or Bridge) in that silo. Body links are counted from
 // the markdown, so navigation, cards and coverage tables do not satisfy them.
 const bodies = new Map();
 for (const item of plan) {
   const { metadata, body } = await readContent(`content/posts/${item.id.toLowerCase()}.md`).catch(() => ({ metadata: {}, body: '' }));
   if (metadata.draft === false) bodies.set(item.slug, { item, links: new Set([...body.matchAll(/\]\((\/[^)#\s]*)/g)].map(match => match[1])) });
 }
-const folder = slug => slug.split('/')[1];
+const planBySlug = new Map(plan.map(item => [item.slug, item]));
+const folder = slug => { const item = planBySlug.get(slug); return item && item.silo ? `${slug.split('/')[1]}:${item.silo}` : slug.split('/')[1]; };
 const pillars = new Map(plan.filter(item => ['Hub', 'Bridge'].includes(item.role)).map(item => [folder(item.slug), item]));
 for (const [slug, { item, links }] of bodies) {
   const pillar = pillars.get(folder(slug));

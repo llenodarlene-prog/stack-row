@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "content_id": "J04",
+  "slug": "/ai/ai-governance-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "ai governance tools",
+      "search_volume": 1000,
+      "seo_difficulty": 35,
+      "cpc_usd": 79.92,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.splunk.com/en_us/blog/learn/ai-governance-platforms.html",
+      "position": 2,
+      "notes": "Dated Aug 20 2025 despite 2026 title; no vendors, no framework mapping, no pricing"
+    },
+    {
+      "url": "https://konghq.com/blog/enterprise/ai-governance-tools-and-platforms-guide",
+      "position": 3,
+      "notes": "Vendor guide; not read in full"
+    },
+    {
+      "url": "https://www.ibm.com/solutions/ai-governance",
+      "position": 5,
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.reco.ai/compare/ai-governance-tools",
+      "position": 6,
+      "notes": "Dec 16 2026; vendor lists itself first; no per-framework evidence section"
+    },
+    {
+      "url": "https://www.onetrust.com/solutions/ai-governance/",
+      "position": 8,
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "SERP 2026-11-15. Gap filled: requirement-to-capability matrix by NIST function and EU AI Act duty, dated EU timeline after the AI Omnibus, Purview scope limit, inventory worked example. ISO/IEC 42001 page blocked (403); only vendor-listed support is stated. ServiceNow page blocked; not included. Reco's third-party price claims not used.",
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "checked_utc": "2026-12-30",
+      "method": "PDF text extracted: January 2023; four functions quote"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "checked_utc": "2026-12-30",
+      "method": "PDF text extracted: July 2024"
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "checked_utc": "2026-12-30",
+      "method": "Commission page updated 2026-11-27; dates and AI Omnibus"
+    },
+    {
+      "url": "https://artificialintelligenceact.eu/implementation-timeline/",
+      "checked_utc": "2026-12-30",
+      "method": "FLI timeline updated 2026-08-31; Annex I 2028-08-02"
+    },
+    {
+      "url": "https://www.ibm.com/products/watsonx-governance",
+      "checked_utc": "2026-12-30",
+      "method": "Feature list"
+    },
+    {
+      "url": "https://www.onetrust.com/solutions/ai-governance/",
+      "checked_utc": "2026-12-30",
+      "method": "Feature list"
+    },
+    {
+      "url": "https://www.credo.ai/",
+      "checked_utc": "2026-12-30",
+      "method": "Feature and framework list"
+    },
+    {
+      "url": "https://holisticai.com/",
+      "checked_utc": "2026-12-30",
+      "method": "Identify/Protect/Enforce; 40+ tests"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview",
+      "checked_utc": "2026-12-30",
+      "method": "Updated 2026-12-08; scope"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Worked example inventory is illustrative; 2 of 6 high tier",
+      "source": "Illustrative",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "EC AI Act page (updated Nov 27, 2026): AI Omnibus in force July 27, 2026; Annex III high-risk rules apply from Dec 2, 2027; Annex I from Aug 2, 2028 (verified by QA pass)",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Holistic AI says its Protect layer includes more than 40 tests covering bias, hallucination, privacy and reliability; Identify and Enforce layers as described",
+      "source": "https://holisticai.com/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Microsoft Purview AI documentation (updated Dec 8, 2026) covers DSPM for AI, DLP, insider risk, auditing, eDiscovery, retention, Compliance Manager; no use-case inventory described",
+      "source": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/rogue-ai-agent/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "G2: meta description trimmed from 165 to 158 characters."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #1: Annex I date now attributed to the European Commission in body and FAQ; Future of Life Institute link removed from body. EUR-Lex link for Regulation (EU) 2026/1744 not added: EUR-Lex page returned no readable content."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #3: added Evidence required column to the worked example table (6 use cases kept; not expanded to 12 to avoid inventing cases)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #4: Key Takeaway on Purview softened to the dated documentation page."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #5: 40-test figure labeled as a Holistic AI claim; claim rows added for Holistic AI and Purview. Rows for IBM, OneTrust and Credo feature lists not added: pages not re-read this pass."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #6: ja17 link deferred until it publishes."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public pages. No hands-on testing claimed."
+}
