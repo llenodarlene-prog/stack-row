@@ -432,7 +432,8 @@
       "C2",
       "A5",
       "A6"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "D6",
@@ -462,7 +463,8 @@
       "B9",
       "A6",
       "A2"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "D8",
@@ -612,7 +614,8 @@
       "D5",
       "C2",
       "D9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "E9",
@@ -627,7 +630,8 @@
       "D7",
       "B9",
       "A5"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "E10",
@@ -686,7 +690,8 @@
     "targets": [
       "E8",
       "D5"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "F5",
@@ -753,11 +758,12 @@
     "primary_keyword": "CI/CD tools",
     "slug": "/developer-data/ci-cd-tools/",
     "cluster": "Developer & Data",
-    "role": "Commercial Support",
+    "role": "Hub",
     "targets": [
       "D5",
       "E4"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "F10",
@@ -860,7 +866,8 @@
     "targets": [
       "G10",
       "F3"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "G10",
@@ -874,7 +881,8 @@
     "targets": [
       "G9",
       "F9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "H1",
@@ -931,7 +939,8 @@
     "targets": [
       "H2",
       "F9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "H5",
@@ -1163,7 +1172,8 @@
     "targets": [
       "F2",
       "J2"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "J10",
@@ -1274,12 +1284,13 @@
     "primary_keyword": "data observability tools",
     "slug": "/developer-data/data-observability-tools/",
     "cluster": "Developer & Data",
-    "role": "Commercial Support",
+    "role": "Hub",
     "targets": [
       "J8",
       "F2",
       "K4"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "K8",
@@ -1338,7 +1349,8 @@
       "L3",
       "L4",
       "L9"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L2",
@@ -1352,7 +1364,8 @@
     "targets": [
       "L10",
       "K7"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L3",
@@ -1365,7 +1378,8 @@
     "role": "Commercial Support",
     "targets": [
       "J8"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L4",
@@ -1379,7 +1393,8 @@
     "targets": [
       "L1",
       "L9"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L5",
@@ -1392,7 +1407,8 @@
     "role": "Commercial Support",
     "targets": [
       "F9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "L6",
@@ -1405,7 +1421,8 @@
     "role": "Commercial Support",
     "targets": [
       "L5"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "L7",
@@ -1447,7 +1464,8 @@
     "targets": [
       "L4",
       "L1"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L10",
@@ -1461,7 +1479,8 @@
     "targets": [
       "L2",
       "K7"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "T01",
@@ -1791,7 +1810,8 @@
     "slug": "/developer-data/data-engineering-trends/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "data"
   },
   {
     "id": "T31",
@@ -1802,7 +1822,8 @@
     "slug": "/developer-data/devops-trends/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "developer"
   },
   {
     "id": "J01",
@@ -1956,7 +1977,8 @@
     "slug": "/developer-data/terraform-vs-pulumi/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "developer"
   },
   {
     "id": "JA15",
@@ -1978,7 +2000,8 @@
     "slug": "/developer-data/product-analytics-tools/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "data"
   },
   {
     "id": "JA17",
@@ -2000,7 +2023,8 @@
     "slug": "/developer-data/feature-flag-tools/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "developer"
   },
   {
     "id": "JA19",
@@ -2011,7 +2035,8 @@
     "slug": "/developer-data/github-actions-vs-gitlab-ci/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "developer"
   },
   {
     "id": "JA20",

@@ -143,7 +143,7 @@
   "internal_link_targets": [
     "/developer-data/business-intelligence-software/",
     "/developer-data/best-data-integration-tools/",
-    "/developer-data/etl-vs-elt/"
+    "/developer-data/data-observability-tools/"
   ],
   "screenshots_needed": [
     "https://posthog.com/pricing",
@@ -182,6 +182,10 @@
     {
       "date_utc": "2027-01-02",
       "change": "Replaced unrelated developer-productivity-statistics link with /developer-data/etl-vs-elt/ (QA2 #5). Pillar decision still open (G3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Silo split: ETL vs ELT link replaced with the data silo pillar, data observability tools."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."
