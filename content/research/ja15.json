@@ -115,14 +115,7 @@
     "/cybersecurity/crowdstrike-platform-costs/",
     "/cybersecurity/edr-vs-xdr/"
   ],
-  "screenshots_needed": [
-    "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
-    "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
-    "https://www.sophos.com/en-us/products/endpoint-antivirus",
-    "https://www.huntress.com/pricing",
-    "https://www.bitdefender.com/en-us/business/products/gravityzone-business-security",
-    "https://www.eset.com/us/business/subscription-plans/"
-  ],
+  "screenshots_needed": [],
   "fact_check": {
     "status": "pending"
   },
@@ -137,7 +130,12 @@
     {
       "date_utc": "2027-01-02",
       "change": "QA2: Huntress 50-seat minimum now stated for direct and reseller purchases (body and FAQ); \"four of the top five\" softened to \"most of the ranking pages\" (no positions recorded); documentation-only basis labelled; Defender Suite prerequisite worded per Microsoft page; meta trimmed; claim rows added. Huntress OS support page returned 403 and SentinelOne returned 429, both left unchanged."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Bitdefender $269.49 for 10 devices/1 yr and ESET Core $233.32 (5 devices), Premium $1,030 (10 devices) added from owner captures 2027-01-02. Earlier removed ESET $216 was the guided onboarding add-on, not a plan price."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."
+  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

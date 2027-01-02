@@ -6835,5 +6835,731 @@
     "tool": "Terraform",
     "source": "own-capture",
     "captured": "2027-01"
+  },
+  {
+    "path": "/assets/images/erp-crm-handoff-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two colleagues comparing a paper order form with a laptop at a meeting table"
+  },
+  {
+    "path": "/assets/images/erp-crm-handoff-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two colleagues comparing a paper order form with a laptop at a meeting table"
+  },
+  {
+    "path": "/assets/images/cloud-region-map-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Unlabeled world map with location pins beside server racks in an infrastructure planning room"
+  },
+  {
+    "path": "/assets/images/cloud-region-map-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Unlabeled world map with location pins beside server racks in an infrastructure planning room"
+  },
+  {
+    "path": "/assets/images/server-room-migration-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Technician working on a laptop cart beside an open server rack"
+  },
+  {
+    "path": "/assets/images/server-room-migration-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Technician working on a laptop cart beside an open server rack"
+  },
+  {
+    "path": "/assets/images/risk-review-meeting-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Three colleagues reviewing a printed policy document at a meeting table"
+  },
+  {
+    "path": "/assets/images/risk-review-meeting-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Three colleagues reviewing a printed policy document at a meeting table"
+  },
+  {
+    "path": "/assets/images/soc-analyst-screens-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Security analyst viewing abstract alert charts on two monitors"
+  },
+  {
+    "path": "/assets/images/soc-analyst-screens-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Security analyst viewing abstract alert charts on two monitors"
+  },
+  {
+    "path": "/assets/images/sticky-note-wall-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Hands rearranging blank blue and white sticky notes on a project wall"
+  },
+  {
+    "path": "/assets/images/sticky-note-wall-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Hands rearranging blank blue and white sticky notes on a project wall"
+  },
+  {
+    "path": "/assets/images/customer-call-headset-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Account manager wearing a headset and speaking on a laptop call at a bright desk"
+  },
+  {
+    "path": "/assets/images/customer-call-headset-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Account manager wearing a headset and speaking on a laptop call at a bright desk"
+  },
+  {
+    "path": "/assets/images/kanban-whiteboard-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Project coordinator drawing task columns on a whiteboard with blank colored cards"
+  },
+  {
+    "path": "/assets/images/kanban-whiteboard-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Project coordinator drawing task columns on a whiteboard with blank colored cards"
+  },
+  {
+    "path": "/assets/images/invoice-card-terminal-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Unbranded payment terminal beside a ruled invoice sheet and payment card on a wooden desk"
+  },
+  {
+    "path": "/assets/images/invoice-card-terminal-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Unbranded payment terminal beside a ruled invoice sheet and payment card on a wooden desk"
+  },
+  {
+    "path": "/assets/images/support-desk-headsets-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Two customer support agents wearing headsets and working at a shared desk"
+  },
+  {
+    "path": "/assets/images/support-desk-headsets-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Two customer support agents wearing headsets and working at a shared desk"
+  },
+  {
+    "path": "/assets/images/research-notes-library-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Researcher taking notes beside stacked books and an open laptop in a library"
+  },
+  {
+    "path": "/assets/images/research-notes-library-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Researcher taking notes beside stacked books and an open laptop in a library"
+  },
+  {
+    "path": "/assets/images/pricing-meter-dial-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Close-up of an unlabeled industrial dial gauge with its needle near the middle of the scale"
+  },
+  {
+    "path": "/assets/images/pricing-meter-dial-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Close-up of an unlabeled industrial dial gauge with its needle near the middle of the scale"
+  },
+  {
+    "path": "/assets/images/external-drive-office-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "External backup drive connected to a laptop on an office desk"
+  },
+  {
+    "path": "/assets/images/external-drive-office-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "External backup drive connected to a laptop on an office desk"
+  },
+  {
+    "path": "/assets/images/code-editor-night-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Laptop showing an intentionally defocused code editor on a desk at night"
+  },
+  {
+    "path": "/assets/images/code-editor-night-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Laptop showing an intentionally defocused code editor on a desk at night"
+  },
+  {
+    "path": "/assets/images/laptop-padlock-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Laptop secured to a desk leg using a steel security cable"
+  },
+  {
+    "path": "/assets/images/laptop-padlock-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Laptop secured to a desk leg using a steel security cable"
+  },
+  {
+    "path": "/assets/images/analytics-chart-tablet-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Hands holding a tablet displaying an illustrative rising blue line chart"
+  },
+  {
+    "path": "/assets/images/analytics-chart-tablet-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Hands holding a tablet displaying an illustrative rising blue line chart"
+  },
+  {
+    "path": "/assets/images/checklist-clipboard-test-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Hand marking a box on a blank printed checklist attached to a clipboard"
+  },
+  {
+    "path": "/assets/images/checklist-clipboard-test-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Hand marking a box on a blank printed checklist attached to a clipboard"
+  },
+  {
+    "path": "/assets/images/light-switch-panel-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Row of physical toggle switches in different positions on a blue-gray control panel"
+  },
+  {
+    "path": "/assets/images/light-switch-panel-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Row of physical toggle switches in different positions on a blue-gray control panel"
+  },
+  {
+    "path": "/assets/images/build-pipeline-pipes-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Factory conveyor moving plain cardboard boxes between production stations"
+  },
+  {
+    "path": "/assets/images/build-pipeline-pipes-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Factory conveyor moving plain cardboard boxes between production stations"
+  },
+  {
+    "path": "/assets/images/badge-door-reader-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Employee holding a plain access card near an office door reader"
+  },
+  {
+    "path": "/assets/images/badge-door-reader-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Employee holding a plain access card near an office door reader"
+  },
+  {
+    "path": "/assets/images/data-vault-door-1600.jpg",
+    "width": 1600,
+    "height": 900,
+    "role": "page image",
+    "alt": "Steel bank vault door beside shelves of archive boxes and binders in a records room"
+  },
+  {
+    "path": "/assets/images/data-vault-door-800.jpg",
+    "width": 800,
+    "height": 450,
+    "role": "page image, small",
+    "alt": "Steel bank vault door beside shelves of archive boxes and binders in a records room"
+  },
+  {
+    "path": "/assets/screenshots/stripe-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Stripe Billing pricing page showing pay-as-you-go at 0.7% of billing volume and a $620 monthly plan",
+    "tool": "Stripe Billing",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/chargebee-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Chargebee pricing page showing the Flow plan at 0.80% of invoicing volume or $99 a month plus 0.65%",
+    "tool": "Chargebee",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/recurly-pricing-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "Recurly pricing page showing Starter at $249 a month plus 0.9% with the first $40K included",
+    "tool": "Recurly",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/maxio-pricing-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "Maxio pricing page showing the Grow plan starting at $599 a month",
+    "tool": "Maxio",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/zuora-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 994,
+    "alt": "Zuora pricing and packaging product page with a sample plan and rate setup; no public price list",
+    "tool": "Zuora",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/paddle-pricing-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "Paddle pricing page showing 5% plus 50 cents per transaction and a custom pricing option",
+    "tool": "Paddle",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/zendesk-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Zendesk pricing page showing Support Team at $19, Suite Team at $55 and Suite Professional at $115 per agent",
+    "tool": "Zendesk",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/freshdesk-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 768,
+    "alt": "Freshdesk Omni pricing showing Growth at $29, Pro at $79 and Enterprise at $119 per agent, billed annually",
+    "tool": "Freshdesk",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/perplexity-home-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "Perplexity signed-out home page with its search box",
+    "tool": "Perplexity",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/chatgpt-home-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "ChatGPT signed-out home page with its message box",
+    "tool": "ChatGPT Search",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/kagi-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 760,
+    "alt": "Kagi pricing page showing Starter at $5, Professional at $10 and Ultimate at $25 a month",
+    "tool": "Kagi Assistant",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/elicit-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Elicit pricing page showing a free Basic plan and paid tiers at $49 and $229",
+    "tool": "Elicit",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/consensus-home-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Consensus signed-out home page with its research search box",
+    "tool": "Consensus",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/scite-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Scite pricing page showing Basic at $12 and Pro at $40 a month billed annually",
+    "tool": "Scite",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/backblaze-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Backblaze pricing page showing Business Backup at $99 a year per computer",
+    "tool": "Backblaze",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/idrive-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "IDrive pricing page listing Mini, Personal, Team and Business plans with yearly billing",
+    "tool": "IDrive",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/acronis-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Acronis Cyber Protect page listing Standard, Backup Advanced and Advanced editions with annual prices",
+    "tool": "Acronis Cyber Protect",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/m365-backup-2027-01.webp",
+    "width": 1353,
+    "height": 929,
+    "alt": "Microsoft Learn overview page for Microsoft 365 Backup",
+    "tool": "Microsoft 365 Backup",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/defender-business-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Microsoft Defender for Business page showing $3 per user per month",
+    "tool": "Microsoft Defender for Business",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/defender-endpoint-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "Microsoft Defender for Endpoint page showing the Defender Suite at $12 per user per month",
+    "tool": "Microsoft Defender for Endpoint",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/sophos-endpoint-2027-01.webp",
+    "width": 1440,
+    "height": 722,
+    "alt": "Sophos Endpoint product page describing endpoint protection and EDR, with no plan prices",
+    "tool": "Sophos Endpoint",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/huntress-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Huntress pricing page showing Managed EDR at $8.99 per endpoint and identity protection at $4.80",
+    "tool": "Huntress",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/bitdefender-gravityzone-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Bitdefender GravityZone Business Security buying page with a device and term selector",
+    "tool": "Bitdefender GravityZone",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/eset-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "ESET business subscription plans page listing Core, Premium and Ultimate one-year plans",
+    "tool": "ESET PROTECT",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/posthog-pricing-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "PostHog pricing calculator showing the first 1 million events free each month",
+    "tool": "PostHog",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/mixpanel-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 1000,
+    "alt": "Mixpanel pricing page showing Free with 1M events, Growth starting at $0 with 2M events, and Enterprise",
+    "tool": "Mixpanel",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/amplitude-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Amplitude pricing page showing Free, Plus from $0, and custom Growth and Enterprise plans",
+    "tool": "Amplitude",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/heap-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Heap pricing page showing a free plan up to 10k monthly sessions and custom paid tiers",
+    "tool": "Heap",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/pendo-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Pendo pricing page listing Base, Core and Ultimate plans with pricing on request",
+    "tool": "Pendo",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/deepeval-github-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "DeepEval GitHub repository page showing the README and Apache 2.0 license",
+    "tool": "DeepEval",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/ragas-docs-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Ragas documentation home page",
+    "tool": "Ragas",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/promptfoo-github-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Promptfoo GitHub repository page showing the README and MIT license badge",
+    "tool": "Promptfoo",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/evidently-home-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Evidently AI home page describing its open-source evaluation and monitoring tools",
+    "tool": "Evidently",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/langsmith-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "LangSmith observability product page from LangChain",
+    "tool": "LangSmith",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/braintrust-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Braintrust pricing page showing Starter at $0, Pro at $249 a month and a custom Enterprise plan",
+    "tool": "Braintrust",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/launchdarkly-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "LaunchDarkly pricing page showing the free Developer plan, pay-as-you-go Foundation and custom Enterprise",
+    "tool": "LaunchDarkly",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/getunleash-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Unleash pricing page showing pay-as-you-go at $75 per seat per month and a custom plan",
+    "tool": "Unleash",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/flagsmith-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Flagsmith pricing page, monthly billing, showing Free, Start-Up at $45 and Scale-Up at $300",
+    "tool": "Flagsmith",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/configcat-pricing-2027-01.webp",
+    "width": 1326,
+    "height": 1340,
+    "alt": "ConfigCat pricing table showing Forever Free, Pro at $110, Smart at $325 and Enterprise at $900 a month",
+    "tool": "ConfigCat",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/github-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "GitHub pricing page showing Free, Team at $4 and Enterprise at $21 per user per month",
+    "tool": "GitHub Actions",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/gitlab-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "GitLab pricing page showing Free, Premium at $29 per user per month billed annually, and Ultimate",
+    "tool": "GitLab CI/CD",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/entra-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Microsoft Entra pricing page showing Entra ID P1 at $7 and P2 at $10 per user per month",
+    "tool": "Microsoft Entra ID",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/duo-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Cisco Duo pricing page showing Free, Essentials at $3, Advantage at $6 and Premier at $9 per user",
+    "tool": "Cisco Duo",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/jumpcloud-pricing-2027-01.webp",
+    "width": 1363,
+    "height": 936,
+    "alt": "JumpCloud package pricing page showing Platform packages with Contact Sales and a 30-day trial",
+    "tool": "JumpCloud",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/ping-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "Ping Identity pricing page showing workforce identities at $8.60 per user per month",
+    "tool": "Ping Identity",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/okta-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 893,
+    "alt": "Okta workforce pricing page showing Starter at $6 and Essentials at $17 per user per month",
+    "tool": "Okta",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/hcp-terraform-pricing-2027-01.webp",
+    "width": 1348,
+    "height": 926,
+    "alt": "HashiCorp pricing page showing HCP Terraform per-resource prices for Essentials, Standard and Premium",
+    "tool": "Terraform",
+    "source": "own-capture",
+    "captured": "2027-01"
+  },
+  {
+    "path": "/assets/screenshots/harness-pricing-2027-01.webp",
+    "width": 1440,
+    "height": 900,
+    "alt": "Harness pricing page showing a Free plan at $0 for up to 25 users and 1,000 units, and a custom Enterprise plan",
+    "tool": "Harness",
+    "source": "own-capture",
+    "captured": "2027-01"
   }
 ]

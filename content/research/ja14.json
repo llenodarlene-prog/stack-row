@@ -158,12 +158,13 @@
     {
       "date_utc": "2027-01-02",
       "change": "QA2: Pulumi included resources reworded with hourly overage rates; added Essentials-with-overage option at 2,000 resources ($313.75); Pulumi snippet updated from deprecated BucketV2/BucketVersioningV2 to Bucket/BucketVersioning per registry v7.58.0 and labelled illustrative, not run; OpenTofu license named MPL 2.0; meta trimmed. State backend cost line not added (no verified current S3 price fetched)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
     }
   ],
   "approval_note": "Owner approved scheduling on 2027-01-01. Code samples illustrative, not executed. No hands-on testing claimed.",
-  "screenshots_needed": [
-    "https://www.pulumi.com/pricing/ (captured 2027-01-02)",
-    "https://developer.hashicorp.com/terraform (captured 2027-01-02)",
-    "https://www.hashicorp.com/en/pricing (owner capture needed; price check)"
-  ]
+  "screenshots_needed": [],
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

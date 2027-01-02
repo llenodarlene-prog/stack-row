@@ -137,13 +137,14 @@
     {
       "date_utc": "2027-01-02",
       "change": "Meta description trimmed from 176 to 157 characters (G2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
-  "screenshots_needed": [
-    "https://github.com/pricing",
-    "https://about.gitlab.com/pricing/"
-  ],
+  "screenshots_needed": [],
   "serp_snapshot": {
     "tool": "Ubersuggest serp_analysis",
     "location": "United States",
@@ -154,5 +155,6 @@
       "People Also Ask at position 7"
     ],
     "note": "Competitor content not read in full; pricing-by-runner worked example not observed in titles."
-  }
+  },
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

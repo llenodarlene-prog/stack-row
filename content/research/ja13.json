@@ -149,13 +149,13 @@
     {
       "date_utc": "2027-01-02",
       "change": "QA2: removed incorrect IDrive server add-on row (add-on is for Mini, Personal and Team, not Business); added IDrive Business 2.5 TB base tier and two option totals (A $3,046.80 + software quote; B $1,071.88 yr1 / $1,359.88 yr2); added Entra preview coverage and Microsoft restore-speed attribution; CISA body link; meta trimmed."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Acronis annual starting prices $85/$109/$129 USD added from owner capture 2027-01-02."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
-  "screenshots_needed": [
-    "https://www.backblaze.com/cloud-backup/pricing",
-    "https://www.idrive.com/pricing",
-    "https://www.acronis.com/en-us/products/cyber-protect/",
-    "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview"
-  ]
+  "screenshots_needed": [],
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

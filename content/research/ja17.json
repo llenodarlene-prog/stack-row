@@ -130,14 +130,7 @@
     "/ai/ai-governance-tools/",
     "/ai/best-ai-agent-platform/"
   ],
-  "screenshots_needed": [
-    "https://github.com/confident-ai/deepeval",
-    "https://docs.ragas.io/en/stable/",
-    "https://github.com/promptfoo/promptfoo",
-    "https://www.langchain.com/langsmith",
-    "https://www.braintrust.dev/pricing",
-    "https://www.evidentlyai.com/"
-  ],
+  "screenshots_needed": [],
   "fact_check": {
     "status": "pending"
   },
@@ -168,7 +161,12 @@
     {
       "date_utc": "2027-01-02",
       "change": "Added claim rows (QA2 #5). Meta description trimmed from 182 to 155 characters (G2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."
+  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

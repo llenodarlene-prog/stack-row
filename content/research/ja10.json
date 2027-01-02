@@ -96,10 +96,7 @@
     "/saas/best-help-desk-software/",
     "/saas/customer-success-software/"
   ],
-  "screenshots_needed": [
-    "https://www.zendesk.com/pricing/",
-    "https://www.freshworks.com/freshdesk/omni/pricing/"
-  ],
+  "screenshots_needed": [],
   "fact_check": {
     "status": "pending"
   },
@@ -134,7 +131,12 @@
     {
       "date_utc": "2027-01-02",
       "change": "Confirmed L72 sentence is complete; no change."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed."
+  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

@@ -115,13 +115,7 @@
     "/developer-data/ci-cd-tools/",
     "/developer-data/devops-tools-for-automation/"
   ],
-  "screenshots_needed": [
-    "https://launchdarkly.com/pricing/",
-    "https://www.getunleash.io/pricing",
-    "https://www.flagsmith.com/pricing",
-    "https://configcat.com/pricing/",
-    "https://openfeature.dev/"
-  ],
+  "screenshots_needed": [],
   "fact_check": {
     "status": "pending"
   },
@@ -152,7 +146,12 @@
     {
       "date_utc": "2027-01-02",
       "change": "Meta description trimmed from 185 to 155 characters (G2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Harness Free plan ($0, up to 25 users, 1,000 units) and custom Enterprise added from own capture 2027-01-02."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."
+  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

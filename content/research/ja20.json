@@ -160,14 +160,13 @@
     {
       "date_utc": "2027-01-02",
       "change": "Linked GitHub pricing in the SSO tax section (QA2 #4). Meta description trimmed from 169 to 145 characters (G2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. JumpCloud packages now Contact Sales per owner capture 2027-01-02; removed $9/$11 package prices and $13,200 row; example uses SSO + MFA a la carte $7,200."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
-  "screenshots_needed": [
-    "https://www.okta.com/pricing/",
-    "https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing",
-    "https://jumpcloud.com/pricing",
-    "https://duo.com/editions-and-pricing",
-    "https://www.pingidentity.com/en/platform/pricing.html"
-  ]
+  "screenshots_needed": [],
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }

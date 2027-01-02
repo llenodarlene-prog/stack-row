@@ -125,14 +125,7 @@
     "/tools/arr-mrr-calculator/",
     "/saas/saas-management-platforms/"
   ],
-  "screenshots_needed": [
-    "https://stripe.com/billing/pricing",
-    "https://www.chargebee.com/pricing/",
-    "https://recurly.com/pricing/",
-    "https://www.maxio.com/pricing",
-    "https://www.zuora.com/pricing/",
-    "https://www.paddle.com/pricing"
-  ],
+  "screenshots_needed": [],
   "fact_check": {
     "status": "pending"
   },
@@ -167,7 +160,12 @@
     {
       "date_utc": "2027-01-02",
       "change": "Added claim rows for all prices and the Stripe quote."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
     }
   ],
-  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed."
+  "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
 }
