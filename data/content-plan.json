@@ -432,7 +432,8 @@
       "C2",
       "A5",
       "A6"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "D6",
@@ -462,7 +463,8 @@
       "B9",
       "A6",
       "A2"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "D8",
@@ -612,7 +614,8 @@
       "D5",
       "C2",
       "D9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "E9",
@@ -627,7 +630,8 @@
       "D7",
       "B9",
       "A5"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "E10",
@@ -686,7 +690,8 @@
     "targets": [
       "E8",
       "D5"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "F5",
@@ -753,11 +758,12 @@
     "primary_keyword": "CI/CD tools",
     "slug": "/developer-data/ci-cd-tools/",
     "cluster": "Developer & Data",
-    "role": "Commercial Support",
+    "role": "Hub",
     "targets": [
       "D5",
       "E4"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "F10",
@@ -860,7 +866,8 @@
     "targets": [
       "G10",
       "F3"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "G10",
@@ -874,7 +881,8 @@
     "targets": [
       "G9",
       "F9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "H1",
@@ -931,7 +939,8 @@
     "targets": [
       "H2",
       "F9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "H5",
@@ -1163,7 +1172,8 @@
     "targets": [
       "F2",
       "J2"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "J10",
@@ -1274,12 +1284,13 @@
     "primary_keyword": "data observability tools",
     "slug": "/developer-data/data-observability-tools/",
     "cluster": "Developer & Data",
-    "role": "Commercial Support",
+    "role": "Hub",
     "targets": [
       "J8",
       "F2",
       "K4"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "K8",
@@ -1338,7 +1349,8 @@
       "L3",
       "L4",
       "L9"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L2",
@@ -1352,7 +1364,8 @@
     "targets": [
       "L10",
       "K7"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L3",
@@ -1365,7 +1378,8 @@
     "role": "Commercial Support",
     "targets": [
       "J8"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L4",
@@ -1379,7 +1393,8 @@
     "targets": [
       "L1",
       "L9"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L5",
@@ -1392,7 +1407,8 @@
     "role": "Commercial Support",
     "targets": [
       "F9"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "L6",
@@ -1405,7 +1421,8 @@
     "role": "Commercial Support",
     "targets": [
       "L5"
-    ]
+    ],
+    "silo": "developer"
   },
   {
     "id": "L7",
@@ -1447,7 +1464,8 @@
     "targets": [
       "L4",
       "L1"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "L10",
@@ -1461,7 +1479,8 @@
     "targets": [
       "L2",
       "K7"
-    ]
+    ],
+    "silo": "data"
   },
   {
     "id": "T01",
@@ -1791,7 +1810,8 @@
     "slug": "/developer-data/data-engineering-trends/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "data"
   },
   {
     "id": "T31",
@@ -1802,7 +1822,8 @@
     "slug": "/developer-data/devops-trends/",
     "cluster": "Developer & Data",
     "role": "Commercial Support",
-    "targets": []
+    "targets": [],
+    "silo": "developer"
   },
   {
     "id": "J01",
@@ -1812,6 +1833,230 @@
     "primary_keyword": "erp vs crm",
     "slug": "/business-technology/erp-vs-crm/",
     "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J02",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "AWS vs. Azure: Cost, Services and Workload Fit",
+    "primary_keyword": "aws vs azure",
+    "slug": "/cloud-infrastructure/aws-vs-azure/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J03",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "VMware Alternatives for Virtualization and Private Cloud",
+    "primary_keyword": "vmware alternatives",
+    "slug": "/cloud-infrastructure/vmware-alternatives/",
+    "cluster": "Cloud & Infrastructure",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J04",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best AI Governance Tools for Enterprise Risk Teams",
+    "primary_keyword": "ai governance tools",
+    "slug": "/ai/ai-governance-tools/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J05",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "EDR vs. XDR: Coverage, Deployment and Cost",
+    "primary_keyword": "edr vs xdr",
+    "slug": "/cybersecurity/edr-vs-xdr/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J06",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Asana Alternatives for Cross-Team Work Management",
+    "primary_keyword": "asana alternatives",
+    "slug": "/business-technology/asana-alternatives/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J07",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Customer Success Software for B2B SaaS Teams",
+    "primary_keyword": "customer success software",
+    "slug": "/saas/customer-success-software/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J08",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Monday.com Alternatives for Project Teams",
+    "primary_keyword": "monday.com alternatives",
+    "slug": "/business-technology/monday-alternatives/",
+    "cluster": "Business Technology",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "J09",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Subscription Billing Software for SaaS Companies",
+    "primary_keyword": "subscription billing software",
+    "slug": "/saas/subscription-billing-software/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA10",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Zendesk vs Freshdesk: Pricing and Support Workflows",
+    "primary_keyword": "zendesk vs freshdesk",
+    "slug": "/saas/zendesk-vs-freshdesk/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA11",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Perplexity Alternatives for Research and Source Verification",
+    "primary_keyword": "perplexity alternatives",
+    "slug": "/ai/perplexity-alternatives/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA12",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Usage-Based Pricing vs Seat-Based Pricing for SaaS",
+    "primary_keyword": "usage-based pricing",
+    "slug": "/saas/usage-based-vs-seat-based-pricing/",
+    "cluster": "SaaS",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA13",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Cloud Backup for Small Business: Services, Prices and Restore Tests",
+    "primary_keyword": "cloud backup for small business",
+    "slug": "/cybersecurity/cloud-backup-small-business/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA14",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Terraform vs Pulumi: State, Licensing and Team Workflows",
+    "primary_keyword": "terraform vs pulumi",
+    "slug": "/developer-data/terraform-vs-pulumi/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [],
+    "silo": "developer"
+  },
+  {
+    "id": "JA15",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "CrowdStrike Alternatives for Endpoint Security",
+    "primary_keyword": "crowdstrike alternatives",
+    "slug": "/cybersecurity/crowdstrike-alternatives/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA16",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Product Analytics Tools for SaaS Teams",
+    "primary_keyword": "best product analytics tools",
+    "slug": "/developer-data/product-analytics-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [],
+    "silo": "data"
+  },
+  {
+    "id": "JA17",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best LLM Evaluation Tools for Testing Accuracy and Reliability",
+    "primary_keyword": "llm evaluation tools",
+    "slug": "/ai/llm-evaluation-tools/",
+    "cluster": "AI",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA18",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Best Feature Flag Tools for Safer Software Releases",
+    "primary_keyword": "best feature flag tools",
+    "slug": "/developer-data/feature-flag-tools/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [],
+    "silo": "developer"
+  },
+  {
+    "id": "JA19",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "GitHub Actions vs GitLab CI: Build Costs and Runner Control",
+    "primary_keyword": "github actions vs gitlab ci",
+    "slug": "/developer-data/github-actions-vs-gitlab-ci/",
+    "cluster": "Developer & Data",
+    "role": "Commercial Support",
+    "targets": [],
+    "silo": "developer"
+  },
+  {
+    "id": "JA20",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Okta Alternatives for Workforce Identity and Single Sign-On",
+    "primary_keyword": "okta alternatives",
+    "slug": "/cybersecurity/okta-alternatives/",
+    "cluster": "Cybersecurity",
+    "role": "Commercial Support",
+    "targets": []
+  },
+  {
+    "id": "JA21",
+    "set": "jan-2027-17-31",
+    "type": "blog",
+    "title": "Does ChatGPT Enterprise Train on Your Data? Enterprise AI Terms Compared",
+    "primary_keyword": "does chatgpt enterprise train on your data",
+    "slug": "/ai/enterprise-ai-data-training/",
+    "cluster": "AI",
     "role": "Commercial Support",
     "targets": []
   }

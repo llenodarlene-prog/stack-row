@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "content_id": "JA11",
+  "slug": "/ai/perplexity-alternatives/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-03",
+      "keyword": "perplexity alternatives",
+      "search_volume": 260,
+      "seo_difficulty": 19,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.simular.ai",
+      "notes": "Computer-use intent"
+    },
+    {
+      "url": "https://www.digitalocean.com",
+      "notes": "General list"
+    },
+    {
+      "url": "https://www.vellum.ai",
+      "notes": "Computer-use intent"
+    },
+    {
+      "url": "https://aymo.ai",
+      "notes": "List"
+    },
+    {
+      "url": "https://textcortex.com",
+      "notes": "List"
+    }
+  ],
+  "competitor_notes": "Gap filled: documented citation, filter and export table; verification checklist. Owner question test NOT RUN (no authorization); page states documentation-based. Overlap with /ai/chatgpt-alternatives/ limited to Perplexity. Phind 403; Consensus feature pages 403; Consensus prices not rendered; Perplexity individual Pro price not in help articles.",
+  "sources": [
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "checked_utc": "2027-01-01",
+      "method": "10x citations; free tier limits; Enterprise Pro $40"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+      "checked_utc": "2027-01-01",
+      "method": "Plans and citation quotes"
+    },
+    {
+      "url": "https://kagi.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "5/10/25; 10% annual"
+    },
+    {
+      "url": "https://help.kagi.com/kagi/ai/assistant.html",
+      "checked_utc": "2027-01-01",
+      "method": "Export MD/JSON"
+    },
+    {
+      "url": "https://support.elicit.com/en/articles/14758171-filtering-in-elicit",
+      "checked_utc": "2027-01-01",
+      "method": "Filters"
+    },
+    {
+      "url": "https://support.elicit.com/en/articles/14758189-export-your-data-from-elicit",
+      "checked_utc": "2027-01-01",
+      "method": "Export"
+    },
+    {
+      "url": "https://elicit.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Basic free, Pro 49, Scale 229"
+    },
+    {
+      "url": "https://consensus.app/home/blog/how-to-use-consensus-for-research/",
+      "checked_utc": "2027-01-01",
+      "method": "2026-12-29"
+    },
+    {
+      "url": "https://www.scite.ai/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Basic 12, Pro 40 yearly"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Perplexity Pro: \"10x as many citations per answer\"",
+      "source": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Perplexity free: 3 Pro Searches a day, 1 Research query a month",
+      "source": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Enterprise Pro \"starts at $40/month or $400/year per seat\"",
+      "source": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Kagi Starter $5 (300 searches), Professional $10, Ultimate $25; annual 10% off; Assistant on Starter (Quick mode), Ultimate (Research mode)",
+      "source": "https://kagi.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Elicit Basic \"unlimited search across more than 138 million papers\"; Pro $49/user/month annual; 49x12=588",
+      "source": "https://support.elicit.com/en/articles/14758171-filtering-in-elicit",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Scite Basic $12/month, Pro $40/month billed yearly",
+      "source": "https://www.scite.ai/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Perplexity individual Pro price: not shown on perplexity.ai/pro (unverified, left out)",
+      "source": "https://www.perplexity.ai/pro",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/ai/ai-statistics-investment-production-use/",
+    "/ai/chatgpt-alternatives/",
+    "/ai/free-ai-tools/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: meta trimmed to 158 chars; Kagi Assistant tiers confirmed on pricing page and stated; Perplexity Pro individual price still unverified, gap stated; added sentence that no answer test was run; claim rows added."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Perplexity Pro $17/mo annual and Max $167 added from owner capture 2027-01-02."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
+  "screenshots_needed": [],
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}

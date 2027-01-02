@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "content_id": "JA18",
+  "slug": "/developer-data/feature-flag-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-15",
+      "keyword": "best feature flag tools",
+      "search_volume": 90,
+      "seo_difficulty": 35,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.harness.io",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://www.flagsmith.com",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://openfeature.dev",
+      "notes": "Standard"
+    },
+    {
+      "url": "https://octopus.com",
+      "notes": "Vendor blog"
+    },
+    {
+      "url": "https://launchdarkly.com",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: pricing-unit table, LaunchDarkly example decoded, OpenFeature provider table, release strategies (absorbs SR-22). Harness pricing not on product page; Unleash licence and OpenFeature Unleash providers (truncated) not confirmed, so not detailed.",
+  "sources": [
+    {
+      "url": "https://launchdarkly.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free 5 SC/1K MAU; $10/SC, $8.33/1K MAU yearly; example 58.33"
+    },
+    {
+      "url": "https://www.getunleash.io/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "OSS free; $75/seat; 53M requests then $5/M"
+    },
+    {
+      "url": "https://www.flagsmith.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 50k; Start-Up 40/45; Scale-Up 250/300"
+    },
+    {
+      "url": "https://configcat.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free 5M; Pro 110; Smart 325"
+    },
+    {
+      "url": "https://openfeature.dev/",
+      "checked_utc": "2027-01-01",
+      "method": "CNCF incubating Apache 2"
+    },
+    {
+      "url": "https://openfeature.dev/ecosystem",
+      "checked_utc": "2027-01-01",
+      "method": "Providers"
+    },
+    {
+      "url": "https://www.harness.io/products/feature-flags",
+      "checked_utc": "2027-01-01",
+      "method": "Free plan listed"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "5x10+8.33=58.33; 99x8.33=824.67",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "LaunchDarkly Developer free 5 service connections / 1,000 client-side MAU; Foundation $10/connection and $8.33/1,000 MAU yearly; example '10 connections and 2K MAU = $58.33/mo'; 'No per-seat pricing.'",
+      "source": "https://launchdarkly.com/pricing/ (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Unleash Open Source 'has no limit on seats', 1 project, 2 environments, 5,000 flags per instance; Enterprise PAYG '$75 per seat per month'; Cloud 'includes 53 million API requests per month', then $5 per million",
+      "source": "https://www.getunleash.io/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Flagsmith Free 50,000 requests, 1 team member; Start-Up $40/mo yearly or $45 monthly, 1M requests, 3 members; Scale-Up $250/mo yearly ($300 monthly), 5,000,000+ requests",
+      "source": "https://www.flagsmith.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "ConfigCat Forever Free 5M config JSON downloads, 10 flags; Pro $110/mo, 25M downloads, 100 flags; seats, service connections, MAU and flag reads unlimited on all plans",
+      "source": "https://configcat.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Worked rollout table is an illustrative editorial plan, not a vendor figure",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/ci-cd-vs-devops/",
+    "/developer-data/ci-cd-tools/",
+    "/developer-data/devops-tools-for-automation/"
+  ],
+  "screenshots_needed": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Fixed LaunchDarkly quotation to match page: 'No per-seat pricing.' (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Reworded 'most complete commercial platform' to 'broadest feature set of the tools we read' (QA2 #2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added illustrative worked rollout (staff, 1%, 10%, 50%, 100%) with gates and rollback trigger to serve absorbed SR-22 topic (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Re-verified Unleash, Flagsmith, ConfigCat figures; added claim rows (QA2 #4). Harness left as quote-only (QA2 #5 acceptable)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Meta description trimmed from 185 to 155 characters (G2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Harness Free plan ($0, up to 25 users, 1,000 units) and custom Enterprise added from own capture 2027-01-02."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}

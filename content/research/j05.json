@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "content_id": "J05",
+  "slug": "/cybersecurity/edr-vs-xdr/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-30",
+      "keyword": "edr vs xdr",
+      "search_volume": 590,
+      "seo_difficulty": 43,
+      "cpc_usd": 61.34,
+      "source": "Ubersuggest keyword_overview, US English"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://inserviss.app/questions/what-is-the-difference-between-edr-and-xdr",
+      "position": 2,
+      "notes": "Not an explainer; reports AI engine vendor mentions n=1"
+    },
+    {
+      "url": "https://www.siemxpert.com/blog/edr-vs-mdr-vs-xdr/",
+      "position": 4,
+      "notes": "July 2023; no pricing; describes MDR as managed XDR"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+      "notes": "Primary source, supplementary review"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-xdr",
+      "notes": "Vendor explainer, supplementary review"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-endpoint-detection-and-response-edr",
+      "notes": "Vendor explainer, supplementary review"
+    }
+  ],
+  "competitor_notes": "SERP 2026-11-17 had only two organic results; three primary vendor explainers reviewed instead. Gap filled: telemetry and response table, staffing tasks, MDR framing, published per-device price example, SIEM overlap. Microsoft and SentinelOne pricing pages failed (404/429); not cited. NIST glossary text not retrievable; not cited.",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+      "checked_utc": "2026-12-30",
+      "method": "Updated 2026-12-05"
+    },
+    {
+      "url": "https://www.crowdstrike.com/en-us/pricing/",
+      "checked_utc": "2026-12-30",
+      "method": "Go 59.99 (max 100 devices), Pro 99.99, Enterprise 184.99 per device annual; Complete via sales; screenshot confirms"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-xdr",
+      "checked_utc": "2026-12-30",
+      "method": "Vendor explainer"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-endpoint-detection-and-response-edr",
+      "checked_utc": "2026-12-30",
+      "method": "Vendor explainer"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "300x99.99=29,997; 300x184.99=55,497; difference 25,500",
+      "source": "Calculation",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Microsoft Defender Suite $12.00 user/month paid yearly; includes Defender for Endpoint P2 and Defender XDR",
+      "source": "https://www.microsoft.com/en-us/security/pricing/enterprise/security-suites",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "300 x $12 x 12 = $43,200 per year",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "CrowdStrike Falcon Go $59.99 (max 100 devices), Pro $99.99, Enterprise $184.99 per device/yr (re-verified by QA pass)",
+      "source": "https://www.crowdstrike.com/en-us/pricing/",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/crowdstrike-platform-costs/",
+    "/business-technology/endpoint-management-software/",
+    "/cybersecurity/cybersecurity-statistics/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-30"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "G2: meta description trimmed from 170 to 155 characters; now names Microsoft prices."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #1: added Microsoft Defender Suite list price as XDR-side marker with per-user vs per-device caveat."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #4: \"fewer than a few hundred devices\" labeled as our rule of thumb."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #3: Palo Alto telemetry claim rows not added: explainer pages not re-read this pass."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public pages. No hands-on testing claimed."
+}

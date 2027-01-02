@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "content_id": "JA16",
+  "slug": "/developer-data/product-analytics-tools/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-12",
+      "keyword": "best product analytics tools",
+      "search_volume": 110,
+      "seo_difficulty": 37,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://visionlabs.com",
+      "notes": "List"
+    },
+    {
+      "url": "https://www.gartner.com",
+      "notes": "Reviews"
+    },
+    {
+      "url": "https://www.pendo.io",
+      "notes": "Vendor"
+    },
+    {
+      "url": "https://learn.g2.com",
+      "notes": "List"
+    },
+    {
+      "url": "https://posthog.com",
+      "notes": "Vendor"
+    }
+  ],
+  "competitor_notes": "Gap filled: normalized cost at 1M/10M/50M from published tiers, warehouse and open-source table, GA4 limits. Amplitude warehouse page 404; Amplitude, Heap, Pendo paid prices not published.",
+  "sources": [
+    {
+      "url": "https://posthog.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Tiers; identified events rate"
+    },
+    {
+      "url": "https://posthog.com/docs/self-host",
+      "checked_utc": "2027-01-01",
+      "method": "MIT; unsupported"
+    },
+    {
+      "url": "https://mixpanel.com/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "10M 720/576; 50M 3,892/3,114; 70M cap"
+    },
+    {
+      "url": "https://amplitude.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 2M; Plus to 70M/700K MTU"
+    },
+    {
+      "url": "https://heap.io/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "Free 10k sessions"
+    },
+    {
+      "url": "https://www.pendo.io/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Free 500 MAU"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/9358801",
+      "checked_utc": "2027-01-01",
+      "method": "1M/day export limit"
+    },
+    {
+      "url": "https://posthog.com/docs/product-analytics/identify",
+      "checked_utc": "2027-01-02",
+      "method": "identify merge"
+    },
+    {
+      "url": "https://docs.mixpanel.com/docs/tracking-methods/id-management/identifying-users-simplified",
+      "checked_utc": "2027-01-02",
+      "method": "ID merge"
+    },
+    {
+      "url": "https://amplitude.com/docs/data/sources/instrument-track-unique-users",
+      "checked_utc": "2027-01-02",
+      "method": "user/device/Amplitude ID"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "PostHog 10M=50+8Mx0.0000343=324.40; 50M=50+13Mx0.0000343+35Mx0.0000295=1,528.40",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Mixpanel Free 1M events; Growth first 2M free, self-serve to 70M; 10M $720 monthly/$576 annual; 50M $3,892/$3,114",
+      "source": "https://mixpanel.com/pricing/ (re-verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "PostHog identified events from $0.000198 per event (1M-2M), about 4x the $0.00005 anonymous rate (0.000198/0.00005=3.96)",
+      "source": "https://posthog.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "PostHog identify 'merges the anonymous person into the identified person, linking the two IDs together'; $merge_dangerously irreversible",
+      "source": "https://posthog.com/docs/product-analytics/identify",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Mixpanel 'will retroactively set the $user_id on any prior events'; each $device_id maps to only one $user_id",
+      "source": "https://docs.mixpanel.com/docs/tracking-methods/id-management/identifying-users-simplified",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Amplitude: 'Send a stable user ID as soon as a person authenticates so anonymous events on the same device merge into one profile'",
+      "source": "https://amplitude.com/docs/data/sources/instrument-track-unique-users",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Amplitude Free 2M events/month, unlimited seats, 10,000 session replays; Plus first 2M free, up to 70M events / 700K MTUs, price via estimator",
+      "source": "https://amplitude.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Heap Free up to 10k monthly sessions, 6 months history; paid custom session pricing; Heap Connect add-on for Pro, included with Premier",
+      "source": "https://heap.io/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Pendo Free up to 500 MAUs; paid quoted by MAU volume; Data Sync listed in Ultimate",
+      "source": "https://www.pendo.io/pricing/",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/developer-data/business-intelligence-software/",
+    "/developer-data/best-data-integration-tools/",
+    "/developer-data/data-observability-tools/"
+  ],
+  "screenshots_needed": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added 'Events, Users and Identity' section (PostHog identify, Mixpanel ID merge, Amplitude user/device ID) with doc links (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Cost table PostHog column labelled 'anonymous events'; identified rate noted as about four times higher (QA2 #2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Simplified free-tier Key Takeaway on Mixpanel Free vs Growth (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Re-verified Amplitude Plus, Heap and Pendo free tiers; added claim rows (QA2 #4)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Replaced unrelated developer-productivity-statistics link with /developer-data/etl-vs-elt/ (QA2 #5). Pillar decision still open (G3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Silo split: ETL vs ELT link replaced with the data silo pillar, data observability tools."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Prices in the captures match the post."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}

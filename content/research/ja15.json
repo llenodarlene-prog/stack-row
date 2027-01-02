@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "content_id": "JA15",
+  "slug": "/cybersecurity/crowdstrike-alternatives/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2027-01-01",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-12-10",
+      "keyword": "crowdstrike alternatives",
+      "search_volume": 140,
+      "seo_difficulty": 23,
+      "source": "Ubersuggest, US English (brief)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.gartner.com",
+      "notes": "Peer reviews"
+    },
+    {
+      "url": "https://orca.security",
+      "notes": "Competitor vendor"
+    },
+    {
+      "url": "https://www.paloaltonetworks.com",
+      "notes": "Competitor vendor"
+    },
+    {
+      "url": "https://www.wiz.io",
+      "notes": "Competitor vendor"
+    },
+    {
+      "url": "https://www.huntress.com",
+      "notes": "Competitor vendor"
+    }
+  ],
+  "competitor_notes": "Top results are competitor vendors; disclosed in intro. Gap filled: neutral criteria table, price units, 100-device cost, update and rollback questions. SentinelOne 429; not priced. ESET billing unit unclear; stated as such. Bitdefender price not rendered. CrowdStrike PIR not located; Microsoft estimate used.",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+      "checked_utc": "2027-01-01",
+      "method": "$3/user/mo yearly; 300 users, 5 devices"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
+      "checked_utc": "2027-01-01",
+      "method": "Suite $12; requires E3; OS list"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/defender-endpoint/manage-gradual-rollout",
+      "checked_utc": "2027-01-01",
+      "method": "Updated 2026-12-10; channels; N-1"
+    },
+    {
+      "url": "https://www.sophos.com/en-us/products/endpoint-antivirus",
+      "checked_utc": "2027-01-01",
+      "method": "OS quote; per-user quote"
+    },
+    {
+      "url": "https://www.huntress.com/pricing",
+      "checked_utc": "2027-01-01",
+      "method": "EDR 8.99; ITDR 4.80; reseller 50 min"
+    },
+    {
+      "url": "https://www.bitdefender.com/en-us/business/products/gravityzone-business-security",
+      "checked_utc": "2027-01-01",
+      "method": "1-100 devices; OS"
+    },
+    {
+      "url": "https://www.eset.com/us/business/subscription-plans/",
+      "checked_utc": "2027-01-01",
+      "method": "Premium $216 with selector; MDR onboarding"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/",
+      "checked_utc": "2027-01-01",
+      "method": "8.5 million estimate"
+    },
+    {
+      "url": "https://www.crowdstrike.com/en-us/pricing/",
+      "checked_utc": "2027-01-01",
+      "method": "Pro 99.99 (checked 2026-12-30 for J05)"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "100x3x12=3,600; 100x99.99=9,999; 100x8.99x12=10,788",
+      "source": "Calculation",
+      "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Defender for Business $3/user/month billed yearly; up to 300 users, 5 devices per user; Windows, macOS, iOS, Android",
+      "source": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Defender Suite $12/user/month billed yearly; requires Microsoft 365 E3, or Office 365 E3 plus EMS E3",
+      "source": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Huntress Managed EDR $8.99/endpoint/month, ITDR $4.80/identity, MSRP; 50-seat minimum direct and via resellers, none via MSPs (verified QA pass 2)",
+      "source": "https://www.huntress.com/pricing",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/cybersecurity/cybersecurity-statistics/",
+    "/cybersecurity/crowdstrike-platform-costs/",
+    "/cybersecurity/edr-vs-xdr/"
+  ],
+  "screenshots_needed": [],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2027-01-02"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: Huntress 50-seat minimum now stated for direct and reseller purchases (body and FAQ); \"four of the top five\" softened to \"most of the ranking pages\" (no positions recorded); documentation-only basis labelled; Defender Suite prerequisite worded per Microsoft page; meta trimmed; claim rows added. Huntress OS support page returned 403 and SentinelOne returned 429, both left unchanged."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added captioned screenshots and featured image. Bitdefender $269.49 for 10 devices/1 yr and ESET Core $233.32 (5 devices), Premium $1,030 (10 devices) added from owner captures 2027-01-02. Earlier removed ESET $216 was the guided onboarding add-on, not a plan price."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "SentinelOne Complete $179.99 and Commercial $229.99 per endpoint per year added, and Huntress OS coverage added from the Huntress supported OS KB, both from owner captures 2027-01-02."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2027-01-02 after screenshot integration and price updates.",
+  "screenshots_status": "Captured 2027-01-02 (owner captures, plus own captures for Harness, AWS, Azure, Pulumi, Terraform docs); registered in data/assets.json."
+}

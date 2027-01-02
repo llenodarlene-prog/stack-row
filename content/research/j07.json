@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "content_id": "J07",
+  "slug": "/saas/customer-success-software/",
+  "status": "verified",
+  "required_seo_tool": "Ubersuggest",
+  "research_date_utc": "2026-12-30",
+  "keyword_queries": [
+    {
+      "tool": "Ubersuggest",
+      "location": "United States",
+      "language": "English",
+      "retrieved_utc": "2026-11-16",
+      "keyword": "customer success software",
+      "search_volume": 390,
+      "seo_difficulty": 33,
+      "source": "Ubersuggest keyword_overview, US English (brief SR-02)"
+    }
+  ],
+  "ranking_competitors": [
+    {
+      "url": "https://www.plgos.com/blogs/top-5-customer-success-management-software-for-saas",
+      "notes": "Updated 2026-12-28; self-promotional; no health score method"
+    },
+    {
+      "url": "https://techimply.com",
+      "notes": "Alternatives and local lists; thin"
+    },
+    {
+      "url": "https://support.gainsight.com/docs/scorecards-overview.md",
+      "notes": "Primary docs, supplementary review"
+    },
+    {
+      "url": "https://docs.vitally.io/en/articles/9901284-health-scores",
+      "notes": "Primary docs"
+    },
+    {
+      "url": "https://help.planhat.com/en/articles/9590704-how-health-is-calculated",
+      "notes": "Primary docs"
+    }
+  ],
+  "competitor_notes": "SERP thin and low authority. Gap filled: health score inputs table, three documented scoring methods, worked weighted score, price units, CS vs CRM. ChurnZero and Totango pricing pages 404; ChurnZero method not documented publicly and stated as such. HubSpot CS workspace tier placement in the page text was ambiguous, so only the plan descriptions visible in the screenshot are used.",
+  "sources": [
+    {
+      "url": "https://www.gainsight.com/pricing/",
+      "checked_utc": "2026-12-30",
+      "method": "Essentials/Enterprise by request; 10/20 users, 100/200 customers per user"
+    },
+    {
+      "url": "https://support.gainsight.com/docs/scorecards-overview.md",
+      "checked_utc": "2026-12-30",
+      "method": "Published 2026-11-23"
+    },
+    {
+      "url": "https://churnzero.com/",
+      "checked_utc": "2026-12-30",
+      "method": "Positioning quote; pricing 404"
+    },
+    {
+      "url": "https://www.vitally.io/pricing",
+      "checked_utc": "2026-12-30",
+      "method": "Three plans by request; unlimited observer seats"
+    },
+    {
+      "url": "https://docs.vitally.io/en/articles/9901284-health-scores",
+      "checked_utc": "2026-12-30",
+      "method": "0/5/10 grades, weights 100%, bands, hourly, limits"
+    },
+    {
+      "url": "https://www.planhat.com/",
+      "checked_utc": "2026-12-30",
+      "method": "Positioning, two-way sync"
+    },
+    {
+      "url": "https://help.planhat.com/en/articles/9590704-how-health-is-calculated",
+      "checked_utc": "2026-12-30",
+      "method": "Dated 2025-03-20"
+    },
+    {
+      "url": "https://www.hubspot.com/pricing/service",
+      "checked_utc": "2026-12-30",
+      "method": "Pro from $90/$100 per seat, $1,500 onboarding; Enterprise $150, $3,500; screenshot confirms"
+    }
+  ],
+  "statistics": [],
+  "claims": [
+    {
+      "claim": "Weighted score 7.25; 10x90x12=10,800",
+      "source": "Calculation",
+      "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Gainsight Essentials 10 full users/100 customers per user; Enterprise 20/200; unlimited viewers; renewal and expansion forecasting on Enterprise",
+      "source": "https://www.gainsight.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "HubSpot Service Hub health scores (50) on Professional and Enterprise; Professional $90/$100 per seat, $1,500 onboarding; Enterprise $150, $3,500",
+      "source": "https://www.hubspot.com/pricing/service",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Gainsight integrations: Segment, Mixpanel, warehouses, Zendesk, ServiceNow, Zuora, Pipedrive, SAP Sales Cloud",
+      "source": "https://www.gainsight.com/integrations/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "ChurnZero integrations by category (usage, support, billing, CRM)",
+      "source": "https://churnzero.com/integrations/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Vitally integrations by category",
+      "source": "https://www.vitally.io/integrations",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Planhat integrations by category; no billing connector listed",
+      "source": "https://www.planhat.com/integrations",
+      "checked_utc": "2027-01-02"
+    }
+  ],
+  "internal_link_targets": [
+    "/saas/saas-statistics-revenue-adoption/",
+    "/saas/churn-rate-analysis/",
+    "/saas/best-help-desk-software/"
+  ],
+  "fact_check": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-31"
+  },
+  "qa": {
+    "status": "approved",
+    "by": "Claude QA layer",
+    "date_utc": "2026-12-31"
+  },
+  "corrections": [
+    {
+      "date_utc": "2027-01-02",
+      "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added 'Which Tools Ingest Each Data Source' matrix from vendor integrations pages, 'Not documented' where silent."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "HubSpot health scores row now names Professional and Enterprise (50 scores)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Gainsight and HubSpot claim rows."
+    }
+  ],
+  "approval_note": "Owner approved scheduling on 2026-12-31. Screenshots are own captures of public pages. No hands-on testing claimed."
+}
