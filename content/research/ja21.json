@@ -71,7 +71,38 @@
     }
   ],
   "statistics": [],
-  "claims": [],
+  "claims": [
+    {
+      "claim": "OpenAI 'Updated: January 8, 2026'; Ownership: 'We do not train our models on your data by default'; covers 'ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform'; opt-in exception 'If you have explicitly opted in to share your data with us' (e.g. feedback)",
+      "source": "https://openai.com/enterprise-privacy/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "OpenAI Enterprise/Edu/Healthcare: 'Any deleted conversations are removed from our systems within 30 days'; Teachers: 'Each of your workspace members control whether their conversations are retained'; custom models 'are yours alone to use and are not shared with anyone else' (Control section); API up to 30 days; ZDR on request for eligible endpoints",
+      "source": "https://openai.com/enterprise-privacy/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Anthropic (updated Aug 18, 2026): 'By default, we will not use your inputs or outputs from our commercial products'; rated feedback kept 'up to 5 years'; Team/Enterprise owners can turn off 'Rate chats'",
+      "source": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Google (updated Dec 10, 2026), 'Model training and data usage': 'Workspace does not use customer data for training models without customer's prior permission or instruction'; 'Gemini data retention': '90 days to indefinite, as determined by admins'",
+      "source": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Microsoft (updated Dec 9, 2026), 'How does Microsoft Copilot use your proprietary organizational data?': 'Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs'; retention via Microsoft Purview",
+      "source": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Salesforce Trust Layer: prompts and responses 'are never stored or used to train the underlying third-party large language models'",
+      "source": "https://www.salesforce.com/artificial-intelligence/trusted-ai/ (retrieved 2027-01-01; not re-fetched 2027-01-02)",
+      "checked_utc": "2027-01-02"
+    }
+  ],
   "internal_link_targets": [
     "/ai/ai-statistics-investment-production-use/",
     "/ai/salesforce-ai-data-access/",
@@ -91,6 +122,30 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added OpenAI opt-in feedback exception to KT, table, OpenAI section and FAQ 'Can Admins Turn Off AI Training?' (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added ChatGPT for Healthcare and for Teachers to plan lists; noted Teachers retention is member-controlled (QA2 #2). Scoped 30-day deletion to Enterprise, Edu and for Healthcare as the page states."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Table column renamed 'Source date and section' with section names for OpenAI, Anthropic, Google and Microsoft (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Salesforce cell now shows retrieval date (QA2 #4)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Custom-model line now quotes OpenAI exactly; added claim rows for every quoted line (QA2 #5)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Meta description trimmed from 188 to 150 characters (G2). Slug exception (no keyword phrase) recorded for owner; slug not changed."
     }
   ],
   "approval_note": "Owner approved scheduling on 2027-01-01. Terms-based comparison; recheck monthly. No hands-on testing claimed."

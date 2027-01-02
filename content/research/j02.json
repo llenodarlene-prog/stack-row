@@ -114,6 +114,36 @@
       "claim": "Worked example: 7,000x0.7=4,900; +3,000=7,900; saving 2,100 = 21% of 10,000. Inputs illustrative and labelled.",
       "source": "Calculation",
       "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "AWS m6i.xlarge Linux on-demand, US East (N. Virginia), 4 vCPU/16 GiB: $0.192/hour (price file published 2026-12-29)",
+      "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Azure Standard_D4s_v5 Linux pay-as-you-go, East US: $0.192/hour",
+      "source": "https://prices.azure.com/api/retail/prices (filter armSkuName Standard_D4s_v5, eastus, Consumption)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "730 h x $0.192 = $140.16 per VM per month",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "AWS Compute Savings Plans up to 66%; EC2 Instance Savings Plans up to 72%",
+      "source": "https://aws.amazon.com/savingsplans/compute-pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Azure Reserved VM Instances up to 72% (footnote range 36% to 72%); savings plan as much as 65% (footnote range 11% to 65%)",
+      "source": "https://azure.microsoft.com/en-us/pricing/reserved-vm-instances/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Azure Hybrid Benefit covers Windows Server Datacenter/Standard and SQL Server Enterprise/Standard core licenses with Software Assurance or qualifying subscriptions, plus RHEL and SLES subscriptions",
+      "source": "https://azure.microsoft.com/en-us/pricing/hybrid-benefit/",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -135,6 +165,18 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #1: added Same-Workload List Price Check subsection with real on-demand rates for AWS m6i.xlarge and Azure D4s_v5 (both $0.192/h); one-year commitment rates not priced and the gap is stated."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #4: added claim rows for Hybrid Benefit scope, 66/65/72% ceilings and 36-72% / 11-65% footnote ranges; noted recheck date in the sources line."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #2 (screenshot capture date vs assets.json) skipped: screenshot item, data/assets.json outside assigned files. QA2 #3 optional, not changed."
     }
   ],
   "approval_note": "Owner approved scheduling on 2026-12-30. No hands-on testing claimed.",

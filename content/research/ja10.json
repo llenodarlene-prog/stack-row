@@ -74,6 +74,21 @@
       "claim": "Cost model 13,800+6,000+3,600=23,400; 9,480+3,480+1,519=14,479",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Zendesk: 'Copilot can be added to Professional and higher plan levels'; light agents up to 100 on Suite Professional; admin seat rule not stated",
+      "source": "https://www.zendesk.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Freshdesk Omni voice $15/$39/$69; 500 AI sessions 'limited to once per account'; admin license rule not stated",
+      "source": "https://www.freshworks.com/freshdesk/omni/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Year two Freshdesk AI 36x$49=1,764; total 14,724; voice 10x39x12=4,680",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -95,6 +110,30 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Intro: 'every comparable tier' changed to 'every omnichannel tier'."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Voice add-on prices per plan added; voice cost line $4,680 for Omni Pro."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Year-two footnote: Freshdesk AI $1,764, total $14,724."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Zendesk Copilot limited to Professional and higher."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Admin seats: stated neither pricing page documents the rule."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Confirmed L72 sentence is complete; no change."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed."

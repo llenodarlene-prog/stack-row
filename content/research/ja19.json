@@ -19,6 +19,26 @@
   ],
   "ranking_competitors": [
     {
+      "url": "https://www.reddit.com/r/Terraform/comments/1hj46vm/github_actions_or_gitlab/",
+      "notes": "Forum thread, position 2 (Ubersuggest SERP, US English, collected 2026-12-30, read 2027-01-02)"
+    },
+    {
+      "url": "https://faun.pub/do-i-use-gitlab-ci-vs-github-actions-for-my-ci-cd-pipelines-c746a0f73d4a",
+      "notes": "Opinion comparison, position 3 (Ubersuggest SERP, US English, collected 2026-12-30, read 2027-01-02)"
+    },
+    {
+      "url": "https://medium.com/@snehalpalaspagar/github-actions-vs-gitlab-ci-cd-key-differences-in-2025-e139f4e2b55e",
+      "notes": "Feature list, position 4 (Ubersuggest SERP, US English, collected 2026-12-30, read 2027-01-02)"
+    },
+    {
+      "url": "https://www.bytebase.com/blog/gitlab-ci-vs-github-actions/",
+      "notes": "Feature comparison, position 9 (Ubersuggest SERP, US English, collected 2026-12-30, read 2027-01-02)"
+    },
+    {
+      "url": "https://www.getint.io/blog/gitlab-ci-cd-vs-github-actions",
+      "notes": "Feature comparison, position 11 (Ubersuggest SERP, US English, collected 2026-12-30, read 2027-01-02)"
+    },
+    {
       "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
       "notes": "Primary"
     },
@@ -56,6 +76,26 @@
       "claim": "40+17,000x0.006=142; 290+100=390",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "GitHub Linux 1-core $0.002, 2-core x64 $0.006, arm64 $0.005, Windows $0.010, macOS $0.062; included Free $12, Team $18, Enterprise $300 (~2,000/3,000/50,000 Linux 2-core min); self-hosted runners free; cache 10 GB per repo, $0.07/GB-month only if limit raised",
+      "source": "https://docs.github.com/en/billing/concepts/product-billing/github-actions (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "GitLab Premium $29 per user/month billed annually; compute minutes Free 400, Premium 10,000, Ultimate 50,000 per top-level group; extra $10 per 1,000 one-time purchase",
+      "source": "https://about.gitlab.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "GitLab formula 'Job duration / 60 * Cost factor'; Linux small 1, medium 2, large 3, xlarge 6, 2xlarge 12; macOS M1 medium 6; Open Source program factor 0.5",
+      "source": "https://docs.gitlab.com/ci/pipelines/compute_minutes/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Medium runner: 20,000 x 2 = 40,000 minutes; 30,000 extra x $10/1,000 = $300; $290 + $300 = $590",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -73,11 +113,46 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added '(at the Linux 2-core rate)' to GitHub included minutes in KT and table (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "FAQ cache answer now says the $0.07/GB-month charge applies only if the limit is raised above 10 GB (QA2 #2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Re-verified GitLab figures and added claim rows (QA2 #3). Removed 'rolls over' for extra GitLab minutes: pricing page says one-time purchase and does not state rollover."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Completed five-competitor map from Ubersuggest SERP (QA2 #4 / G7)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added 'Calculator inputs used' line for reproducibility; outputs not recorded because the calculator was not run in this pass (QA2 #5)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Meta description trimmed from 176 to 157 characters (G2)."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
   "screenshots_needed": [
     "https://github.com/pricing",
     "https://about.gitlab.com/pricing/"
-  ]
+  ],
+  "serp_snapshot": {
+    "tool": "Ubersuggest serp_analysis",
+    "location": "United States",
+    "collected_utc": "2026-12-30",
+    "retrieved_utc": "2027-01-02",
+    "features": [
+      "AI Overview at position 1",
+      "People Also Ask at position 7"
+    ],
+    "note": "Competitor content not read in full; pricing-by-runner worked example not observed in titles."
+  }
 }

@@ -71,6 +71,21 @@
       "claim": "300x99.99=29,997; 300x184.99=55,497; difference 25,500",
       "source": "Calculation",
       "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Microsoft Defender Suite $12.00 user/month paid yearly; includes Defender for Endpoint P2 and Defender XDR",
+      "source": "https://www.microsoft.com/en-us/security/pricing/enterprise/security-suites",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "300 x $12 x 12 = $43,200 per year",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "CrowdStrike Falcon Go $59.99 (max 100 devices), Pro $99.99, Enterprise $184.99 per device/yr (re-verified by QA pass)",
+      "source": "https://www.crowdstrike.com/en-us/pricing/",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -92,6 +107,22 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "G2: meta description trimmed from 170 to 155 characters; now names Microsoft prices."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #1: added Microsoft Defender Suite list price as XDR-side marker with per-user vs per-device caveat."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #4: \"fewer than a few hundred devices\" labeled as our rule of thumb."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #3: Palo Alto telemetry claim rows not added: explainer pages not re-read this pass."
     }
   ],
   "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public pages. No hands-on testing claimed."

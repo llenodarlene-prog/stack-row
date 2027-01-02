@@ -88,6 +88,36 @@
       "claim": "Fee table; Paddle 1,000 tx example = 2,500+500 = 3,000; Maxio 599/100k=0.6%",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Stripe Billing PAYG 0.7%; Pay monthly $620/month up to $100K volume, 0.67% above; Smart Retries uses machine learning (vendor claim)",
+      "source": "https://stripe.com/billing/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Chargebee Flow $0 + 0.80% or $99 + 0.65%; $66K breakeven; 100M usage events; basic and smart dunning; no stated volume cap",
+      "source": "https://www.chargebee.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Maxio Grow $599/month up to $100K monthly billings; unlimited users; dunning on all plans; ASC 606/IFRS 15",
+      "source": "https://www.maxio.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Paddle 5% + 50c per checkout transaction incl. tax compliance",
+      "source": "https://www.paddle.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "'Metronome is Stripe's primary usage-based billing platform and the recommended starting point for all new integrations.'",
+      "source": "https://docs.stripe.com/billing/subscriptions/usage-based",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Worked example: Stripe monthly 620/1,625/6,650; Chargebee 400/1,724/6,599",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -113,6 +143,30 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Meta description trimmed."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Stripe Pay monthly plan to fee table and worked example ($620/$1,625/$6,650)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Chargebee Flow column ($400/$1,724/$6,599) with no-cap caveat."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Attributed Smart Retries machine-learning claim to Stripe."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Updated low-volume FAQ to include Chargebee."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added claim rows for all prices and the Stripe quote."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots and figure reconfirmation against them. No hands-on testing claimed."

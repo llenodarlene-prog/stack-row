@@ -78,6 +78,31 @@
       "claim": "Bucket cost table; 199x12=2,388; 40x12=480/month",
       "source": "Calculation",
       "checked_utc": "2026-12-31"
+    },
+    {
+      "claim": "Trello Standard $5 ($6 monthly), Premium $10 ($12.50); free up to 10 collaborators, 250 command runs; Standard 1,000; Premium unlimited",
+      "source": "https://trello.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Zoho Projects workflow executions Free 50, Premium 5,000, Enterprise 50,000; free plan 5 users, 3 projects (per-user prices not rendered in page text; rely on Dec 2026 screenshot)",
+      "source": "https://www.zoho.com/projects/pricing.html",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Airtable Team $20, Business $45 per seat billed annually; charged for users with edit permission",
+      "source": "https://airtable.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Basecamp Free 3 users/1 project; Freelancer $29/5; Pro $79/10; Pro Plus $99/15; Pro Unlimited $199 billed annually",
+      "source": "https://basecamp.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "OpenProject Basic EUR5.95 and Professional EUR10.95 (25-user min), Premium EUR15.95 (100-user min), steps of 5, Community free",
+      "source": "https://www.openproject.org/pricing/",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -99,6 +124,22 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Meta description trimmed to under 160 characters."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Removed unverified Airtable monthly prices ($24/$54)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added 'Moving Off Monday.com' subsection (no vendor-specific export claims; monday help page 403)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added vendor price claim rows; Zoho per-user prices not verifiable in page text this pass."
     }
   ],
   "approval_note": "Owner approved scheduling on 2027-01-01. Screenshots are own captures of public pricing pages. No hands-on testing claimed."

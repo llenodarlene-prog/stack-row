@@ -104,6 +104,21 @@
       "claim": "Worked example: 6x370=2220; 6x550=3300; 6x1100=6600; Vates Pro 3x1000=3000; Essential flat 2000",
       "source": "Calculation from pricing pages",
       "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Scale Computing SC//HyperCore is KVM-based and combines compute, storage and virtualization; page states no licensing unit, price or VMware import tool",
+      "source": "https://www.scalecomputing.com/sc-hypercore",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Proxmox Community tier is for non-production use without enterprise support; prices EUR 120/370/550/1,100 per socket/yr (re-verified by QA pass)",
+      "source": "https://www.proxmox.com/en/products/proxmox-virtual-environment/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Vates Pro 1,000/host minimum 3 hosts; Enterprise 1,800/host minimum 4 hosts; Essential 2,000 and Essential+ 4,000 up to 3 hosts",
+      "source": "https://www.vates.tech/en/pricing-and-support/",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -125,6 +140,30 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "G2: meta description trimmed from 183 to 150 characters."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #2: added Scale Computing paragraph with external link; excluded from table because no licensing unit or price is published. Not added to featured_tools (no screenshot yet)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #4: labeled Proxmox Community as non-production use."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #5: stated Vates Pro minimum 3 hosts and Enterprise minimum 4; noted a 3-host cluster cannot buy Enterprise."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #3 skipped: adding kubernetes-alternatives would make 4 internal links; swapping private-cloud risks its inbound-link count. Owner decision."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #6 (per-platform migration effort row) not added: no verified effort data. QA2 #7 screenshots skipped."
     }
   ],
   "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public product pages. No hands-on testing claimed."

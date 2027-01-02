@@ -83,6 +83,31 @@
       "claim": "5x10+8.33=58.33; 99x8.33=824.67",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "LaunchDarkly Developer free 5 service connections / 1,000 client-side MAU; Foundation $10/connection and $8.33/1,000 MAU yearly; example '10 connections and 2K MAU = $58.33/mo'; 'No per-seat pricing.'",
+      "source": "https://launchdarkly.com/pricing/ (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Unleash Open Source 'has no limit on seats', 1 project, 2 environments, 5,000 flags per instance; Enterprise PAYG '$75 per seat per month'; Cloud 'includes 53 million API requests per month', then $5 per million",
+      "source": "https://www.getunleash.io/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Flagsmith Free 50,000 requests, 1 team member; Start-Up $40/mo yearly or $45 monthly, 1M requests, 3 members; Scale-Up $250/mo yearly ($300 monthly), 5,000,000+ requests",
+      "source": "https://www.flagsmith.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "ConfigCat Forever Free 5M config JSON downloads, 10 flags; Pro $110/mo, 25M downloads, 100 flags; seats, service connections, MAU and flag reads unlimited on all plans",
+      "source": "https://configcat.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Worked rollout table is an illustrative editorial plan, not a vendor figure",
+      "source": "Editorial",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -107,6 +132,26 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Fixed LaunchDarkly quotation to match page: 'No per-seat pricing.' (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Reworded 'most complete commercial platform' to 'broadest feature set of the tools we read' (QA2 #2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added illustrative worked rollout (staff, 1%, 10%, 50%, 100%) with gates and rollback trigger to serve absorbed SR-22 topic (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Re-verified Unleash, Flagsmith, ConfigCat figures; added claim rows (QA2 #4). Harness left as quote-only (QA2 #5 acceptable)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Meta description trimmed from 185 to 155 characters (G2)."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."

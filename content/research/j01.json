@@ -79,6 +79,16 @@
       "claim": "Worked example totals: 4x100=400/mo, 3x80=240/mo, 640/mo, 7,680/yr; +1 BC user = 960/yr; 4 sellers to Core = 4x95x12 = 4,560/yr",
       "source": "Calculation from the two pricing pages",
       "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Business Central sales features include quotes, orders, returns and customer accounts",
+      "source": "https://learn.microsoft.com/en-us/dynamics365/business-central/welcome",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Salesforce Pro Suite $100 and Core $195 per user/month; Business Central Essentials $80 (re-verified by QA pass)",
+      "source": "https://www.salesforce.com/editions-pricing/sales-cloud/ ; https://www.microsoft.com/en-us/dynamics-365/products/business-central/pricing",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -100,6 +110,18 @@
     {
       "date_utc": "2027-01-01",
       "change": "Owner-requested re-review: prices (Salesforce Pro Suite $100, Core $195; Business Central Essentials $80) and Microsoft integration mapping reconfirmed on 2027-01-01; British spellings changed to US (license, catalog, fulfillment)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #2: added claim row for Business Central sales features (quotes, orders, returns, customer accounts)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #3: removed unsourced claim that Salesforce lists accounting/billing integrations instead of a general ledger; replaced with a neutral description of where invoicing and the ledger usually sit."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2 #1 / G7: competitor map not expanded this pass; no additional competitor pages were read."
     }
   ],
   "approval_note": "Owner approved scheduling on 2026-12-30. No hands-on testing claimed."

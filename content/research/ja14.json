@@ -98,6 +98,41 @@
       "claim": "500x0.10=50; 500x0.47=235; 2000x0.10=200; 2000x0.47=940",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Pulumi Essentials $40/month, 40 credits, 500 resources included; overage $0.00025/resource-hour ($0.1825/month)",
+      "source": "https://www.pulumi.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Pulumi Pro $400/month, 400 credits, 2,000 resources included; overage from $0.0005/resource-hour ($0.365/month)",
+      "source": "https://www.pulumi.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "HCP Terraform Essentials $0.10, Standard $0.47, Premium $0.99 per resource/month \"starting at\" (verified QA pass 2)",
+      "source": "https://www.hashicorp.com/en/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "\"s3.BucketV2 has been deprecated in favor of s3.Bucket\" (pulumi-aws v7.58.0)",
+      "source": "https://www.pulumi.com/registry/packages/aws/api-docs/s3/bucketv2/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "OpenTofu licensed under Mozilla Public License v2.0",
+      "source": "https://github.com/opentofu/opentofu",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Pulumi converter \"90-95% of the code without any TODOs\" (vendor claim, labelled)",
+      "source": "https://www.pulumi.com/docs/iac/adopting-pulumi/migrating-to-pulumi/from-terraform/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "40 + 1500 x 0.1825 = 313.75",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -119,6 +154,10 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: Pulumi included resources reworded with hourly overage rates; added Essentials-with-overage option at 2,000 resources ($313.75); Pulumi snippet updated from deprecated BucketV2/BucketVersioningV2 to Bucket/BucketVersioning per registry v7.58.0 and labelled illustrative, not run; OpenTofu license named MPL 2.0; meta trimmed. State backend cost line not added (no verified current S3 price fetched)."
     }
   ],
   "approval_note": "Owner approved scheduling on 2027-01-01. Code samples illustrative, not executed. No hands-on testing claimed.",

@@ -93,6 +93,21 @@
       "claim": "100x3x12=3,600; 100x99.99=9,999; 100x8.99x12=10,788",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Defender for Business $3/user/month billed yearly; up to 300 users, 5 devices per user; Windows, macOS, iOS, Android",
+      "source": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Defender Suite $12/user/month billed yearly; requires Microsoft 365 E3, or Office 365 E3 plus EMS E3",
+      "source": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Huntress Managed EDR $8.99/endpoint/month, ITDR $4.80/identity, MSRP; 50-seat minimum direct and via resellers, none via MSPs (verified QA pass 2)",
+      "source": "https://www.huntress.com/pricing",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -118,6 +133,10 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: Huntress 50-seat minimum now stated for direct and reseller purchases (body and FAQ); \"four of the top five\" softened to \"most of the ranking pages\" (no positions recorded); documentation-only basis labelled; Defender Suite prerequisite worded per Microsoft page; meta trimmed; claim rows added. Huntress OS support page returned 403 and SentinelOne returned 429, both left unchanged."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."

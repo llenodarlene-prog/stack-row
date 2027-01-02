@@ -88,6 +88,46 @@
       "claim": "20x99=1,980; 2x6.95x12=166.80; 5x12=60; 20x20=400; 500x0.15x12=900",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "IDrive Business 2.5 TB: $55.99/month first year, $79.99/month standard (yearly plan)",
+      "source": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "IDrive server add-on $5/month/server \"Available as add-on with Mini, Personal and Team plans\"",
+      "source": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "IDrive Microsoft 365 and Google Workspace backup $20/seat/year; overage $0.50/GB (verified QA pass 2)",
+      "source": "https://www.idrive.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Microsoft 365 Backup $0.15/GB/month, restores free; retention OneDrive/SharePoint 3 or 6 months or 1-10 years, Exchange 3/6 months, 1 or 2 years; \"follows that definition except for disallowing deletion\"",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Median restore \"up to 1-3 TB per hour\" for up to 1,000 average-sized accounts",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Entra Backup and Recovery Premium (public preview) $0.025 per protected object per month",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "CISA \"offline, encrypted backups\"",
+      "source": "https://www.cisa.gov/stopransomware",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "55.99x12=671.88; 79.99x12=959.88; A=1980+166.80+900=3046.80; B=671.88+400=1071.88 / 959.88+400=1359.88",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -105,6 +145,10 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: removed incorrect IDrive server add-on row (add-on is for Mini, Personal and Team, not Business); added IDrive Business 2.5 TB base tier and two option totals (A $3,046.80 + software quote; B $1,071.88 yr1 / $1,359.88 yr2); added Entra preview coverage and Microsoft restore-speed attribution; CISA body link; meta trimmed."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",

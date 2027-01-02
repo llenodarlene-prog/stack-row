@@ -93,6 +93,21 @@
       "claim": "15-user annual costs and 32-vs-40 seat example computed from listed prices",
       "source": "Calculation",
       "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Wrike Business and above only available as annual subscriptions",
+      "source": "https://www.wrike.com/price/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Wrike Team $10 (2-15 users), Business $25 (5-200 users), billed annually",
+      "source": "https://www.wrike.com/price/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Jira: 'Usage-based billing starts December 3, 2026.'",
+      "source": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -114,6 +129,18 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Wrike annual-only rule for Business and above (Wrike FAQ)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Reworded and verified Atlassian usage-based billing date (Jira pricing page); added claim row."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "ClickUp Asana import help returned 403; gap left as stated in copy."
     }
   ],
   "approval_note": "Owner approved scheduling on 2026-12-30. Screenshots are own captures of public pricing pages. No hands-on testing claimed."

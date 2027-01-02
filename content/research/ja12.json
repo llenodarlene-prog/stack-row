@@ -73,6 +73,36 @@
       "claim": "50,000 x (0.0093+0.0035)=640; 30/0.10=300",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Jira Standard $8.48 per user/month",
+      "source": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "\"Usage-based billing starts December 3, 2026.\"",
+      "source": "https://www.atlassian.com/software/jira/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Copilot Pro $10/user/month; $10 base + $5 flex credits; \"1 AI credit = $0.01 USD\"; extra credits $0.01 each",
+      "source": "https://github.com/features/copilot/plans",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Twilio US SMS $0.0093/segment; AT&T long code carrier fee $0.0035 (verified in QA pass 2)",
+      "source": "https://www.twilio.com/en-us/sms/pricing/us",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Salesforce Pro Suite $100/user/month billed annually (verified in QA pass 2 under j01)",
+      "source": "https://www.salesforce.com/sales/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Copilot example: 3,000-1,500=1,500 x 0.01=15; 10+15=25; 25/10=2.5",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -94,7 +124,12 @@
     {
       "date_utc": "2027-01-02",
       "change": "QA pass: Twilio US SMS rose to $0.0093; example total $590 to $640. ChatGPT Business row removed (no recorded source). Keyword set to usage-based pricing; title and H2 updated."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "QA2: body links added for Salesforce and Jira pricing; Jira $8.48 and Dec 3, 2026 usage billing verified; added Copilot light vs heavy user example ($10 vs $25); FAQ break-even answer corrected; KT credit wording matched to page; description hyphenated."
     }
   ],
-  "approval_note": "Owner approved scheduling on 2027-01-01. No hands-on testing claimed; seller example labelled hypothetical."
+  "approval_note": "Owner approved scheduling on 2027-01-01. No hands-on testing claimed; seller example labelled hypothetical.",
+  "ubersuggest_keyword_form": "usage based pricing (Ubersuggest form); prose and primary_keyword use the hyphenated \"usage-based pricing\""
 }

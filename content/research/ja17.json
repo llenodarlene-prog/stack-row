@@ -80,10 +80,51 @@
       "url": "https://www.braintrust.dev/pricing",
       "checked_utc": "2027-01-01",
       "method": "Starter free; Pro $249"
+    },
+    {
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/",
+      "checked_utc": "2027-01-02",
+      "method": "reference metrics"
+    },
+    {
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/model-graded/",
+      "checked_utc": "2027-01-02",
+      "method": "llm-rubric"
     }
   ],
   "statistics": [],
-  "claims": [],
+  "claims": [
+    {
+      "claim": "DeepEval is Apache 2.0; QuickStart test_ai_agent.py (LLMTestCase, GEval Correctness threshold 0.5, assert_test) and 'deepeval test run test_ai_agent.py' reproduced verbatim from README; OPENAI_API_KEY needed only for default judge",
+      "source": "https://github.com/confident-ai/deepeval",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Ragas metrics list includes Factual Correctness, Exact Match, Context Recall",
+      "source": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Promptfoo model-graded assertions include llm-rubric and g-eval; quote 'send selected prompts, outputs, references, or context to a configured judge'",
+      "source": "https://www.promptfoo.dev/docs/configuration/expected-outputs/model-graded/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Promptfoo README: 'is now part of OpenAI' and 'remains open source and MIT licensed'",
+      "source": "https://github.com/promptfoo/promptfoo (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Braintrust Starter $0: 1 GB, 10K scores, 14 days, 1 human review score per project; Pro $249: 5 GB, 50K scores, 30 days, unlimited human review",
+      "source": "https://www.braintrust.dev/pricing (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "LangSmith Developer $0, 1 seat, up to 5k base traces/mo; Plus $39 per seat/mo, 10k base traces",
+      "source": "https://www.langchain.com/pricing",
+      "checked_utc": "2027-01-02"
+    }
+  ],
   "internal_link_targets": [
     "/ai/ai-statistics-investment-production-use/",
     "/ai/ai-governance-tools/",
@@ -107,6 +148,26 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added verbatim DeepEval README test file and run command to the documented example; still labelled documented, not run. No CI YAML added because the README gives none (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Promptfoo LLM-as-judge cell updated from model-graded assertion docs (QA2 #2)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Ragas reference-based cell updated from metrics page; human review and CI remain not stated (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Braintrust Starter '1 human review score per project' in KT, table and Braintrust section (QA2 #4)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added claim rows (QA2 #5). Meta description trimmed from 182 to 155 characters (G2)."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed."

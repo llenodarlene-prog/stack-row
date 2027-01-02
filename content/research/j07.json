@@ -88,6 +88,36 @@
       "claim": "Weighted score 7.25; 10x90x12=10,800",
       "source": "Calculation",
       "checked_utc": "2026-12-30"
+    },
+    {
+      "claim": "Gainsight Essentials 10 full users/100 customers per user; Enterprise 20/200; unlimited viewers; renewal and expansion forecasting on Enterprise",
+      "source": "https://www.gainsight.com/pricing/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "HubSpot Service Hub health scores (50) on Professional and Enterprise; Professional $90/$100 per seat, $1,500 onboarding; Enterprise $150, $3,500",
+      "source": "https://www.hubspot.com/pricing/service",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Gainsight integrations: Segment, Mixpanel, warehouses, Zendesk, ServiceNow, Zuora, Pipedrive, SAP Sales Cloud",
+      "source": "https://www.gainsight.com/integrations/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "ChurnZero integrations by category (usage, support, billing, CRM)",
+      "source": "https://churnzero.com/integrations/",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Vitally integrations by category",
+      "source": "https://www.vitally.io/integrations",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Planhat integrations by category; no billing connector listed",
+      "source": "https://www.planhat.com/integrations",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -109,6 +139,18 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added 'Which Tools Ingest Each Data Source' matrix from vendor integrations pages, 'Not documented' where silent."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "HubSpot health scores row now names Professional and Enterprise (50 scores)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added Gainsight and HubSpot claim rows."
     }
   ],
   "approval_note": "Owner approved scheduling on 2026-12-31. Screenshots are own captures of public pages. No hands-on testing claimed."

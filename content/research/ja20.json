@@ -70,6 +70,11 @@
       "url": "https://github.com/pricing",
       "checked_utc": "2027-01-01",
       "method": "SAML and SCIM Enterprise only"
+    },
+    {
+      "url": "https://auth0.com/pricing",
+      "checked_utc": "2027-01-02",
+      "method": "CIAM prices"
     }
   ],
   "statistics": [],
@@ -78,6 +83,46 @@
       "claim": "100-user annual costs 3,600/7,200/8,400/13,200/20,400/10,320",
       "source": "Calculation",
       "checked_utc": "2027-01-01"
+    },
+    {
+      "claim": "Ping workforce: multi-tenant $8.60/user/mo 'Pricing starts at $50,000', no user minimum stated; dedicated $9.50 'starts at $150,000', no user minimum stated; self-managed $5.50 'starts at $25,000', footnote '*Based on annual contract for 500 user minimum'; 'Contracts are billed annually.' The 2,000-user minimum appears only in Customer Identity and consumer agentic identity footnotes, not workforce.",
+      "source": "https://www.pingidentity.com/en/platform/pricing.html",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Ping customer identity: multi-tenant $1.45/user/mo from $50,000; dedicated $1.75 from $150,000; self-managed $0.90 from $25,000; footnote '2,000 user minimum' (scope of footnote across all four plans is ambiguous on page)",
+      "source": "https://www.pingidentity.com/en/platform/pricing.html",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Okta Starter $6, Essentials $17 with Lifecycle, $1,500 annual minimum",
+      "source": "https://www.okta.com/pricing/ (verified by QA pass 2)",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Entra ID Free 'MFA, unlimited SSO, and password self-service'; P1 $7, P2 $10, Governance $7 annual; External ID 'free up to the first 50,000 monthly active usages (MAUs)'",
+      "source": "https://www.microsoft.com/en-us/security/business/microsoft-entra-pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Duo Free up to 10 users; Essentials $3 (SSO, Duo Directory, phishing-resistant MFA); Advantage $6 (risk-based auth); Premier $9 (VPN-less remote access)",
+      "source": "https://duo.com/editions-and-pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "JumpCloud Device Management $9, SSO package $11 annual; a la carte SSO, MFA, User Lifecycle Management $3 annual / $4 monthly; 30-day free trial",
+      "source": "https://jumpcloud.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "Auth0 Free up to 25,000 MAU; B2C Essentials $35/mo with 500 MAU; B2B Essentials 3 and Professional 5 enterprise connections",
+      "source": "https://auth0.com/pricing",
+      "checked_utc": "2027-01-02"
+    },
+    {
+      "claim": "100 x $8.60 x 12 = $10,320 < $50,000 starting price",
+      "source": "Calculation",
+      "checked_utc": "2027-01-02"
     }
   ],
   "internal_link_targets": [
@@ -95,6 +140,26 @@
     {
       "date_utc": "2027-01-02",
       "change": "Applied owner-approved copy fixes from the January QA pass (keyword headings, wording, consistency and corrected figures)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "FACT FIX: removed '2,000-user minimum' for Ping workforce; Ping's page states no user minimum for multi-tenant, a 500-user minimum for self-managed, and 2,000 only for customer identity. Worked example now says 100 users pay the $50,000 minimum (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added dedicated cloud $150,000 starting price to Ping notes and FAQ (QA2 #1)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Added short Customer Identity Prices table (Auth0, Entra External ID, Ping) (QA2 #2). SAML/OIDC per-plan columns not added: workforce pricing pages do not name SAML, OIDC or SCIM by plan."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Re-verified JumpCloud, Duo and Entra prices; added claim rows (QA2 #3)."
+    },
+    {
+      "date_utc": "2027-01-02",
+      "change": "Linked GitHub pricing in the SSO tax section (QA2 #4). Meta description trimmed from 169 to 145 characters (G2)."
     }
   ],
   "approval_note": "Owner approved copy on 2027-01-01. Scheduling waits on screenshots. No hands-on testing claimed.",
